@@ -20,7 +20,7 @@ from src.search.adapters import (
     pyserini_filtered_bm25_search,
     rtree_candidate_provider,
 )
-from src.search.hybrid_search import exponential_distance_decay, search_restaurants, HybridSearchResult
+from src.search.hybrid_search import exponential_distance_decay, search_restaurants
 from src.text.bm25_search import INPUT_FILE, WORK_DIR, open_searcher
 
 
@@ -41,6 +41,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--top-k", type=int, default=2)
     parser.add_argument("--bm25-weight", type=float, default=0.75)
     parser.add_argument("--spatial-weight", type=float, default=0.25)
+    parser.add_argument("--json", action="store_true", help="Write both rankings as JSON only")
     return parser.parse_args()
 
 
@@ -81,6 +82,10 @@ def main() -> None:
         )
     finally:
         lucene_searcher.close()
+
+    if args.json:
+        print(json.dumps(asdict(results), indent=2))
+        return
 
     print("\n=== BM25 Ranking ===")
     for i, r in enumerate(results.bm25_ranking, 1):

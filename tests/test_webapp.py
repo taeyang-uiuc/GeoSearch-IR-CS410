@@ -17,7 +17,8 @@ class WebAppTests(unittest.TestCase):
             {"lat": "91"}, {"lon": "181"}, {"lat": "nan"},
             {"lon": "inf"}, {"radius_miles": "-1"},
             {"radius_miles": "nan"}, {"top_k": "0"}, {"top_k": "51"},
-            {"top_k": "1.5"}, {"query": " "}, {"lat": ""},
+            {"candidate_limit": "0"}, {"candidate_limit": "501"},
+            {"candidate_limit": "2.5"}, {"top_k": "1.5"}, {"query": " "}, {"lat": ""},
         ]
         with patch.object(web, "_spatial_candidates") as load_search:
             for overrides in cases:

@@ -47,8 +47,9 @@ def search():
         lon = float(request.args.get("lon"))
         radius_miles = float(request.args.get("radius_miles", 25))
         top_k = int(request.args.get("top_k", 10))
+        candidate_limit = int(request.args.get("candidate_limit", 50))
     except (TypeError, ValueError):
-        return jsonify({"error": "lat, lon, and radius must be numbers; top_k must be an integer"}), 400
+        return jsonify({"error": "lat, lon, and radius must be numbers; top_k and candidate_limit must be integers"}), 400
 
     if not query:
         return jsonify({"error": "query is required"}), 400
@@ -60,13 +61,10 @@ def search():
         return jsonify({"error": "radius must be a positive finite number"}), 400
     if not 1 <= top_k <= 50:
         return jsonify({"error": "top_k must be between 1 and 50"}), 400
+    if not 1 <= candidate_limit <= 500:
+        return jsonify({"error": "candidate_limit must be between 1 and 500"}), 400
     if not (INDEX_PATH / "segments.gen").exists() and not any(INDEX_PATH.glob("segments_*")):
         return jsonify({"error": "Lucene index is missing. Run python -m src.text.bm25_search --build-only, then restart the server."}), 503
-
-    try:
-        candidate_limit = int(request.args.get("candidate_limit", 50))
-    except (TypeError, ValueError):
-        return jsonify({"error": "candidate_limit must be an integer"}), 400
 
     from src.search.adapters import pyserini_filtered_bm25_search
     from src.search.hybrid_search import exponential_distance_decay, search_restaurants

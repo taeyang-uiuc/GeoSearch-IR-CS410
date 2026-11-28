@@ -50,7 +50,7 @@ Taeyang's integration module is implemented in [`src/search/hybrid_search.py`](s
 1. Validates the query, coordinates, radius, and ranking weights.
 2. Applies an exact great-circle radius check to R-tree candidates.
 3. Sends eligible restaurant IDs to the shared BM25 search function, which applies a Lucene filter on the indexed `id` field.
-4. Normalizes BM25 scores, applies a distance-decay score, and returns deterministic top-k results with names, addresses, distances, and component scores.
+4. Normalizes BM25 scores, applies a distance-decay score, and returns both the BM25 candidate order and deterministic top-k hybrid results, with names, addresses, distances, and component scores.
 
 From the repository root, use Python 3.12 and Java 21. Set `JAVA_HOME` for your JDK if your environment does not already expose it. [Pyserini installation guide](https://github.com/castorini/pyserini#-installation)
 
@@ -63,7 +63,7 @@ python -m src.scripts.run_hybrid_query \
 
 The build writes `geosearch_work/index`. Use `--rebuild` on the build command after changing the corpus. For a custom index, pass `--lucene-index` to the query command and provide the matching `--jsonl` and `--csv` files. Run `python -m src.text.bm25_search` for interactive text-only search using the same index.
 
-The hybrid CLI writes a ranked JSON array. Each result includes the restaurant ID, name, address, distance in meters, raw BM25 score, spatial score, and final score. The array order gives the rank. For evaluation runs, set `--top-k` and `--candidate-limit` to the desired return and candidate depths, with the candidate depth at least as large as the return depth. A query with no eligible results returns `[]`.
+The hybrid CLI prints both rankings and a hybrid JSON array by default. Add `--json` to emit one JSON object with `bm25_ranking` and `hybrid_ranking` for scripts. Each result includes the restaurant ID, name, address, distance in meters, raw BM25 score, spatial score, and final score. The array order gives the rank. For evaluation runs, set `--top-k` and `--candidate-limit` to the desired return and candidate depths, with the candidate depth at least as large as the return depth. In JSON mode, a query with no eligible results returns two empty arrays.
 
 Run the integration tests with:
 
@@ -196,19 +196,19 @@ Then open `http://localhost:5000` in your browser.
 
 Use the same Python 3.12 / Java 21 environment as the hybrid CLI. The first search initializes Pyserini and loads the spatial data. Later searches reuse the R-tree and restaurant metadata. Restart the server after regenerating data or rebuilding the index.
 
-An invalid query parameter returns a JSON error with HTTP 400. Top K supports 1 through 50 results. If the Lucene index is missing, the app returns HTTP 503 with the build command. Other search failures return a JSON error while the server log records the underlying exception. If port 5000 is occupied, run `python -m flask --app src.webapp.app run --port 5001` and open `http://localhost:5001`.
+An invalid query parameter returns a JSON error with HTTP 400. Candidate Limit accepts integers from 1 through 500 and controls how many BM25 matches enter reranking. Top K accepts integers from 1 through 50 and controls how many results each tab highlights on the map. If the Lucene index is missing, the app returns HTTP 503 with the build command. Other search failures return a JSON error while the server log records the underlying exception. If port 5000 is occupied, run `python -m flask --app src.webapp.app run --port 5001` and open `http://localhost:5001`.
 
 **Features**
 
 - All restaurants appear as grey dots on load (canvas-rendered for performance)
 - Click anywhere on the map to set that position as your query location
 - Use **My Location** to fill lat/lon from the browser's geolocation API
-- Search form accepts: query text, latitude, longitude, radius (miles), top-k
-- Results appear as red highlighted markers; a ranked sidebar shows name, distance, BM25/spatial/final scores
+- Search form accepts: query text, latitude, longitude, radius (miles), Top K, and Candidate Limit
+- The sidebar compares **Hybrid Ranking** with **BM25 Only**. Both tabs use the same radius-filtered candidate pool. The BM25 tab shows the original text score order, and the hybrid tab shows the order after distance reranking.
 - Clicking a sidebar card zooms the map to that restaurant and opens its popup
 - Map popups prioritize the restaurant name and address. Search-result popups show distance and BM25/spatial/final scores; other restaurant popups show rating and review count. Expand **Venue amenities** to inspect available attributes such as takeout, outdoor seating, Wi-Fi, alcohol, and noise level.
 - Ranked result cards show kid friendliness and outdoor seating as **Yes**, **No**, or **unknown**, based on the dataset.
-- **Save State** captures the last completed query, coordinates, parameters, and results to `localStorage` for later reload
+- **Save State** captures the last completed query, coordinates, parameters, and both rankings to `localStorage` for later reload
 - Saved states capture the last completed search. Searches and saved-state loading wait for restaurant markers to load, and older search responses are ignored after a newer search starts.
 - Enter an optional saved-search name in the sidebar, then click Save State. Saving uses the page controls and works in browsers that disable JavaScript prompt dialogs.
 

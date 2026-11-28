@@ -63,11 +63,16 @@ class HybridSearchTests(unittest.TestCase):
             received_allowed_ids,
             {"nearby-text-match", "farther-text-match"},
         )
-        self.assertEqual([result.restaurant_id for result in results], [
+        self.assertEqual([result.restaurant_id for result in results.hybrid_ranking], [
             "nearby-text-match",
             "farther-text-match",
         ])
-        self.assertLess(results[0].distance_meters, results[1].distance_meters)
+        self.assertEqual([result.restaurant_id for result in results.bm25_ranking], [
+            "farther-text-match",
+            "nearby-text-match",
+        ])
+        first, second = results.hybrid_ranking
+        self.assertLess(first.distance_meters, second.distance_meters)
 
     def test_returns_no_results_without_spatial_candidates(self):
         results = search_restaurants(
@@ -80,7 +85,8 @@ class HybridSearchTests(unittest.TestCase):
             distance_decay=exponential_distance_decay(150),
         )
 
-        self.assertEqual(results, [])
+        self.assertEqual(results.bm25_ranking, [])
+        self.assertEqual(results.hybrid_ranking, [])
 
     def test_loads_prepared_jsonl_fields_for_result_metadata(self):
         document = {
