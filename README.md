@@ -116,10 +116,10 @@ The [25 evaluation topics](evaluation/topics.tsv) span five cities. The pool con
 
 | Retrieval method | MAP@10 ↑ | NDCG@10 ↑ | Median latency ↓ | p95 latency ↓ |
 | --- | ---: | ---: | ---: | ---: |
-| BM25 only | 0.008 | 0.020 | **0.61 ms** | **2.14 ms** |
-| Distance only | 0.063 | 0.144 | 0.77 ms | 2.22 ms |
+| BM25 only | 0.008 | 0.020 | **0.65 ms** | **1.92 ms** |
+| Distance only | 0.063 | 0.144 | 0.79 ms | 2.10 ms |
 | Radius-filtered BM25 | 0.7384 | **0.840** | — | — |
-| Hybrid | **0.7385** | 0.835 | 4.99 ms | 11.99 ms |
+| Hybrid | **0.7385** | 0.835 | 4.72 ms | 12.22 ms |
 
 **The radius filter accounted for most of the gain over corpus-wide BM25.** With the same eligible venues and text candidates, distance reranking changed MAP@10 by less than 0.0001 and reduced NDCG@10 by 0.005. Across 25 topics, hybrid improved NDCG@10 on 8, tied on 9, and scored lower on 8.
 
@@ -139,6 +139,8 @@ Run from the repository root after building the Lucene index as described above:
 ```bash
 python -m evaluation.run
 ```
+
+The runner also verifies on all 25 topics that zero spatial weight reproduces the top 10 radius-filtered BM25 results in order. This check runs outside latency measurements.
 
 The [results directory](evaluation/results) contains each ranking, pooled proxy grades, per-topic scores, and aggregate metrics. MAP@10 treats grades 1 and 2 as relevant and uses the full pool for the relevance denominator. NDCG@10 uses graded gains. Median and p95 latency summarize three warmed retrieval calls per topic per system, excluding index setup, HTTP, and rendering. Timings are from one macOS arm64 run with Java 21.
 

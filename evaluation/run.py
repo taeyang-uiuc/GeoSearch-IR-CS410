@@ -79,11 +79,16 @@ def main():
                                if row["business_id"] in metadata)
                 return [docid for meters, docid in pairs if meters <= RADIUS][:DEPTH]
 
-            def both_rankings():
-                result = search_restaurants(query, lat, lon, RADIUS, spatial_candidates=spatial,
-                                            bm25_search=filtered, distance_decay=decay,
-                                            candidate_limit=50, top_k=DEPTH)
-                return result
+            def both_rankings(spatial_weight=0.25):
+                return search_restaurants(
+                    query, lat, lon, RADIUS,
+                    spatial_candidates=spatial,
+                    bm25_search=filtered,
+                    distance_decay=decay,
+                    candidate_limit=50,
+                    top_k=DEPTH,
+                    spatial_weight=spatial_weight,
+                )
 
             def hybrid():
                 return [row.restaurant_id for row in both_rankings().hybrid_ranking]
@@ -102,6 +107,12 @@ def main():
                     start = perf_counter()
                     retrieve()
                     times[name].append((perf_counter() - start) * 1000)
+            bm25_reference = comparison.bm25_ranking[:DEPTH]
+            zero_weight = both_rankings(spatial_weight=0)
+            if zero_weight.hybrid_ranking != zero_weight.bm25_ranking[:DEPTH] or [
+                row.restaurant_id for row in zero_weight.hybrid_ranking
+            ] != [row.restaurant_id for row in bm25_reference]:
+                raise RuntimeError(f"{qid}: zero-weight ranking differs from radius-filtered BM25")
             pool = sorted(set().union(*rankings.values()))
             evidence = {docid: distance(docid) for docid in pool}
             grades = {docid: grade(topic, venues.get(docid, {}), evidence[docid]) for docid in pool}
@@ -128,7 +139,8 @@ def main():
             summary[name]["median_ms"] = statistics.median(samples)
             summary[name]["p95_ms"] = sorted(samples)[math.ceil(.95 * len(samples)) - 1]
     for name, data in (("runs", runs), ("proxy_qrels", qrels),
-                       ("metrics", {"summary": summary, "per_topic": per_topic})):
+                       ("metrics", {"zero_weight_order_checks_passed": len(runs),
+                                    "summary": summary, "per_topic": per_topic})):
         (args.output / f"{name}.json").write_text(json.dumps(data, indent=2) + "\n")
     with (args.output / "judging_pool.tsv").open("w", newline="") as stream:
         writer = csv.writer(stream, delimiter="\t")
