@@ -110,24 +110,26 @@ The R-tree narrows the spatial search, then the pipeline applies a great-circle 
 
 ### Benchmark results
 
-The [25 evaluation topics](evaluation/topics.tsv) span five cities. The pool contains 731 unique query–restaurant pairs.
+The [25 evaluation topics](evaluation/topics.tsv) span five cities. The pool contains 753 unique query–restaurant pairs.
 
 | Retrieval method | MAP@10 ↑ | NDCG@10 ↑ | Median latency ↓ | p95 latency ↓ |
 | --- | ---: | ---: | ---: | ---: |
-| BM25 only | 0.008 | 0.020 | **0.65 ms** | 2.40 ms |
-| Distance only | 0.066 | 0.146 | 0.76 ms | **2.10 ms** |
-| Hybrid | **0.783** | **0.848** | 4.88 ms | 11.87 ms |
+| BM25 only | 0.008 | 0.020 | **0.61 ms** | **2.14 ms** |
+| Distance only | 0.063 | 0.144 | 0.77 ms | 2.22 ms |
+| Radius-filtered BM25 | 0.7384 | **0.840** | — | — |
+| Hybrid | **0.7385** | 0.835 | 4.99 ms | 11.99 ms |
 
-**Hybrid ranked best on both relevance metrics.** Compared with distance-only retrieval, the stronger relevance baseline, hybrid gained **0.717 MAP@10** and **0.702 NDCG@10**. Median retrieval latency rose from **0.76 ms to 4.88 ms**.
+**The radius filter accounted for most of the gain over corpus-wide BM25.** With the same eligible venues and text candidates, distance reranking changed MAP@10 by less than 0.0001 and reduced NDCG@10 by 0.005. Across 25 topics, hybrid improved NDCG@10 on 8, tied on 9, and scored lower on 8.
 
 The proxy rubric gives venues outside three miles a grade of 0. This favors methods that enforce the radius over corpus-wide BM25. Independent human grading is pending.
 
 ### Method and reproduction
 
-The [25 evaluation topics](evaluation/topics.tsv) include cuisine and amenity requests. Each topic uses a three-mile radius for judging. The benchmark pools and deduplicates the top 10 results from three systems:
+The [25 evaluation topics](evaluation/topics.tsv) include cuisine and amenity requests. Each topic uses a three-mile radius for judging. The benchmark pools and deduplicates the top 10 results from four rankings:
 
 - **BM25 only** searches the entire text index.
 - **Distance only** returns the nearest venues within the radius.
+- **Radius-filtered BM25** takes the first 10 candidates in BM25 order from the same search used for hybrid reranking. The runner extracts this order from the hybrid call, so there is no separate latency measurement.
 - **Hybrid** reranks up to 50 radius-filtered BM25 candidates with the project's default weights and distance decay.
 
 Run from the repository root after building the Lucene index as described above:

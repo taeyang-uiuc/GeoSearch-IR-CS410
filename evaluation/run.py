@@ -79,20 +79,25 @@ def main():
                                if row["business_id"] in metadata)
                 return [docid for meters, docid in pairs if meters <= RADIUS][:DEPTH]
 
-            def hybrid():
+            def both_rankings():
                 result = search_restaurants(query, lat, lon, RADIUS, spatial_candidates=spatial,
                                             bm25_search=filtered, distance_decay=decay,
                                             candidate_limit=50, top_k=DEPTH)
-                return [row.restaurant_id for row in result.hybrid_ranking]
+                return result
+
+            def hybrid():
+                return [row.restaurant_id for row in both_rankings().hybrid_ranking]
 
             methods = {
                 "bm25": lambda: [str(hit.docid) for hit in search_hits(lucene, query, DEPTH)],
                 "distance": nearest,
                 "hybrid": hybrid,
             }
-            rankings = {}
+            comparison = both_rankings()
+            rankings = {"radius_bm25": [row.restaurant_id for row in comparison.bm25_ranking[:DEPTH]]}
             for name, retrieve in methods.items():
-                rankings[name] = retrieve()
+                rankings[name] = ([row.restaurant_id for row in comparison.hybrid_ranking]
+                                  if name == "hybrid" else retrieve())
                 for _ in range(3):
                     start = perf_counter()
                     retrieve()
@@ -112,13 +117,16 @@ def main():
         lucene.close()
 
     summary = {}
-    for name, samples in times.items():
+    for name in (*times, "radius_bm25"):
         summary[name] = {
             "map_at_10": statistics.mean(row[name]["ap_at_10"] for row in per_topic.values()),
             "ndcg_at_10": statistics.mean(row[name]["ndcg_at_10"] for row in per_topic.values()),
-            "median_ms": statistics.median(samples),
-            "p95_ms": sorted(samples)[math.ceil(.95 * len(samples)) - 1],
+
         }
+        if name in times:
+            samples = times[name]
+            summary[name]["median_ms"] = statistics.median(samples)
+            summary[name]["p95_ms"] = sorted(samples)[math.ceil(.95 * len(samples)) - 1]
     for name, data in (("runs", runs), ("proxy_qrels", qrels),
                        ("metrics", {"summary": summary, "per_topic": per_topic})):
         (args.output / f"{name}.json").write_text(json.dumps(data, indent=2) + "\n")
