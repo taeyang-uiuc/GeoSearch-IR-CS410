@@ -30,16 +30,13 @@ GeoSearch-IR finds restaurants that match both a keyword query and a location. I
 - Prepare the BM25 index over restaurant documents.
 - Implement the method that queries documents through the BM25 index.
 
-### Taeyang Song (`taeyang4`) — End-to-end hybrid query pipeline
+### Taeyang Song (`taeyang4`) — End-to-end hybrid query pipeline and evaluation contribution
 
 - Implement the complete query mechanism.
 - Apply spatial filtering first, then BM25 retrieval over the filtered restaurant documents.
 - Rerank the filtered BM25 results with Swarvanu's spatial distance-decay function.
 
-### Evaluation — Taeyang Song (taking over from Isaac Simms)
-
-- Prepare geo-keyword topics, pool results, and benchmark the retrieval methods.
-- Coordinate independent relevance grading and report the final evaluation.
+- Took over part of the evaluation work from Isaac Simms. Prepared 25 geo-keyword topics, pooled results, and benchmarked BM25, distance-only, and hybrid retrieval using proxy relevance grades. Independent human grading is pending.
 
 All teammates will fine-tune the algorithm, fix integration issues, and prepare the final report.
 
