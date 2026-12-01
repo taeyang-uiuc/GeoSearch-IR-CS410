@@ -74,6 +74,38 @@ class HybridSearchTests(unittest.TestCase):
         first, second = results.hybrid_ranking
         self.assertLess(first.distance_meters, second.distance_meters)
 
+    def test_zero_spatial_weight_preserves_bm25_order_for_ties(self):
+        results = search_restaurants(
+            "coffee", 40.0, -88.0, 1_000,
+            spatial_candidates=lambda *_: self.candidates,
+            bm25_search=lambda *_: [
+                BM25Hit("farther-text-match", 10.0),
+                BM25Hit("nearby-text-match", 10.0),
+            ],
+            distance_decay=exponential_distance_decay(150),
+            spatial_weight=0,
+            top_k=1,
+        )
+
+        self.assertEqual(results.hybrid_ranking, results.bm25_ranking[:1])
+        self.assertEqual(results.hybrid_ranking[0].restaurant_id, "farther-text-match")
+
+    def test_rejects_nonfinite_ranking_inputs_before_retrieval(self):
+        def unexpected_retrieval(*args):
+            self.fail("Invalid parameters should be rejected before retrieval")
+
+        for name, value in [("radius_meters", float("inf")), ("spatial_weight", float("nan"))]:
+            with self.subTest(parameter=name), self.assertRaisesRegex(ValueError, "finite"):
+                params = dict(radius_meters=1_000, spatial_weight=0.25)
+                params[name] = value
+                search_restaurants(
+                    "coffee", 40.0, -88.0,
+                    spatial_candidates=unexpected_retrieval,
+                    bm25_search=unexpected_retrieval,
+                    distance_decay=exponential_distance_decay(150),
+                    **params,
+                )
+
     def test_returns_no_results_without_spatial_candidates(self):
         results = search_restaurants(
             "coffee",

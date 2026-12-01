@@ -67,6 +67,8 @@ The build writes `geosearch_work/index`. Use `--rebuild` on the build command af
 
 The hybrid CLI prints both rankings and a hybrid JSON array by default. Add `--json` to emit one JSON object with `bm25_ranking` and `hybrid_ranking` for scripts. Each result includes the restaurant ID, name, address, distance in meters, raw BM25 score, spatial score, and final score. The array order gives the rank. For evaluation runs, set `--top-k` and `--candidate-limit` to the desired return and candidate depths, with the candidate depth at least as large as the return depth. In JSON mode, a query with no eligible results returns two empty arrays.
 
+To compare the two ranking orders without changing the geographic filter, run with `--spatial-weight 0` and a positive `--bm25-weight`. In this mode, the hybrid output follows the radius-filtered BM25 order exactly, including ties. The default weights remain 0.75 for BM25 and 0.25 for distance decay.
+
 Run the integration tests with:
 
 ```bash

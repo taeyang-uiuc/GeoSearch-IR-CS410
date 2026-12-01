@@ -10,7 +10,7 @@ documents using a distance-decay score.
 from __future__ import annotations
 
 from dataclasses import dataclass
-from math import asin, cos, exp, radians, sin, sqrt
+from math import asin, cos, exp, isfinite, radians, sin, sqrt
 from typing import Callable, Iterable, Mapping, Protocol, Sequence
 
 
@@ -90,14 +90,14 @@ def haversine_meters(
         * cos(second_latitude_radians)
         * sin(longitude_delta / 2) ** 2
     )
-    return 2 * EARTH_RADIUS_METERS * asin(sqrt(haversine_value))
+    return 2 * EARTH_RADIUS_METERS * asin(sqrt(min(1.0, haversine_value)))
 
 
 def exponential_distance_decay(scale_meters: float) -> DistanceDecay:
     """Create a score function whose value decays from 1 as distance increases."""
 
-    if scale_meters <= 0:
-        raise ValueError("scale_meters must be greater than zero")
+    if not isfinite(scale_meters) or scale_meters <= 0:
+        raise ValueError("scale_meters must be finite and greater than zero")
 
     return lambda distance_meters: exp(-distance_meters / scale_meters)
 
@@ -173,15 +173,19 @@ def search_restaurants(
             )
         )
 
-    hybrid_ranking = sorted(
-        results,
-        key=lambda result: (
-            -result.final_score,
-            -result.bm25_score,
-            result.distance_meters,
-            result.restaurant_id,
-        ),
-    )[:top_k]
+    # A zero spatial weight is the radius-filtered BM25 control, including ties.
+    if spatial_weight == 0:
+        hybrid_ranking = results[:top_k]
+    else:
+        hybrid_ranking = sorted(
+            results,
+            key=lambda result: (
+                -result.final_score,
+                -result.bm25_score,
+                result.distance_meters,
+                result.restaurant_id,
+            ),
+        )[:top_k]
 
     return HybridSearchResult(bm25_ranking=results, hybrid_ranking=hybrid_ranking)
 
@@ -263,10 +267,12 @@ def _validate_query_parameters(
         raise ValueError("latitude must be between -90 and 90")
     if not -180 <= longitude <= 180:
         raise ValueError("longitude must be between -180 and 180")
-    if radius_meters <= 0:
-        raise ValueError("radius_meters must be greater than zero")
+    if not isfinite(radius_meters) or radius_meters <= 0:
+        raise ValueError("radius_meters must be finite and greater than zero")
     if candidate_limit <= 0 or top_k <= 0:
         raise ValueError("candidate_limit and top_k must be greater than zero")
+    if not isfinite(bm25_weight + spatial_weight):
+        raise ValueError("ranking weights must have a finite sum")
     if bm25_weight < 0 or spatial_weight < 0:
         raise ValueError("ranking weights must not be negative")
     if bm25_weight + spatial_weight == 0:
