@@ -1,0 +1,732 @@
+topic	venue_id	name	address	distance_m	label	attribute_value	human_grade
+LV01	6yhhRjPaBMhUye8QWxslzA	Campo de Fiori Restaurant	3317 Bloor Street W, Toronto, ON	3128419	italian		
+LV01	74C1z6cqEdvJVgETTcEodw	Portofino by Chef Michael LaPlaca	3400 Las Vegas Blvd S, Las Vegas, NV	522	italian		
+LV01	AZlnpvILz5cEWJifjr2CSQ	Roma Deli II and Wine Shop	8524 W Sahara Ave, Las Vegas, NV	10034	italian		
+LV01	B_78aIW4rO4kLN1SeSQPCw	Caffe Francesco	3413 26 Avenue SW, Calgary, AB	1659928	italian		
+LV01	Cu5icjH_psCatgvN4fU1-A	Carnaval Court Bar & Grill	3475 Las Vegas Blvd S, Las Vegas, NV	177	american (new)		
+LV01	F2daTLKFb2-hG5ysrJIQ5Q	Regale Ristorante Italiano	3850 Las Vegas Blvd S, Las Vegas, NV	2398	italian		
+LV01	FqXwm6UpihHY7Ha-pr4y6Q	Pasta Mia West	4455 W Flamingo Rd, Las Vegas, NV	2895	italian		
+LV01	KK20vQwAATFwDDUPQ6A8uw	Kara Mia	3175 Rutherford Road, Unit 39, Vaughan, ON	3128197	italian		
+LV01	NFOj3uboFzeNF5X-dWUd_w	"b""Ming's Table"""	"b""Harrah's Las Vegas, 3475 Las Vegas Blvd S"", Las Vegas, NV"	64	chinese		
+LV01	QfD_KzfBGRZ1OLu1Vs1rrA	Pasta Cucina	Palace Station Hotel & Casino, 2420 W Sahara Ave, Las Vegas, NV	2747	italian		
+LV01	QrO_VmwDfdO5NzfmBeNhQw	"b""That's Italian Ristorante"""	2 Tall Grass Trail, Unit 4, Woodbridge, ON	3125086	italian		
+LV01	SN6mvy2vbXL0F_CYFkx8zg	La Scala	1020 E Desert Inn Rd, Las Vegas, NV	2858	italian		
+LV01	Zdg1CnOe2zVDf5Egzf9RXw	"b""Denny's"""	3397 S Las Vegas Blvd, Las Vegas, NV	191	american (traditional)		
+LV01	bX4gfj2Kj22Lwm-nSsnnfg	"b""Ferrucci's Old Tyme Italian Market"""	20910 Torrence Chapel Rd, Cornelius, NC	3077394	italian		
+LV01	bqDFZDfDPdCut0CbybDUrA	Fresco Italiano	3000 Paradise Rd, Las Vegas, NV	2470	italian		
+LV01	dusNIzdCaH6EoLl2hRy6cQ	Chipotle Mexican Grill	3475 Las Vegas Blvd S, Las Vegas, NV	159	mexican		
+LV01	esBRj9uPRzwxaW4Lz1XGLA	Oyster Bar	3475 S Las Vegas Blvd, Las Vegas, NV	177	italian		
+LV01	i7VXx6AGmXtujc0kC1mUrw	"b""Capozzoli's Italian Restaurant"""	3333 S Maryland Pkwy, Las Vegas, NV	3086	italian		
+LV01	j7ooAJoKOgjT1_ARsFECZg	Kabob Empire	3377 S Las Vegas Blvd, Las Vegas, NV	226	mediterranean		
+LV01	lVULxfPrpjnlOzF_jilRAA	"b""Tacos N' Ritas"""	3355 S Las Vegas Blvd, Las Vegas, NV	245	mexican		
+LV01	n4E8ltk6CidI4_9s5STVtA	Primeburger	3355 Las Vegas Blvd S, Las Vegas, NV	216	american (new)		
+LV01	pnYsk9eW1FMxqWQWLdDZeA	Mardenelys Ristorante	223 E Brown Rd, Mesa, AZ	427039	italian		
+LV01	qABb9Wzdn51VcNHdp_Qhpg	Tintoretto Restaurant and Bakery	3355 Las Vegas Blvd S, Las Vegas, NV	242	italian		
+LV01	qSiKisj5b7nhG_NzoGEzew	DeVitis Italian Market	560 E Tallmadge Ave, Akron, OH	2958874	italian		
+LV01	qtc1YZix_5lHBJTZq7DOpA	Zeffirino	3377 Las Vegas Blvd S, Ste 2095, The Venetian, Las Vegas, NV	245	italian		
+LV01	s2X_2ri_9Krm0xuciKCR-Q	Bacio	3801 S Las Vegas Blvd, Las Vegas, NV	2330	italian		
+LV01	w2b0ve7xpuCQkwYICFIUOg	Pasta Shop Ristorante	2525 W Horizon Ridge Pkwy, Las Vegas, NV	14331	italian		
+LV01	y8Yake6yYKAzoi23l8Vezg	"b""Ristorante L'Antipasto"""	8001 Weston Road, Woodbridge, ON	3127159	italian		
+LV01	yNVcnSaMSrTmjJBMrHTy9w	"b""Battista's Hole In the Wall"""	4041 Linq Ln, Las Vegas, NV	558	italian		
+LV02	0VQqe49KJYsBT0klrkCzhg	Sushi-Bar Miki	5032 16 Avenue NW, Calgary, AB	1664755	japanese		
+LV02	BFZ4mqQ3hRKxzbdOU2Nrqw	Togoshi Ramen	855 E Twain Ave, Ste 107, Las Vegas, NV	2289	japanese		
+LV02	Cu5icjH_psCatgvN4fU1-A	Carnaval Court Bar & Grill	3475 Las Vegas Blvd S, Las Vegas, NV	177	american (new)		
+LV02	D1BrHyiZON7u_ef-qt4_Uw	Yagyu Yakiniku	4355 W Spring Mountain Rd, Ste 107, Las Vegas, NV	2591	japanese		
+LV02	H3k_f3eDxUfLvTInwRpM0Q	"b""Yang's Izakaya & Japanese Cuisine"""	8432 Leslie Street, Unit 110, Markham, ON	3140712	japanese		
+LV02	LxiwqfN59A1pDdYd7NyJQQ	Biir\xc5\xab	1433 City Councillors, Montr\xc3\xa9al, QC	3608682	japanese		
+LV02	NFOj3uboFzeNF5X-dWUd_w	"b""Ming's Table"""	"b""Harrah's Las Vegas, 3475 Las Vegas Blvd S"", Las Vegas, NV"	64	chinese		
+LV02	R9gRb3T8t-eIKlOtMPShuA	Udon Monzo	3889 Spring Mountain Rd, Las Vegas, NV	2060	japanese		
+LV02	RSOinkOUpxm0mGw1IWr4Xw	Katsuya	2535 S Las Vegas Blvd, Las Vegas, NV	2786	japanese		
+LV02	SZmei3pS7PxeIiPCQ5n3HQ	Honmachi	1263 E. Silverado Ranch Blvd., # 106, Las Vegas, NV	12308	japanese		
+LV02	Thx8WO-qqYJmEKssu4g9SA	Sushi On Rainbow	6870 Spring Mountain Rd, Ste 6, Las Vegas, NV	6525	japanese		
+LV02	Zdg1CnOe2zVDf5Egzf9RXw	"b""Denny's"""	3397 S Las Vegas Blvd, Las Vegas, NV	191	american (traditional)		
+LV02	_Erx5QMUj8TdMT31tzAXSg	Tokyo Grill	5175 Yonge Street, 1F, Toronto, ON	3137843	japanese		
+LV02	aDdRJfw76fLSWV2C09FLTw	Sandown Market West	826 Browns Line, Etobicoke, ON	3125916	japanese		
+LV02	dNqGe41LcgctWZbV5uerog	J Sake Bar	4459 W Flamingo Rd, Las Vegas, NV	2882	japanese		
+LV02	dusNIzdCaH6EoLl2hRy6cQ	Chipotle Mexican Grill	3475 Las Vegas Blvd S, Las Vegas, NV	159	mexican		
+LV02	esBRj9uPRzwxaW4Lz1XGLA	Oyster Bar	3475 S Las Vegas Blvd, Las Vegas, NV	177	italian		
+LV02	fB4cb6uvz-QngtYP0fbfAw	Tokyo Japanese Restaurant	953 E Sahara Ave, Ste E14, Las Vegas, NV	3705	japanese		
+LV02	fWEfX14W2_7GDOJBSQQU9Q	Ichiban Sushi	3645 Las Vegas Blvd S, Las Vegas, NV	642	japanese		
+LV02	gCr_bfJG-c8Al3UADWBClg	Tora Sushi	3160 Steeles Avenue E, Unit 6, Markham, ON	3143608	japanese		
+LV02	gZvwCOaMhxFXXNvy1q9_LA	Marusan Comptoir Japonais	401 Rue Notre-Dame O, Montr\xc3\xa9al, QC	3609394	japanese		
+LV02	i7__R4dmGUayzNB939Zm0A	Shuseki	5115 W Spring Mountain Rd, Ste 117, Las Vegas, NV	3789	japanese		
+LV02	j7ooAJoKOgjT1_ARsFECZg	Kabob Empire	3377 S Las Vegas Blvd, Las Vegas, NV	226	mediterranean		
+LV02	lVULxfPrpjnlOzF_jilRAA	"b""Tacos N' Ritas"""	3355 S Las Vegas Blvd, Las Vegas, NV	245	mexican		
+LV02	m1BL2XSBqnqP1qfmbrKmug	Okada	Wynn Resort, 3131 Las Vegas Blvd S, Las Vegas, NV	850	japanese		
+LV02	mRxUCEoUUe-XsEYS1SlrTA	New Tokyo Food Market	3435 W Northern Ave, Phoenix, AZ	397827	japanese		
+LV02	n4E8ltk6CidI4_9s5STVtA	Primeburger	3355 Las Vegas Blvd S, Las Vegas, NV	216	american (new)		
+LV02	qABb9Wzdn51VcNHdp_Qhpg	Tintoretto Restaurant and Bakery	3355 Las Vegas Blvd S, Las Vegas, NV	242	italian		
+LV02	qtc1YZix_5lHBJTZq7DOpA	Zeffirino	3377 Las Vegas Blvd S, Ste 2095, The Venetian, Las Vegas, NV	245	italian		
+LV02	tv4nFQ-1a8Lm9B-tIpBjyg	Shin Yakitori House	5255 S Decatur Blvd, Ste 118, Las Vegas, NV	4441	japanese		
+LV03	BToSTEiaK94G3h5_XROEcA	La Poblanita Mexican Restaurant & Candy Store	1925 Westinghouse Blvd, Charlotte, NC	3079947	mexican	True	
+LV03	Cu5icjH_psCatgvN4fU1-A	Carnaval Court Bar & Grill	3475 Las Vegas Blvd S, Las Vegas, NV	177	american (new)	True	
+LV03	DaVTuhzi6EgWStb2eAjNjA	Presidio Cocina Mexicana	519 W Thomas Rd, Phoenix, AZ	407029	mexican	False	
+LV03	FrD2YPxoDLA6XX-sLifiXg	Buds Mexican Food	2147 N Cherry Rd, Rock Hill, SC	3078323	mexican	True	
+LV03	GyXSPlq4aj0Uxm-UJYnGCA	Taqueria Santa Cruz	4023 S Maryland Pkwy, Las Vegas, NV	2730	mexican	False	
+LV03	LQZ2yBIAFmXYbDD0Z2Nhug	La Gloria	3570 Las Vegas Blvd S, Las Vegas, NV	624	mexican	False	
+LV03	NFOj3uboFzeNF5X-dWUd_w	"b""Ming's Table"""	"b""Harrah's Las Vegas, 3475 Las Vegas Blvd S"", Las Vegas, NV"	64	chinese	False	
+LV03	T6mV9V8sfyW3Wj5tsKgabw	Taqueria El Paisano	3300 S Decatur Blvd, Ste 1, Las Vegas, NV	3528	mexican	False	
+LV03	ZbqQ_7In2l6A-k6ITz0uCw	Mazatlan Mexican Restaurant 2	7917 Natalie Commons Dr, Denver, NC	3066843	mexican	False	
+LV03	Zdg1CnOe2zVDf5Egzf9RXw	"b""Denny's"""	3397 S Las Vegas Blvd, Las Vegas, NV	191	american (traditional)	False	
+LV03	cM4R0NNWdS2NSZga7bxCRQ	Lasalsa Fresh Mexican Grill	2901 Las Vegas Blvd S, Las Vegas, NV	1965	mexican	False	
+LV03	dYZqJ2S1ND9KghLIKJg71g	Tacos El Burrito Loco	2401 S Valley View Blvd, Las Vegas, NV	3456	mexican	True	
+LV03	dusNIzdCaH6EoLl2hRy6cQ	Chipotle Mexican Grill	3475 Las Vegas Blvd S, Las Vegas, NV	159	mexican	True	
+LV03	eiRH93Z6CbVekyyiE0BZFw	Street Foods - Food Trucks	2955 S Las Vegas Blvd, Ste 1, Las Vegas, NV	1700	mexican	True	
+LV03	esBRj9uPRzwxaW4Lz1XGLA	Oyster Bar	3475 S Las Vegas Blvd, Las Vegas, NV	177	italian	False	
+LV03	gTHo2aGgiG-jqy-_C2OhSg	Sol Tapatio	3901 S Maryland Pkwy, Las Vegas, NV	2872	mexican	False	
+LV03	j7ooAJoKOgjT1_ARsFECZg	Kabob Empire	3377 S Las Vegas Blvd, Las Vegas, NV	226	mediterranean	False	
+LV03	jBKJMUcMuBmHqe5_U7GQ0Q	El Campesino	4771 McKnight Rd, Pittsburgh, PA	3085639	mexican	True	
+LV03	k6EQholZjA03b-O6foAPCA	El Campesino	4063 William Penn Hwy, Monroeville, PA	3106062	mexican	False	
+LV03	kBgpdaS9joBXioj89zo1QA	El Toro	1104 N Cunningham Ave, Urbana, IL	2391231	mexican	True	
+LV03	lVULxfPrpjnlOzF_jilRAA	"b""Tacos N' Ritas"""	3355 S Las Vegas Blvd, Las Vegas, NV	245	mexican	False	
+LV03	lfXfxBms5z1nwzkxxLFBWg	Gardu\xc3\xb1os	Palms Casino Resort, 4321 W Flamingo Rd, Las Vegas, NV	2386	mexican	True	
+LV03	lgWm0tBWJZFK7pIrj5A68w	La Casa Latina Mexican & Latin Grill	101-1324 11 Ave SW, Calgary, AB	1661640	mexican	False	
+LV03	n-y6kw55Tn-5Get2TkWgeA	Rebozos	126 Rogers Road, Toronto, ON	3134391	mexican	False	
+LV03	n4E8ltk6CidI4_9s5STVtA	Primeburger	3355 Las Vegas Blvd S, Las Vegas, NV	216	american (new)	False	
+LV03	qABb9Wzdn51VcNHdp_Qhpg	Tintoretto Restaurant and Bakery	3355 Las Vegas Blvd S, Las Vegas, NV	242	italian	True	
+LV03	qtc1YZix_5lHBJTZq7DOpA	Zeffirino	3377 Las Vegas Blvd S, Ste 2095, The Venetian, Las Vegas, NV	245	italian	False	
+LV03	sSbhLkw1B58zLeUtv5lpaQ	Cilantros True Mexican Cuisine	3886 W Sahara Ave, Las Vegas, NV	3520	mexican	False	
+LV03	u4srHKh5fWAqhy4XMgjUBw	Paloma Family Restaurant	135 Whitefield Dr NE, Ste 7, Calgary, AB	1667054	mexican	False	
+LV03	vLO7WdSy53qYHXl_PiRf1w	"b""Don Miguel's"""	The Orleans Hotel & Casino, 4500 W Tropicana Ave, Las Vegas, NV	3306	mexican	False	
+LV04	9QtHDX71JnaQbmzWWVbi-A	"b""Quark's Bar & Restaurant"""	Star Trek The Experience, 3000 Paradise Rd, Las Vegas, NV	2444	american (new)	True	
+LV04	Cu5icjH_psCatgvN4fU1-A	Carnaval Court Bar & Grill	3475 Las Vegas Blvd S, Las Vegas, NV	177	american (new)	False	
+LV04	GYHaejDRFdUgyRm8X_g8rg	"b""Shay's"""	4007 Saint Clair Ave, Cleveland, OH	2944856	american (new)	True	
+LV04	K12EYif4vVDBno8S5RaWMQ	Mars Food	432 College Street, Toronto, ON	3137575	american (traditional)	True	
+LV04	MjB1mTO0Thw0csSIe5xxLg	"b""Mustang Sally's Diner"""	280 N Gibson Rd, Henderson, NV	15043	american (traditional)	True	
+LV04	NFOj3uboFzeNF5X-dWUd_w	"b""Ming's Table"""	"b""Harrah's Las Vegas, 3475 Las Vegas Blvd S"", Las Vegas, NV"	64	chinese	True	
+LV04	QGAv-8tj5i4m4G-HDMnIbA	The Griddle Caf\xc3\xa9	SLS Las Vegas, 2535 S. Las Vegas Blvd, Las Vegas, NV	2755	american (traditional)	True	
+LV04	QQnEZAmD_ezxMJ8Cavnu3w	"b""Kady's Coffee Shop"""	2901 S Las Vegas Blvd, Las Vegas, NV	1900	american (traditional)		
+LV04	R0ukZ5FgY_2Pn96Go5mftA	Johnny Rockets	3200 Las Vegas Blvd S, Las Vegas, NV	867	american (traditional)	True	
+LV04	ZDvS8DtnkYa8jY703MflEw	Badger Cafe	1801 E Tropicana Ave, Ste 8, Las Vegas, NV	4449	american (new)	True	
+LV04	Zdg1CnOe2zVDf5Egzf9RXw	"b""Denny's"""	3397 S Las Vegas Blvd, Las Vegas, NV	191	american (traditional)	True	
+LV04	ZjdcfPbkBVtMnXm8jLSV_A	"b""Tiffany's Cafe"""	1700 Las Vegas Blvd S, Las Vegas, NV	3738	american (traditional)	True	
+LV04	dusNIzdCaH6EoLl2hRy6cQ	Chipotle Mexican Grill	3475 Las Vegas Blvd S, Las Vegas, NV	159	mexican	True	
+LV04	esBRj9uPRzwxaW4Lz1XGLA	Oyster Bar	3475 S Las Vegas Blvd, Las Vegas, NV	177	italian	False	
+LV04	gHq85iAANw1eIOVzkzRrpg	Metro Diner	7305 S Rainbow Blvd, Ste 100, Las Vegas, NV	9746	american (traditional)	True	
+LV04	hOYHvwMm2Y-6iKvpaDZrJw	"b""Crouse's Family Diner"""	2709 Leechburg Rd, Lower Burrell, PA	3108052	american (traditional)	True	
+LV04	j7ooAJoKOgjT1_ARsFECZg	Kabob Empire	3377 S Las Vegas Blvd, Las Vegas, NV	226	mediterranean	True	
+LV04	jWv5GUtEp30OD5L5C8c2DQ	Mr. Mamas	5580 S Decatur Blvd, Ste 112, Las Vegas, NV	4828	american (traditional)	True	
+LV04	kXxSkjIByGp4X6-FIO8_Qw	The Diner at LVM Resort	8175 Arville St, Las Vegas, NV	9191	american (traditional)	True	
+LV04	lVULxfPrpjnlOzF_jilRAA	"b""Tacos N' Ritas"""	3355 S Las Vegas Blvd, Las Vegas, NV	245	mexican	True	
+LV04	n4E8ltk6CidI4_9s5STVtA	Primeburger	3355 Las Vegas Blvd S, Las Vegas, NV	216	american (new)	True	
+LV04	nlVjdQq9FzdQ3bfy-8y80g	The Dor-Stop Restaurant	1430 Potomac Ave, Pittsburgh, PA	3083773	american (traditional)	True	
+LV04	oiob4D6ukvLznGo47xSTCQ	The Village Diner	28149 Miles Rd, Orange, OH	2960129	american (traditional)	True	
+LV04	qABb9Wzdn51VcNHdp_Qhpg	Tintoretto Restaurant and Bakery	3355 Las Vegas Blvd S, Las Vegas, NV	242	italian	True	
+LV04	qtc1YZix_5lHBJTZq7DOpA	Zeffirino	3377 Las Vegas Blvd S, Ste 2095, The Venetian, Las Vegas, NV	245	italian	False	
+LV04	usYgG3D5SLGym90zTFG7QA	The Caravan Cafe	Sahara Hotel, 2535 Las Vegas Blvd S, Las Vegas, NV	2178	american (traditional)	True	
+LV04	w8RWhhuKxMiFCpvFvIQ3zg	Max Brenner	The Forum Shops at Caesars, 3500 Las Vegas Blvd, Las Vegas, NV	659	american (new)	True	
+LV04	wsuzuLD3KV7L8oMinLCI0A	"b""Merry Ann's Diner"""	1510 S Neil St, Champaign, IL	2387423	american (traditional)	True	
+LV04	yOx4Epa3NDDxS-ExC5Ya3g	"b""Kristina's Restaurant"""	9912 Lorain Ave, Cleveland, OH	2937452	american (traditional)	True	
+LV04	ybq76JnmovyueBmrxef-aQ	Augustus Cafe	"b""Caesar's Palace, 3570 Las Vegas Blvd"", Las Vegas, NV"	588	american (traditional)	True	
+LV05	1lRytuj8IdLMHDFl2LetxA	Fortunes	Palms Casino Resort, 4321 W Flamingo Rd, Las Vegas, NV	2580	chinese	True	
+LV05	31mm5EtlmT4557BTYAFOrA	China Gourmet	5150 Spring Mountain Rd, Ste 15, Las Vegas, NV	3797	chinese	True	
+LV05	5OqrwhtZ3mcmUSwLINZTWQ	Blossom	3730 Las Vegas Blvd S, Las Vegas, NV	1604	chinese	False	
+LV05	9Z_6rRy7Tl_C6HIgm7y6FA	Grand Dragon	4730 W Olive Ave, Glendale, AZ	394839	chinese	True	
+LV05	9sFPbD1PUGmyg0CNdkBEew	Fortune House Restaurant	2598 Birchmount Rd, Toronto, ON	3146773	chinese	True	
+LV05	Cu5icjH_psCatgvN4fU1-A	Carnaval Court Bar & Grill	3475 Las Vegas Blvd S, Las Vegas, NV	177	american (new)	False	
+LV05	H_eO04NZAQIDcbtFQ4BUag	Bobo China	8465 W Sahara Ave, Las Vegas, NV	9845	chinese	True	
+LV05	NFOj3uboFzeNF5X-dWUd_w	"b""Ming's Table"""	"b""Harrah's Las Vegas, 3475 Las Vegas Blvd S"", Las Vegas, NV"	64	chinese	True	
+LV05	PV1lnCp6_OVsR93El679BQ	Papa Jackie	4745 Boulevard Grande All\xc3\xa9e, Brossard, QC	3617466	chinese	True	
+LV05	X2zVoSi1X-Hgz_95hzvF8w	Dragon Express	9815 Sam Furr Rd, Huntersville, NC	3079637	chinese	True	
+LV05	ZB4ViCkUyJ4j-cJjOQ-N4A	Three Villages Restaurant	5115 W Spring Mountain Rd, Las Vegas, NV	3787	chinese	True	
+LV05	Zdg1CnOe2zVDf5Egzf9RXw	"b""Denny's"""	3397 S Las Vegas Blvd, Las Vegas, NV	191	american (traditional)	True	
+LV05	Zj3hKT7KlKSCAb4XCz4dgQ	Lao Ching Hing	Cofco Chinese Cultural Ctr, 668 N 44th St, Phoenix, AZ	414967	chinese	True	
+LV05	_28WWtPWNYlxzl-GY9Gvog	Spicy City	4125 Spring Moutain Rd, Las Vegas, NV	2452	chinese	True	
+LV05	_P-N2rDIJ2kHTPstjUWByQ	Golden Ginger	133 Broad St, Elyria, OH	2908263	chinese	True	
+LV05	dusNIzdCaH6EoLl2hRy6cQ	Chipotle Mexican Grill	3475 Las Vegas Blvd S, Las Vegas, NV	159	mexican	True	
+LV05	eHgxuooEDnjsmmckxPcKHQ	Mah Jong	3700 W Flamingo Rd, Las Vegas, NV	1408	chinese	True	
+LV05	esBRj9uPRzwxaW4Lz1XGLA	Oyster Bar	3475 S Las Vegas Blvd, Las Vegas, NV	177	italian	True	
+LV05	fuk8V-SmFO0xRyC9eMDarw	China Garden Restaurant	200 Bloor Street W, Toronto, ON	3138598	chinese	True	
+LV05	iRFaq249LVEFGeXLzPULnQ	Diamond Chinese Restaurant	3449 Industrial Rd, Las Vegas, NV	965	chinese	True	
+LV05	j7ooAJoKOgjT1_ARsFECZg	Kabob Empire	3377 S Las Vegas Blvd, Las Vegas, NV	226	mediterranean	True	
+LV05	jDehhKtVZa62k32WHbnc2A	China Star	Mcintyre Square Shopping Ctr, 3200 McIntyre Square Dr, Pittsburgh, PA	3084633	chinese	True	
+LV05	lVULxfPrpjnlOzF_jilRAA	"b""Tacos N' Ritas"""	3355 S Las Vegas Blvd, Las Vegas, NV	245	mexican	True	
+LV05	mhDG_wtuyTDr-c0rgfEMpQ	Ru Yi Noodle House	3743 S Las Vegas Blvd, Ste 106, Las Vegas, NV	1483	chinese	True	
+LV05	mwKixosYQq8zyx2YAvrkPw	Noble House	60 W Streetsboro St, Hudson, OH	2963174	chinese	True	
+LV05	n4E8ltk6CidI4_9s5STVtA	Primeburger	3355 Las Vegas Blvd S, Las Vegas, NV	216	american (new)	True	
+LV05	qABb9Wzdn51VcNHdp_Qhpg	Tintoretto Restaurant and Bakery	3355 Las Vegas Blvd S, Las Vegas, NV	242	italian	True	
+LV05	qtc1YZix_5lHBJTZq7DOpA	Zeffirino	3377 Las Vegas Blvd S, Ste 2095, The Venetian, Las Vegas, NV	245	italian	True	
+LV05	vAh6WNioOEw7G9tGhd_JQw	Food Express Chinese Restaurant	2003 S Decatur Blvd, Ste B, Las Vegas, NV	4728	chinese	True	
+LV05	vx4YAA02Qz6khRD1fZ1MFA	Ping Pang Pong	4000 W Flamingo Rd, Las Vegas, NV	2140	chinese	True	
+TO01	0VQqe49KJYsBT0klrkCzhg	Sushi-Bar Miki	5032 16 Avenue NW, Calgary, AB	2717952	japanese		
+TO01	0cXP1HGWMtKoxcmUR4KSjg	Kid Lee	100 King Street W, Toronto, ON	187	asian fusion		
+TO01	1XCR1GxL44O2hg3ehRwtMA	Szechuan Express BAC	333 Bay St, Unit 6, Toronto, ON	56	chinese		
+TO01	1tsUXKaHQ20rnfXMAdLUmA	Daio Japanese Restaurant	45 Carlton Street, Toronto, ON	1295	japanese		
+TO01	308f__iS3Qw_qhnda6IVPw	Hiro Sushi Restaurant	171 King Street E, Toronto, ON	690	japanese		
+TO01	7PK9PIdWdPtAp0gB31hO7Q	Sunset Grill	1 Richmond St W, Toronto, ON	164	canadian (new)		
+TO01	BpZ7UWjNmJFJlu7m_vS6nw	Sweet Lulu	350 Bay Street, Toronto, ON	114	asian fusion		
+TO01	Cu9fWbuFQKwVY13Spe5FiA	Oriental Gourmet House	12 Temperance Street, Toronto, ON	120	chinese		
+TO01	FcNtrDGaWmkDzlHaq9F1UQ	Szechuan Szechuan Fine Chinese Cuisine	100 King Street W, Toronto, ON	195	chinese		
+TO01	FhzGEjtX4ieb2BzpKy_hGQ	Sake Sushi Bar	699 Bloor Street W, Toronto, ON	3374	japanese		
+TO01	H3k_f3eDxUfLvTInwRpM0Q	"b""Yang's Izakaya & Japanese Cuisine"""	8432 Leslie Street, Unit 110, Markham, ON	21389	japanese		
+TO01	HUYEadSbGSQNHXFmT2Ujjw	Manpuku Japanese Eatery	105 McCaul Street, Unit 29-31, Toronto, ON	966	japanese		
+TO01	LC7sXugc_BkKuZa2ghUhkQ	Kobo Nobu	786 Broadview Avenue, Toronto, ON	3453	japanese		
+TO01	LxiwqfN59A1pDdYd7NyJQQ	Biir\xc5\xab	1433 City Councillors, Montr\xc3\xa9al, QC	504225	japanese		
+TO01	RqOgBMpKYdsEOmBVmFXe3g	Ryus Noodle Bar	786 Broadview Avenue, Toronto, ON	3456	japanese		
+TO01	SZmei3pS7PxeIiPCQ5n3HQ	Honmachi	1263 E. Silverado Ranch Blvd., # 106, Las Vegas, NV	3142345	japanese		
+TO01	TWHHpmnVE3-Y9tL5itxpVg	"b""Uncle Tetsu's Japanese Cheesecake"""	65 Front Street W, Unit 222, Toronto, ON	522	japanese		
+TO01	Thx8WO-qqYJmEKssu4g9SA	Sushi On Rainbow	6870 Spring Mountain Rd, Ste 6, Las Vegas, NV	3145179	japanese		
+TO01	_AVXgkX4DiNQAQj_3tNhFQ	Locale Mercatto	330 Bay Street, Toronto, ON	95	italian		
+TO01	_Erx5QMUj8TdMT31tzAXSg	Tokyo Grill	5175 Yonge Street, 1F, Toronto, ON	13600	japanese		
+TO01	aDdRJfw76fLSWV2C09FLTw	Sandown Market West	826 Browns Line, Etobicoke, ON	14304	japanese		
+TO01	emIpCWPxCdyuGtjVIK0LEg	Sakura Japanese Restaurant	109 McCaul Street, Toronto, ON	970	japanese		
+TO01	gCr_bfJG-c8Al3UADWBClg	Tora Sushi	3160 Steeles Avenue E, Unit 6, Markham, ON	18616	japanese		
+TO01	gZvwCOaMhxFXXNvy1q9_LA	Marusan Comptoir Japonais	401 Rue Notre-Dame O, Montr\xc3\xa9al, QC	504759	japanese		
+TO01	jD4N1xRFZrcSxAfoKEqd6A	Kaiseki-Sakura	556 Church St, Toronto, ON	1769	japanese		
+TO01	mRxUCEoUUe-XsEYS1SlrTA	New Tokyo Food Market	3435 W Northern Ave, Phoenix, AZ	3035332	japanese		
+TO01	mZRKH9ngRY92bI_irrHq6w	Richmond Station	1 Richmond Street W, Toronto, ON	163	canadian (new)		
+TO01	ryEwIARbKHvb0lCkAam8dQ	Sud Forno	132 Yonge Street, Toronto, ON	141	italian		
+TO01	t41_VSBs7akY2POWNtzqxw	Gyugyuya	177 Dundas Street W, Toronto, ON	765	japanese		
+TO01	tBnkwWamzdO6X25sfV0Fyg	Pizzaiolo	104 Yonge Street, Toronto, ON	123	italian		
+TO02	0cXP1HGWMtKoxcmUR4KSjg	Kid Lee	100 King Street W, Toronto, ON	187	asian fusion	False	
+TO02	1XCR1GxL44O2hg3ehRwtMA	Szechuan Express BAC	333 Bay St, Unit 6, Toronto, ON	56	chinese	True	
+TO02	5nie8WoCB-MpEYT5uE6t4A	Toni Bulloni	156 Cumberland Street, Toronto, ON	2463	italian	True	
+TO02	7PK9PIdWdPtAp0gB31hO7Q	Sunset Grill	1 Richmond St W, Toronto, ON	164	canadian (new)	False	
+TO02	9Eghhu_LzEJgDKNgisf3rg	SCADDABUSH Italian Kitchen & Bar	382 Yonge Street, Unit #7, Toronto, ON	1038	italian	True	
+TO02	BcK6nlLOs0RC3hxeVLaNdg	"b""Brigantino's"""	401 Danforth Avenue, Toronto, ON	3814	italian	True	
+TO02	BpZ7UWjNmJFJlu7m_vS6nw	Sweet Lulu	350 Bay Street, Toronto, ON	114	asian fusion	False	
+TO02	Cu9fWbuFQKwVY13Spe5FiA	Oriental Gourmet House	12 Temperance Street, Toronto, ON	120	chinese	True	
+TO02	FcNtrDGaWmkDzlHaq9F1UQ	Szechuan Szechuan Fine Chinese Cuisine	100 King Street W, Toronto, ON	195	chinese	True	
+TO02	I7Pd2UMYg4rttMsySPmwOQ	Times Square Neighborhood Italian Restaurant	13901 North 73rd St, Scottsdale, AZ	3015234	italian	True	
+TO02	IQVka-wzJmN3jw2W70aCzw	"b""Michelina's"""	3241 E Shea Blvd, Phoenix, AZ	3024014	italian	True	
+TO02	KY8J9dIOKD2vL0jdzUiuhg	"b""Adolfo's Restaurant"""	4770 Liberty Ave, Pittsburgh, PA	357709	italian	True	
+TO02	LYWMVX8lRMfIiUTm4jS-pw	Desserts Plus	8611 Weston Road, Woodbridge, ON	22666	italian	True	
+TO02	UkCVJrOlW1CPJ6go3teoJA	"b""Frankie's Italian Grille"""	800 E Morehead St, Charlotte, NC	946350	italian	True	
+TO02	WLixYfXWO1Q0b_L4PsQ-5w	"b""Lombardozzi's Restaurant"""	4786 Liberty Ave, Pittsburgh, PA	357733	italian	True	
+TO02	WQhFa6FJ2MSGGpol7oRWLQ	"b""Gaetano's Restaurant"""	6261 Mayfield Rd, Mayfield Heights, OH	291236	italian	True	
+TO02	_AVXgkX4DiNQAQj_3tNhFQ	Locale Mercatto	330 Bay Street, Toronto, ON	95	italian	True	
+TO02	al2KqniSxxbp_df7jnjdJw	The Appian Way	17149 E Amhurst Dr, Fountain Hills, AZ	2999853	italian		
+TO02	k9AaulyfonmUlkmI3uMiQQ	Capitol Trattoria Pizzeria	597 College Street, Toronto, ON	2786	italian	False	
+TO02	kp9IG_6UDGFn8HxlIDBusQ	"b""Alfredo's at the Inn Italian Restaurant"""	780 Beta Dr, Mayfield Village, OH	289179	italian	True	
+TO02	lPaMg95YRXAqiKMsfXsuEA	Carpano	492 College St, Toronto, ON	2489	italian	True	
+TO02	mZRKH9ngRY92bI_irrHq6w	Richmond Station	1 Richmond Street W, Toronto, ON	163	canadian (new)	True	
+TO02	oE1EuKY2GmpfIiSGy3YmGw	Ardo Restaurant	243 King Street E, Toronto, ON	936	italian	True	
+TO02	rkssUq0wCU51zqHS5VZ7bg	Bella Vista Trattoria & Wine Bar	660 College Street, Toronto, ON	2991	italian	True	
+TO02	ryEwIARbKHvb0lCkAam8dQ	Sud Forno	132 Yonge Street, Toronto, ON	141	italian	True	
+TO02	slguVsd_fIXyTkYQXNmANw	Alimento	522 King Street W, Toronto, ON	1511	italian	True	
+TO02	tBnkwWamzdO6X25sfV0Fyg	Pizzaiolo	104 Yonge Street, Toronto, ON	123	italian	False	
+TO02	uIuJGLPWli4dbomvANcuiQ	Ovest Cucina e Vineria	788 King Street W, Toronto, ON	2265	italian	True	
+TO02	wymUX-o-ytt31yUo_FI4-w	"b""Silvioni's Restaurant"""	2125 Babcock Blvd, Pittsburgh, PA	352862	italian	True	
+TO02	yBGqf8l9NOM3vZFnlxcgzQ	Vivoli	665 College St, Toronto, ON	2985	italian	True	
+TO03	09RUPz3SuUMtha65nUH3_g	Taste of Mediterranean	115 Front Street E, Toronto, ON	747	mediterranean	True	
+TO03	0cXP1HGWMtKoxcmUR4KSjg	Kid Lee	100 King Street W, Toronto, ON	187	asian fusion	True	
+TO03	1GulRRJaDG5SD5DfITqg-w	"b""Albion's Pizza Shawarma"""	1030 Bloor Street W, Toronto, ON	4314	mediterranean	True	
+TO03	1XCR1GxL44O2hg3ehRwtMA	Szechuan Express BAC	333 Bay St, Unit 6, Toronto, ON	56	chinese	True	
+TO03	2aeZ9Xm_mjia11jf1pg7QA	Green Corner Restaurant	1065 W Queen Creek Rd, Ste 2, Chandler, AZ	3030794	mediterranean	True	
+TO03	4eiQMRAP1eDWNK1QMpzT5w	Chickpeas Mediterranean Caf\xc3\xa9	6375 S Rainbow Blvd, Ste 101, Las Vegas, NV	3147983	mediterranean	True	
+TO03	7PK9PIdWdPtAp0gB31hO7Q	Sunset Grill	1 Richmond St W, Toronto, ON	164	canadian (new)	True	
+TO03	BpZ7UWjNmJFJlu7m_vS6nw	Sweet Lulu	350 Bay Street, Toronto, ON	114	asian fusion	True	
+TO03	Cu9fWbuFQKwVY13Spe5FiA	Oriental Gourmet House	12 Temperance Street, Toronto, ON	120	chinese	True	
+TO03	FcNtrDGaWmkDzlHaq9F1UQ	Szechuan Szechuan Fine Chinese Cuisine	100 King Street W, Toronto, ON	195	chinese	True	
+TO03	Yl2TN9c23ZGLUBSD9ks5Uw	Byblos	11 Duncan Street, Toronto, ON	708	mediterranean	False	
+TO03	Z8rT-KsNYYRBVK8j6x35FQ	Mediterranean House	1588 E Bethany Home Rd, Phoenix, AZ	3030268	mediterranean	True	
+TO03	ZUMhY0iU55KTIxzzMtj5sg	Cedar Grove Pizza	1708 12 Street NW, Calgary, AB	2712650	mediterranean	True	
+TO03	ZzEIraKkYkhWqnFu93Vf-g	The Mediterranean Grill	14880 N Northsight Blvd, Scottsdale, AZ	3012763	mediterranean	True	
+TO03	_AVXgkX4DiNQAQj_3tNhFQ	Locale Mercatto	330 Bay Street, Toronto, ON	95	italian	True	
+TO03	cvq9pn9arF1K8KQJ8IkfzQ	Rikkochez	341 Danforth Avenue, Toronto, ON	3706	mediterranean	True	
+TO03	gUrYm7z0g5a5_jdSXzi-HA	CAVA	8936 Jm Keynes Blvd, Charlotte, NC	934732	mediterranean	True	
+TO03	h-Il9oq7rJKkRTIEg9uIOw	Big Pita	115 Front Street, Toronto, ON	747	mediterranean	True	
+TO03	i3mZIwNi1EiJ7-1A8amoyw	Amena Bakery & Deli	2101 S Decatur Blvd, Ste 10, Las Vegas, NV	3141436	mediterranean	True	
+TO03	imDp2s4TANwV39FfYXTAEA	Bar Sybanne	229 Ossington Avenue, Toronto, ON	3264	mediterranean	True	
+TO03	mZRKH9ngRY92bI_irrHq6w	Richmond Station	1 Richmond Street W, Toronto, ON	163	canadian (new)	False	
+TO03	oIpR2He8uErAPmdwTwSJyQ	Crowded House	1161 Queen Street E, Toronto, ON	3977	mediterranean	True	
+TO03	oZLJaa78pf-FhlmjUqOpCQ	Freshii	100 Wellington Street, Toronto, ON	411	mediterranean	True	
+TO03	ryEwIARbKHvb0lCkAam8dQ	Sud Forno	132 Yonge Street, Toronto, ON	141	italian	True	
+TO03	saQQmDQQJ14BVkm_sg53UA	Zaytoon Restaurant	3655 S Durango Dr, Ste 11-14, Las Vegas, NV	3148392	mediterranean	True	
+TO03	tBnkwWamzdO6X25sfV0Fyg	Pizzaiolo	104 Yonge Street, Toronto, ON	123	italian	True	
+TO03	tj9pFG_hvwP2MvjjT-hEDQ	"b""Baba's Doner House"""	1120 Queen Street W, Toronto, ON	3570	mediterranean	True	
+TO03	wAgQDIQ0rznXc_N8XG8RPQ	650 Cafe Bistro	650 Bay Street, Unit 2, Toronto, ON	866	mediterranean	True	
+TO04	0cXP1HGWMtKoxcmUR4KSjg	Kid Lee	100 King Street W, Toronto, ON	187	asian fusion		
+TO04	1XCR1GxL44O2hg3ehRwtMA	Szechuan Express BAC	333 Bay St, Unit 6, Toronto, ON	56	chinese		
+TO04	2LrMcbRnJvp9BC22hgZulg	Okia	1091 Boulevard des Laurentides, Laval, QC	497937	asian fusion		
+TO04	3JxKzWquEbPC3yPIfoCiLw	Eest Asian Bistro	3145 N Dysart Rd, Ste C102, Avondale, AZ	3055791	asian fusion		
+TO04	7PK9PIdWdPtAp0gB31hO7Q	Sunset Grill	1 Richmond St W, Toronto, ON	164	canadian (new)		
+TO04	80zlpfsStM8emhxzHi2kXA	Indo: Asian Fusion	957 Liberty Ave, Pittsburgh, PA	360165	asian fusion		
+TO04	8EZ3V_eRfhTRCjpdTD2tug	"b""Hue's Kitchen"""	774 Yonge Street, Toronto, ON	2260	asian fusion		
+TO04	BpZ7UWjNmJFJlu7m_vS6nw	Sweet Lulu	350 Bay Street, Toronto, ON	114	asian fusion		
+TO04	BsFAotQQE1yRVVJEDADaJw	Kanpai Snack Bar	252 Carlton Street, Toronto, ON	1856	asian fusion		
+TO04	Cu9fWbuFQKwVY13Spe5FiA	Oriental Gourmet House	12 Temperance Street, Toronto, ON	120	chinese		
+TO04	DKMW5M-VI8QKA9YFuBvWtA	Sichuan Secret	585 Bloor Street W, Toronto, ON	3092	chinese		
+TO04	FcNtrDGaWmkDzlHaq9F1UQ	Szechuan Szechuan Fine Chinese Cuisine	100 King Street W, Toronto, ON	195	chinese		
+TO04	HvRUIjDdmM4VGnYpPEpI3w	Urumchi Ozgu Uyghur Restaurant	1133 Dundas Street E, Mississauga, ON	17686	asian fusion		
+TO04	L8Tr_t5lmAj8gDnOYDUdwA	Foreign Concept	1011 1st Street SW, Calgary, AB	2710795	asian fusion		
+TO04	Mmh4w2g2bSAkdSAFd_MH_g	Red Bowl	845 Stockbridge Dr, Fort Mill, SC	964870	asian fusion		
+TO04	Pkb75Ma72lVTiLQoqHQkqQ	Socialite Restaurant & Bar	276 Augusta Avenue, Toronto, ON	2018	asian fusion		
+TO04	Qtb4dHWSxOv8RjgBWrzukQ	9 Restaurant	9 Roncesvalles Avenue, Toronto, ON	5438	asian fusion		
+TO04	WeoNqKlbRXB5UREWL8eAaA	Saigon 88	1778 N Highland Rd, Mount Lebanon, PA	370814	asian fusion		
+TO04	X5ktZZOu3lcsb_XaJ-7NtA	East! Restaurant	240 Queen St W, Toronto, ON	848	thai		
+TO04	YCxRU8kBb58gAus4tFmziw	F\xc3\xa0n Boy at ASU	1290 S Normal Ave, Tempe, AZ	3027517	asian fusion		
+TO04	_AVXgkX4DiNQAQj_3tNhFQ	Locale Mercatto	330 Bay Street, Toronto, ON	95	italian		
+TO04	a-LXFw0SswqpJRxfzl9gsw	House of Moments	386 Carlaw Avenue, Toronto, ON	3541	asian fusion		
+TO04	fp8h0LdbO5WxiK41oYgZVA	Idle On Bloor	1063 Bloor St W, Toronto, ON	4381	asian fusion		
+TO04	g_cUmXSd3P7G5JJlfrXwmA	Creation	1221 The Plz, Charlotte, NC	944954	asian fusion		
+TO04	iKMLsX1Je7P3wAOEc9scDg	Origin	109 King Street E, Suite 107, Toronto, ON	499	asian fusion		
+TO04	mZRKH9ngRY92bI_irrHq6w	Richmond Station	1 Richmond Street W, Toronto, ON	163	canadian (new)		
+TO04	ryEwIARbKHvb0lCkAam8dQ	Sud Forno	132 Yonge Street, Toronto, ON	141	italian		
+TO04	snw9iNNLpFYZeHotW00uVA	Lee Restaurant	601 King Street W, Toronto, ON	1765	asian fusion		
+TO04	tBnkwWamzdO6X25sfV0Fyg	Pizzaiolo	104 Yonge Street, Toronto, ON	123	italian		
+TO04	vO4rIXzsK3aWn1EZ4cHwXQ	Mother Tongue	348 Adelaide Street W, Toronto, ON	1109	asian fusion		
+TO05	-zCZac2ZFuEJjpsAy4n3Gw	Kirkland Resto Bar	3874 Boulevard Saint-Charles, Pierrefonds, QC	480839	canadian (new)		
+TO05	0cXP1HGWMtKoxcmUR4KSjg	Kid Lee	100 King Street W, Toronto, ON	187	asian fusion		
+TO05	1XCR1GxL44O2hg3ehRwtMA	Szechuan Express BAC	333 Bay St, Unit 6, Toronto, ON	56	chinese		
+TO05	7PK9PIdWdPtAp0gB31hO7Q	Sunset Grill	1 Richmond St W, Toronto, ON	164	canadian (new)		
+TO05	BpZ7UWjNmJFJlu7m_vS6nw	Sweet Lulu	350 Bay Street, Toronto, ON	114	asian fusion		
+TO05	Cu9fWbuFQKwVY13Spe5FiA	Oriental Gourmet House	12 Temperance Street, Toronto, ON	120	chinese		
+TO05	FcNtrDGaWmkDzlHaq9F1UQ	Szechuan Szechuan Fine Chinese Cuisine	100 King Street W, Toronto, ON	195	chinese		
+TO05	OedNdVrDavAlUBV7d9oKXw	Porzia Restaurant	1314 Queen Street W, Toronto, ON	4211	canadian (new)		
+TO05	Ssj7rTGNUhYJ5H0GWtygzw	Eagles Nest Golf Club	10000 Dufferin St, Maple, ON	25464	american (traditional)		
+TO05	UNbuNOnps5MdKIIAdm00NQ	Keg Steakhouse & Bar	12 Church Street, Toronto, ON	581	canadian (new)		
+TO05	UTL4u14DC3z0GUXxC1OLYw	Broken Plate Kitchen & Bar	302 10 Street NW, Calgary, AB	2712251	mediterranean		
+TO05	YwRGdP_Vu4WDDT6eNNNROw	Chingu	5171 Avenue du Parc, Montr\xc3\xa9al, QC	502821	canadian (new)		
+TO05	_AVXgkX4DiNQAQj_3tNhFQ	Locale Mercatto	330 Bay Street, Toronto, ON	95	italian		
+TO05	aic7eCND9zYr3O4qwV3-mw	GameDay - Sports Bar on College	614 College Street, Toronto, ON	2844	canadian (new)		
+TO05	jIg5HBaYi-xPzYiZabVYsQ	The Roxton	379 Harbord Street, Toronto, ON	3569	canadian (new)		
+TO05	jnx6lEnHd3SeDNeRn87lvA	Johnny Jackson	587 College Street, Toronto, ON	2750	american (traditional)		
+TO05	khYLhkf3sVmnInIewT1T4Q	Kuzina	1137 17 Avenue SW, Calgary, AB	2712371	canadian (new)		
+TO05	mZRKH9ngRY92bI_irrHq6w	Richmond Station	1 Richmond Street W, Toronto, ON	163	canadian (new)		
+TO05	myJ6pgIhN42EQh2sAVXKoQ	Toma Burger Addiction	712 Queen Street W, Toronto, ON	2359	canadian (new)		
+TO05	oiV0qA2M06sXkHJgKVUnpw	The 8th Deadly Sin	6 Gloucester Street, Toronto, ON	1916	canadian (new)		
+TO05	ryEwIARbKHvb0lCkAam8dQ	Sud Forno	132 Yonge Street, Toronto, ON	141	italian		
+TO05	t7psd5uRy5NpadoONmTY7w	Tractor Foods	151 Yonge Street, Toronto, ON	202	canadian (new)		
+TO05	tBnkwWamzdO6X25sfV0Fyg	Pizzaiolo	104 Yonge Street, Toronto, ON	123	italian		
+TO05	tLLvs4hLVivrf2QWWSMlJQ	Loaded Pierogi	1044 Gerrard Street E, Toronto, ON	4099	canadian (new)		
+TO05	upZ9FEpOh1Pr_GY-rUh0vw	The Beverley Hotel	335 Queen Street W, Toronto, ON	964	canadian (new)		
+TO05	zeOJYl5UW4D5u3Vcj6QAoA	Azarias	3058 Bloor Street W, Toronto, ON	10722	canadian (new)		
+PH01	-dgUbX_lFqklJuf29A7piQ	Matador Restaurant	125 E Adams St, Phoenix, AZ	196	mexican		
+PH01	1hrX1vHaUgllWH6i876oAw	Mariachi Estrellas Del Pac\xc3\xadfico	nan, Phoenix, AZ	21	mexican		
+PH01	3nckoE7pTMaG_KlUUHWgWQ	Ni De Aqui Ni De Alla	nan, Phoenix, AZ	21	mexican		
+PH01	5cbsjFtrntUAeUx51FaFTg	Agave	10820 W Charleston Blvd, Las Vegas, NV	423661	mexican		
+PH01	89uU51kOiQXbJHVA3C6XMQ	"b""The Original Carolina's Mexican Food"""	1202 E Mohave St, Phoenix, AZ	2431	mexican		
+PH01	DaVTuhzi6EgWStb2eAjNjA	Presidio Cocina Mexicana	519 W Thomas Rd, Phoenix, AZ	3494	mexican		
+PH01	FrD2YPxoDLA6XX-sLifiXg	Buds Mexican Food	2147 N Cherry Rd, Rock Hill, SC	2850645	mexican		
+PH01	I3s2O5sWde89hTK5wLEsUw	Arizona Roadhouse 66	Sky Harbor International Airport, B Terminal, Gates 1-14, Phoenix, AZ	16	american (new)		
+PH01	JqMjfqxTffrHMabizYbVPA	El Portal	555 N Central Ave, Phoenix, AZ	515	mexican		
+PH01	R3B_ibZvlrgzch_UkYQkrg	Networks	122 N 2nd St, Phoenix, AZ	158	american (traditional)		
+PH01	ViFDeMpfxe0EdIgOhX48Kw	Urban Wok	100 N 3rd St, Phoenix, AZ	99	chinese		
+PH01	ZVQZUQqwO8lhFbT-EX5l0Q	Provecho	901 N 1st St, Phoenix, AZ	896	mexican		
+PH01	ZbqQ_7In2l6A-k6ITz0uCw	Mazatlan Mexican Restaurant 2	7917 Natalie Commons Dr, Denver, NC	2846039	mexican		
+PH01	cQNGkOyCvnIqs78vO8SGJQ	Compass Arizona Grill	122 N Second St, Phoenix, AZ	176	american (new)		
+PH01	eS29S_06lvsDW04wVrIVxg	Barrio Caf\xc3\xa9	2814 N 16th St, Phoenix, AZ	3819	mexican		
+PH01	eajXb034hm_9M6OgN47LKA	Tee Pee Tap Room	602 E Lincoln St, Phoenix, AZ	923	mexican		
+PH01	g8dhp6OvPOZb3GZDp-Eohw	Focoso	nan, Phoenix, AZ	21	italian		
+PH01	jBKJMUcMuBmHqe5_U7GQ0Q	El Campesino	4771 McKnight Rd, Pittsburgh, PA	2936577	mexican		
+PH01	k6EQholZjA03b-O6foAPCA	El Campesino	4063 William Penn Hwy, Monroeville, PA	2955757	mexican		
+PH01	kBgpdaS9joBXioj89zo1QA	El Toro	1104 N Cunningham Ave, Urbana, IL	2243131	mexican		
+PH01	kHpXJ2vciumu2KhNHg0hYA	"b""Majerle's Sports Grill"""	24 N 2nd St, Phoenix, AZ	207	american (traditional)		
+PH01	lgWm0tBWJZFK7pIrj5A68w	La Casa Latina Mexican & Latin Grill	101-1324 11 Ave SW, Calgary, AB	1963189	mexican		
+PH01	n-y6kw55Tn-5Get2TkWgeA	Rebozos	126 Rogers Road, Toronto, ON	3031571	mexican		
+PH01	pDewiJY6KCcZgLxxgxg13Q	Comedor Guadalajara	1830 S Central Ave, Phoenix, AZ	2317	mexican		
+PH01	u4srHKh5fWAqhy4XMgjUBw	Paloma Family Restaurant	135 Whitefield Dr NE, Ste 7, Calgary, AB	1967374	mexican		
+PH01	vx1gUYqYQE2O5rfOrUi-Cw	Hyatt Regency Phoenix	122 North 2nd St, Phoenix, AZ	158	american (new)		
+PH01	xRhO5lLaKbxG0IRHwYIc5w	"b""Romero's Mexican Food"""	2700 W Van Buren St, Phoenix, AZ	4446	mexican		
+PH01	xZhNZb01n9b4e2X7bZdoVQ	Mi Patio	3347 N 7th Ave, Phoenix, AZ	4339	mexican		
+PH01	ypFzLKsbvM-HjTfMQKQkSQ	Acapulco Mexican Grill	114 W Adams St, Ste 114, Phoenix, AZ	513	mexican		
+PH02	-dgUbX_lFqklJuf29A7piQ	Matador Restaurant	125 E Adams St, Phoenix, AZ	196	mexican	True	
+PH02	1hrX1vHaUgllWH6i876oAw	Mariachi Estrellas Del Pac\xc3\xadfico	nan, Phoenix, AZ	21	mexican		
+PH02	2A9gJkmWbBVoh6kK0jDlxA	La Pizza Bella	268 Freeport Rd, Ste 1, Pittsburgh, PA	2948345	italian	True	
+PH02	2IHmggMLM-hDq4dFmwgzDw	Streets of New York	16838 N 7th St, Phoenix, AZ	21007	italian	True	
+PH02	3nckoE7pTMaG_KlUUHWgWQ	Ni De Aqui Ni De Alla	nan, Phoenix, AZ	21	mexican	False	
+PH02	4cHJ1PfvCOsXRHuhzOlnLw	Genoa Pizza & Pasta	214 Moon Clinton Rd, Coraopolis, PA	2918131	italian	True	
+PH02	5pObrGpv1Is5WLDeOFSDIQ	Pizza Hut	702 N 1st St, Phoenix, AZ	689	italian	True	
+PH02	88YhJ1Dfh8Y3uD7YoAxfHw	Pita Pit	53 West Thomas Rd, Ste B, Phoenix, AZ	3393	mediterranean	True	
+PH02	FTZJjqK4h15PVZPaPWQ6AA	"b""Rosati's Pizza"""	20340 N Lake Pleasant Rd, Ste 105, Peoria, AZ	31182	italian	True	
+PH02	I3s2O5sWde89hTK5wLEsUw	Arizona Roadhouse 66	Sky Harbor International Airport, B Terminal, Gates 1-14, Phoenix, AZ	16	american (new)	False	
+PH02	J2lK3CpbCLJUXCc0OAPMsg	Cafe Verdi	2990 St Rose Pkwy, Henderson, NV	397807	italian	True	
+PH02	MuGSFckqsMI7mSZwTvsHhg	"b""Papino's Italian Restaurant"""	6601 Traveler Trl, Windsor, WI	2249454	italian	True	
+PH02	R3B_ibZvlrgzch_UkYQkrg	Networks	122 N 2nd St, Phoenix, AZ	158	american (traditional)	False	
+PH02	R_6ZdYGyq7W1EE2fXML30w	Cranberry Hills Eatery & Catering	3003 N Central Ave, Ste 118, Phoenix, AZ	3645	american (new)	True	
+PH02	ViFDeMpfxe0EdIgOhX48Kw	Urban Wok	100 N 3rd St, Phoenix, AZ	99	chinese	False	
+PH02	Wx0ll2UHZl7NBAOFeL4m0A	Cafe La Bella	2605 N 7th St, Phoenix, AZ	3040	italian		
+PH02	cQNGkOyCvnIqs78vO8SGJQ	Compass Arizona Grill	122 N Second St, Phoenix, AZ	176	american (new)	False	
+PH02	e-9f6vasnWh3z0uOq287Aw	Pizza Hut	2835 N 16th St, Ste 103, Phoenix, AZ	3917	italian	True	
+PH02	fg4tWjjvxUxBaMdKa0YAEw	"b""Pietro's Pizzaria"""	719 W Ingomar Rd, Pittsburgh, PA	2933066	italian	True	
+PH02	g8dhp6OvPOZb3GZDp-Eohw	Focoso	nan, Phoenix, AZ	21	italian		
+PH02	j2tHMM_6Mrq2qqiAlcPfzA	Arizona Authentic Pizza	1811 N 24th St, Phoenix, AZ	4240	american (new)	True	
+PH02	jAsvKe4-SteA-ZgyfVPoTQ	"b""Macayo's Mexican Restaurants"""	4001 N Central Ave, Phoenix, AZ	4756	mexican	False	
+PH02	kHpXJ2vciumu2KhNHg0hYA	"b""Majerle's Sports Grill"""	24 N 2nd St, Phoenix, AZ	207	american (traditional)	False	
+PH02	oryS4vX0xkKC4tOekgowDQ	The Old Spaghetti Factory	1418 N Central Ave, Phoenix, AZ	1631	italian	False	
+PH02	pXQV_vlMtQt---3W_do9Zg	"b""Maru's Pizza & Italian Bistro"""	8125 W Sahara Ave, Ste 170, Las Vegas, NV	418226	italian	True	
+PH02	pjpUOlJLlkIxBZ5BquA2PA	Pomo Pizzeria - Phoenix	705 N 1st St, Ste 120, Phoenix, AZ	686	italian	False	
+PH02	qZZ8VU1Bk-xCruEAZNwm6A	"b""Sainato's at Rivergate"""	1852 Columbus Rd, Cleveland, OH	2808313	italian	True	
+PH02	vx1gUYqYQE2O5rfOrUi-Cw	Hyatt Regency Phoenix	122 North 2nd St, Phoenix, AZ	158	american (new)	False	
+PH02	zBD6zc8YU-TA0_KJmN1tpA	"b""Rosati's Pizza"""	3370 S Hualapai Way, Las Vegas, NV	420042	italian	True	
+PH03	-dgUbX_lFqklJuf29A7piQ	Matador Restaurant	125 E Adams St, Phoenix, AZ	196	mexican		
+PH03	06lCNuSrCnaU6eq0EV4PYg	Province Urban Kitchen & Bar	333 N Central Ave, Phoenix, AZ	343	american (new)		
+PH03	1hrX1vHaUgllWH6i876oAw	Mariachi Estrellas Del Pac\xc3\xadfico	nan, Phoenix, AZ	21	mexican		
+PH03	3nckoE7pTMaG_KlUUHWgWQ	Ni De Aqui Ni De Alla	nan, Phoenix, AZ	21	mexican		
+PH03	6-gRHn1n11ATqWBrFTLnNA	Great American  Pub	9310 S Eastern Ave, Las Vegas, NV	398955	american (traditional)		
+PH03	GdgGAINCqMXqcuKd2nKEBg	Phoenix Art Museum	1625 N Central Ave, Phoenix, AZ	1882	american (new)		
+PH03	H9OZXoyTd2X8u8hqPfi4ZA	Sunrise Restaurant	8923 Albemarle Rd, Charlotte, NC	2875869	american (new)		
+PH03	HNy2_rt86gfZMCM4qsVvFw	Arts All American Cafe	1724 W Van Buren, Phoenix, AZ	2492	american (new)		
+PH03	I3s2O5sWde89hTK5wLEsUw	Arizona Roadhouse 66	Sky Harbor International Airport, B Terminal, Gates 1-14, Phoenix, AZ	16	american (new)		
+PH03	JtvdUCawl-oIKXU9G06Log	Jobot Coffee & Diner	333 E Roosevelt St, Phoenix, AZ	952	american (new)		
+PH03	MWwqWLoUKQNVm7b_YMPn5Q	The larder + the delta	200 W Portland St, Ste 101, Phoenix, AZ	1300	american (new)		
+PH03	R3B_ibZvlrgzch_UkYQkrg	Networks	122 N 2nd St, Phoenix, AZ	158	american (traditional)		
+PH03	R_6ZdYGyq7W1EE2fXML30w	Cranberry Hills Eatery & Catering	3003 N Central Ave, Ste 118, Phoenix, AZ	3645	american (new)		
+PH03	ViFDeMpfxe0EdIgOhX48Kw	Urban Wok	100 N 3rd St, Phoenix, AZ	99	chinese		
+PH03	_WvEXsx2eZ53lTWHlIx9kg	Blue Hound	2 E Jefferson St, Phoenix, AZ	436	american (new)		
+PH03	bVnghr_J0iXtAowceuAdlg	Ruby Tuesday	4550 E Cactus Rd, Phoenix, AZ	18722	american (traditional)		
+PH03	cQNGkOyCvnIqs78vO8SGJQ	Compass Arizona Grill	122 N Second St, Phoenix, AZ	176	american (new)		
+PH03	dIqMQYs6tmowQUygS8sQ6A	JoBot Coffee & Diner	918 N 5th St, Phoenix, AZ	952	american (new)		
+PH03	g8dhp6OvPOZb3GZDp-Eohw	Focoso	nan, Phoenix, AZ	21	italian		
+PH03	jSfnItqaOnEp2nenVF7fCg	Amuse Bouche	17058 W Bell Rd, Ste 104, Surprise, AZ	39201	american (new)		
+PH03	kHpXJ2vciumu2KhNHg0hYA	"b""Majerle's Sports Grill"""	24 N 2nd St, Phoenix, AZ	207	american (traditional)		
+PH03	mUxeC_AEDuQvuJTDA8IT_w	Fisher\xe2\x80\x99s American Tavern	28020 Miles Rd, Solon, OH	2825394	american (traditional)		
+PH03	pVOQoItV_JIOkhbVdQhEEQ	Sam-Pan Chinese Restaurant	14 W Pacific Ave, Henderson, NV	391746	chinese		
+PH03	qjLlFfu2pnJ9lVYlj-4QVg	The Maple Tree	6000 Spring Mountain Rd, Las Vegas, NV	414012	american (traditional)		
+PH03	sdKB_8mv4f0Vd4GKfQmqBQ	Nachobot	910 N 5th St, Phoenix, AZ	919	american (new)		
+PH03	siXCBrVFOXicbM2R-33-8w	The Grind	3961 E Camelback Rd, Phoenix, AZ	9510	american (new)		
+PH03	vx1gUYqYQE2O5rfOrUi-Cw	Hyatt Regency Phoenix	122 North 2nd St, Phoenix, AZ	158	american (new)		
+PH03	w55JY2w3ZhTh4hZxAPWTzw	Circa 1900	628 E Adams St., Phoenix, AZ	412	american (new)		
+PH03	zLcarNPsB3Z2olCEjwbLuQ	Shenanigans Bar & Grill	2244 W Bell Rd, Phoenix, AZ	21508	american (traditional)		
+PH03	zdoiA0CuVX_90K3ccYCdIQ	Morazan	5601 South Blvd, Charlotte, NC	2859857	american (new)		
+PH04	-dgUbX_lFqklJuf29A7piQ	Matador Restaurant	125 E Adams St, Phoenix, AZ	196	mexican	True	
+PH04	1hrX1vHaUgllWH6i876oAw	Mariachi Estrellas Del Pac\xc3\xadfico	nan, Phoenix, AZ	21	mexican		
+PH04	3nckoE7pTMaG_KlUUHWgWQ	Ni De Aqui Ni De Alla	nan, Phoenix, AZ	21	mexican	True	
+PH04	4MLQG9gKglkALP0EnsEMeA	Young Thailand	446 Parliament St, Toronto, ON	3037547	thai	True	
+PH04	4vkOZ0kW4Hor43XqqNc0Og	Thai Basil Signature	114 W Adams St, Ste 104, Phoenix, AZ	505	thai	True	
+PH04	7N3q70C_mwEYQ2QcGfjvgA	Thai Basil	1111 S Rural Rd, Tempe, AZ	13886	thai	True	
+PH04	8V3R_OM97T0Wjg_kRqW0PQ	Ruby Thai Kitchen	Great Northern Mall, North Olmsted, OH	2788736	thai	True	
+PH04	Ak08F6RqjHYmVCzweBbTrQ	Wild Thaiger	2631 N Central Ave, Phoenix, AZ	3121	thai	True	
+PH04	E9IPxXY6pS2gTW2FBkAJmg	The Duce	525 S Central Ave, Phoenix, AZ	900	american (new)	True	
+PH04	EfmP_Rn43N0XbqbiBShG9A	Cha Da Thai	8989 E Via Linda, Ste 101, Scottsdale, AZ	21353	thai	True	
+PH04	GjT8ZitwOVdP2ttJIam-ug	Vegan House	20 W Adams St, Phoenix, AZ	414	thai	True	
+PH04	I3s2O5sWde89hTK5wLEsUw	Arizona Roadhouse 66	Sky Harbor International Airport, B Terminal, Gates 1-14, Phoenix, AZ	16	american (new)	False	
+PH04	R3B_ibZvlrgzch_UkYQkrg	Networks	122 N 2nd St, Phoenix, AZ	158	american (traditional)	True	
+PH04	S-oLPRdhlyL5HAknBKTUcQ	Harumi Sushi	114 W Adams St, Ste C101, Phoenix, AZ	495	japanese	True	
+PH04	TQxMhEar6--Wj4Du8nRQsw	Thai Hut	101 E McDowell Rd, Phoenix, AZ	1742	thai	True	
+PH04	ViFDeMpfxe0EdIgOhX48Kw	Urban Wok	100 N 3rd St, Phoenix, AZ	99	chinese	True	
+PH04	_bpNAXZqG28e8XplS1wbpw	Central Taco	3110 N Central Ave., Phoenix, AZ	3821	mexican	True	
+PH04	cQNGkOyCvnIqs78vO8SGJQ	Compass Arizona Grill	122 N Second St, Phoenix, AZ	176	american (new)	False	
+PH04	g8dhp6OvPOZb3GZDp-Eohw	Focoso	nan, Phoenix, AZ	21	italian	True	
+PH04	g8pg0WUwkDqNoUxWJDIRYg	Thai Angels	80 Ellesmere Road, Toronto, ON	3044066	thai	True	
+PH04	kHpXJ2vciumu2KhNHg0hYA	"b""Majerle's Sports Grill"""	24 N 2nd St, Phoenix, AZ	207	american (traditional)	True	
+PH04	lKCAkgDPBE25wtz6iB-Lqw	Tuk Tuk Thai	268 10 Street NW, Calgary, AB	1964263	thai		
+PH04	nxY5uxfS-R8xP4n_4kLpuQ	Golden Lemon Thai Cuisine	282 Jane Street, Toronto, ON	3027939	thai	True	
+PH04	u9_cHsWEKds73ZT8PZaf6g	Bolan Thai Cuisine	709 Mount Pleasant Road, Toronto, ON	3036740	thai	True	
+PH04	umrDQGRNied77aVg29_fVw	Welcome Chicken + Donuts	1535 E Buckeye Rd, Phoenix, AZ	2478	asian fusion	True	
+PH04	vx1gUYqYQE2O5rfOrUi-Cw	Hyatt Regency Phoenix	122 North 2nd St, Phoenix, AZ	158	american (new)	False	
+PH04	wQKMfDjt2IDgZVtIPc7F5g	Thai Noodle	147 Baldwin Street, Toronto, ON	3034862	thai	True	
+PH04	z-5YXiSmZchuoANnqfp1vg	"b""Pi-Tom's Thai Cuisine"""	235 Jarvis Street, Toronto, ON	3036894	thai	True	
+PH05	-dgUbX_lFqklJuf29A7piQ	Matador Restaurant	125 E Adams St, Phoenix, AZ	196	mexican	True	
+PH05	0LhYg3iOF9IU2Ut8IL84TQ	MATCH Restaurant & Lounge	1100 N Central Ave, Phoenix, AZ	1221	american (new)	False	
+PH05	1BQzXcXFxR6MlVIYmG93kw	"b""Zandru's"""	419 State St, Madison, WI	2240366	mediterranean	False	
+PH05	1hrX1vHaUgllWH6i876oAw	Mariachi Estrellas Del Pac\xc3\xadfico	nan, Phoenix, AZ	21	mexican		
+PH05	3G_wGIblXDNRYg4xIe9VZA	Golden Moon Palace Restaurant	1408 W Van Buren St, Phoenix, AZ	1915	chinese	True	
+PH05	3mucgnB2iGTLlnebJ57FkA	Zendejas Grill	19420 N 59th Ave, Glendale, AZ	25990	american (new)	True	
+PH05	3nckoE7pTMaG_KlUUHWgWQ	Ni De Aqui Ni De Alla	nan, Phoenix, AZ	21	mexican	True	
+PH05	45JwLE2ol0WozeHtzPToXg	Detroit Coney Grill	16 W Adams St, Phoenix, AZ	396	american (new)	True	
+PH05	GQevJAnl6DWg80PJuOyX4g	Aspinwall Grille	211 Commercial Ave, Pittsburgh, PA	2944787	american (new)	True	
+PH05	HNy2_rt86gfZMCM4qsVvFw	Arts All American Cafe	1724 W Van Buren, Phoenix, AZ	2492	american (new)	True	
+PH05	I3s2O5sWde89hTK5wLEsUw	Arizona Roadhouse 66	Sky Harbor International Airport, B Terminal, Gates 1-14, Phoenix, AZ	16	american (new)	False	
+PH05	KvlI2QK-HZYv1dqd31eE7Q	Dust Cutter	50 E Adams St, Phoenix, AZ	267	american (new)	False	
+PH05	LAiBt7LobYM_0_EQrSvK4A	Renaissance Phoenix Downtown Hotel	100 N 1st St, Phoenix, AZ	300	american (new)	True	
+PH05	MjOFnVxoKeOikgBGTZ-UcA	"b""Eat'n Park"""	7370 McKnight Rd, Pittsburgh, PA	2936295	american (traditional)	True	
+PH05	NMXig2HCB_sa0E1OCZj-KA	"b""Elie's Family Restaurant and Banquet"""	4102 Monona Dr, Madison, WI	2245802	american (traditional)	True	
+PH05	R3B_ibZvlrgzch_UkYQkrg	Networks	122 N 2nd St, Phoenix, AZ	158	american (traditional)	True	
+PH05	TgjB-wlAVzol6HoDpE8KYg	"b""Duza's Kitchen"""	2243 N 12th St, Phoenix, AZ	2834	american (new)	True	
+PH05	V8qX2nhSmuf-CR_cQPqeNA	Two Hippies Beach House	3102 N 16th St, Phoenix, AZ	4296	american (new)		
+PH05	VTdnlbOkEKWSsu_pzhInTA	"b""McNally's Cafe & 6 Pack Shoppe"""	3028 Clay Pike, Rillton, PA	2957941	american (traditional)	True	
+PH05	ViFDeMpfxe0EdIgOhX48Kw	Urban Wok	100 N 3rd St, Phoenix, AZ	99	chinese	False	
+PH05	YmIYjZGnuZzqVPkFBF4Omw	Gypsy Bar	50 W Jefferson St, Phoenix, AZ	510	american (new)	False	
+PH05	cQNGkOyCvnIqs78vO8SGJQ	Compass Arizona Grill	122 N Second St, Phoenix, AZ	176	american (new)	False	
+PH05	cw0wVQxImxix2GoChgIYNQ	World Buffet	8914 N 91st Ave, Ste 130, Peoria, AZ	21446	chinese	True	
+PH05	ehPtiTNRxZYCv0wjAWMXew	O to Go Coffee Bar	3243 N 3rd St, Phoenix, AZ	3938	american (new)	True	
+PH05	g8dhp6OvPOZb3GZDp-Eohw	Focoso	nan, Phoenix, AZ	21	italian		
+PH05	i77HcRv19Pu14_THNLjQgg	Bob Evans	17011 Bagley Rd, Middleburg Heights, OH	2796580	american (traditional)	True	
+PH05	kHpXJ2vciumu2KhNHg0hYA	"b""Majerle's Sports Grill"""	24 N 2nd St, Phoenix, AZ	207	american (traditional)	False	
+PH05	m5tGh01vfv-XHsf27Np19A	American Legion Post 44	7145 E 2nd St, Scottsdale, AZ	14050	american (traditional)	False	
+PH05	mUxeC_AEDuQvuJTDA8IT_w	Fisher\xe2\x80\x99s American Tavern	28020 Miles Rd, Solon, OH	2825394	american (traditional)	False	
+PH05	vx1gUYqYQE2O5rfOrUi-Cw	Hyatt Regency Phoenix	122 North 2nd St, Phoenix, AZ	158	american (new)	False	
+CH01	2HJhfjU1flynaBmp1HrrKA	The Roasting Company	1332 Central Ave, Charlotte, NC	2473	american (traditional)		
+CH01	6c9e9qH_AdBYQnm7dyiDAQ	Monsoon	2801 South Blvd, Charlotte, NC	4191	thai		
+CH01	DyOzNIeXUksPNLXYHnB-oQ	Sabor Latin Street Grill	415 Hawthorne Ln, Charlotte, NC	2262	mexican		
+CH01	FVC25MtResY1RdLywi_6fw	Bardo	1508 S Mint St, Unit B, Charlotte, NC	2242	american (new)		
+CH01	GYHaejDRFdUgyRm8X_g8rg	"b""Shay's"""	4007 Saint Clair Ave, Cleveland, OH	702722	american (new)		
+CH01	I8DIq321Tkm-wi9z5gTv9A	"b""Duckworth's Grill & Taphouse"""	330 N Tryon St, Charlotte, NC	89	american (traditional)		
+CH01	JFhfVTt_8xNjtwqSD-raIw	5 & Diner	9069 E Indian Bend Rd, Scottsdale, AZ	2843532	american (traditional)		
+CH01	K12EYif4vVDBno8S5RaWMQ	Mars Food	432 College Street, Toronto, ON	945009	american (traditional)		
+CH01	KFOUXAwq_Z5vp9zlLTZL2g	Therapy Marketplace and Cafe	401 N Tryon St, Charlotte, NC	64	american (new)		
+CH01	L2VXZ7_Ohzp7pr1otj7WoQ	Coco Osteria	214 N Tryon St, Suite 3, Charlotte, NC	237	italian		
+CH01	MTCyh5VqkKp1LIvfeI-TTg	Wooden Vine Wine Bar & Bistro	231 N Tryon St, Charlotte, NC	200	american (new)		
+CH01	MjB1mTO0Thw0csSIe5xxLg	"b""Mustang Sally's Diner"""	280 N Gibson Rd, Henderson, NV	3074858	american (traditional)		
+CH01	SPWYMQHjSTffpQhI837SdQ	Curio City Kitchen	301 N Tryon St, Charlotte, NC	107	american (traditional)		
+CH01	VNVobBqsDH13Oraz3d6Mlw	3 Trade Food & Wine	333 W Trade St, Charlotte, NC	539	american (new)		
+CH01	aBLx9JlAMq_AuW6VAImSwg	"b""Zada Jane's Corner Cafe"""	1601 Central Ave, Charlotte, NC	2767	american (new)		
+CH01	dczaqb-9F-Rx17RZVGrg5w	"b""Dillinger's Tap Room"""	214 N Church St, Charlotte, NC	177	american (traditional)		
+CH01	gHq85iAANw1eIOVzkzRrpg	Metro Diner	7305 S Rainbow Blvd, Ste 100, Las Vegas, NV	3093922	american (traditional)		
+CH01	i39--wZD6L9hm9Lg90Uziw	Central Diner & Grille	6408 Steubenville Pike, Pittsburgh, PA	583381	american (traditional)		
+CH01	kFEqEz7xdkCNHlJJzenssA	Zink American Kitchen	201 N Tryon St, Charlotte, NC	218	american (new)		
+CH01	kXxSkjIByGp4X6-FIO8_Qw	The Diner at LVM Resort	8175 Arville St, Las Vegas, NV	3090276	american (traditional)		
+CH01	nlVjdQq9FzdQ3bfy-8y80g	The Dor-Stop Restaurant	1430 Potomac Ave, Pittsburgh, PA	578757	american (traditional)		
+CH01	sH3UsolKjik01u0HlQ9_0Q	Three Amigos Mexican Restaurant and Cantina	2917 Central Ave, Charlotte, NC	4299	mexican		
+CH01	t8V_P7ZzRrhDQoqeoGVahQ	"b""The Cellar at Duckworth's"""	330 N Tryon St, Charlotte, NC	89	american (new)		
+CH01	trAd97ig2agtkZl2cimOMQ	Something Classic Cafe	220 N Tryon St, Charlotte, NC	223	american (new)		
+CH01	uM8bJAZ2BHadN4NPNzkaDA	Ratcliffe On The Green	435 S Tryon St, Ste 100, Charlotte, NC	888	american (new)		
+CH01	wsuzuLD3KV7L8oMinLCI0A	"b""Merry Ann's Diner"""	1510 S Neil St, Champaign, IL	846694	american (traditional)		
+CH01	yIBeZebnXb-hvexqknnDCg	McNinch House Restaurant	511 N Church St, Charlotte, NC	186	american (new)		
+CH01	yOx4Epa3NDDxS-ExC5Ya3g	"b""Kristina's Restaurant"""	9912 Lorain Ave, Cleveland, OH	698092	american (traditional)		
+CH02	2aeZ9Xm_mjia11jf1pg7QA	Green Corner Restaurant	1065 W Queen Creek Rd, Ste 2, Chandler, AZ	2848136	mediterranean	True	
+CH02	4eiQMRAP1eDWNK1QMpzT5w	Chickpeas Mediterranean Caf\xc3\xa9	6375 S Rainbow Blvd, Ste 101, Las Vegas, NV	3093641	mediterranean	True	
+CH02	7d7pZlKji6NozhHP1SrVqw	"b""Siggy's Good Food"""	1001 Belmont Ave, Charlotte, NC	1748	mediterranean	True	
+CH02	I8DIq321Tkm-wi9z5gTv9A	"b""Duckworth's Grill & Taphouse"""	330 N Tryon St, Charlotte, NC	89	american (traditional)	True	
+CH02	IIUK1lz_1upqYtHu8ZuClA	Little Village Grill	710 W Trade St, Ste G, Charlotte, NC	853	mediterranean	True	
+CH02	IO-TqtFvn2gkcSxVrw59aA	Levant Mediterranean Cuisine	501 S Church St, Ste 120, Charlotte, NC	974	mediterranean	True	
+CH02	KFOUXAwq_Z5vp9zlLTZL2g	Therapy Marketplace and Cafe	401 N Tryon St, Charlotte, NC	64	american (new)		
+CH02	L2VXZ7_Ohzp7pr1otj7WoQ	Coco Osteria	214 N Tryon St, Suite 3, Charlotte, NC	237	italian	True	
+CH02	MTCyh5VqkKp1LIvfeI-TTg	Wooden Vine Wine Bar & Bistro	231 N Tryon St, Charlotte, NC	200	american (new)	True	
+CH02	MktnqEPUq09KAxUcrS-w1A	"b""Clucker's Greek Cuisine"""	8318 Pineville Matthews Rd, Unit 704/703, Charlotte, NC	431	mediterranean	True	
+CH02	RZir-47R_ggOuUWuc2AiNw	Coastal Kitchen & Bar	Inside Hilton Charlotte Center City, 222 E 3rd St, Charlotte, NC	750	american (new)	True	
+CH02	SPWYMQHjSTffpQhI837SdQ	Curio City Kitchen	301 N Tryon St, Charlotte, NC	107	american (traditional)		
+CH02	Yl2TN9c23ZGLUBSD9ks5Uw	Byblos	11 Duncan Street, Toronto, ON	944212	mediterranean	False	
+CH02	Z8rT-KsNYYRBVK8j6x35FQ	Mediterranean House	1588 E Bethany Home Rd, Phoenix, AZ	2858620	mediterranean	True	
+CH02	ZUMhY0iU55KTIxzzMtj5sg	Cedar Grove Pizza	1708 12 Street NW, Calgary, AB	3180007	mediterranean	True	
+CH02	ZzEIraKkYkhWqnFu93Vf-g	The Mediterranean Grill	14880 N Northsight Blvd, Scottsdale, AZ	2842723	mediterranean	True	
+CH02	dczaqb-9F-Rx17RZVGrg5w	"b""Dillinger's Tap Room"""	214 N Church St, Charlotte, NC	177	american (traditional)	True	
+CH02	dkn-moJIpc43tXn9_i690w	Pita Pit	255 North College St, Charlotte, NC	280	mediterranean	True	
+CH02	gUrYm7z0g5a5_jdSXzi-HA	CAVA	8936 Jm Keynes Blvd, Charlotte, NC	12208	mediterranean	True	
+CH02	ge_6H0CdKEKEdnbWwrqzWQ	Zaroob Food Truck	nan, Charlotte, NC	431	mediterranean		
+CH02	i3mZIwNi1EiJ7-1A8amoyw	Amena Bakery & Deli	2101 S Decatur Blvd, Ste 10, Las Vegas, NV	3089349	mediterranean	True	
+CH02	kFEqEz7xdkCNHlJJzenssA	Zink American Kitchen	201 N Tryon St, Charlotte, NC	218	american (new)	True	
+CH02	mfZrIReRZWhBESg525pY8w	The GyroMan	nan, Charlotte, NC	628	mediterranean	True	
+CH02	oIpR2He8uErAPmdwTwSJyQ	Crowded House	1161 Queen Street E, Toronto, ON	946460	mediterranean	True	
+CH02	pgAbvxct5ysUXBDYXVTx6w	Ajbani Moroccan Cuisine	2903 - C Central Ave, Charlotte, NC	4271	mediterranean	True	
+CH02	saQQmDQQJ14BVkm_sg53UA	Zaytoon Restaurant	3655 S Durango Dr, Ste 11-14, Las Vegas, NV	3096046	mediterranean	True	
+CH02	t8V_P7ZzRrhDQoqeoGVahQ	"b""The Cellar at Duckworth's"""	330 N Tryon St, Charlotte, NC	89	american (new)	False	
+CH02	trAd97ig2agtkZl2cimOMQ	Something Classic Cafe	220 N Tryon St, Charlotte, NC	223	american (new)	True	
+CH02	wU8Sld-ehrRXiuH1QcWTcg	Showmars	1600 E Blvd, Charlotte, NC	3430	mediterranean	True	
+CH02	yIBeZebnXb-hvexqknnDCg	McNinch House Restaurant	511 N Church St, Charlotte, NC	186	american (new)	False	
+CH03	1Uco6roZusuNYST18eqPhQ	Spinelli Italian Centre Shop	9919 Fairmount Drive SE, Calgary, AB	3173863	italian	True	
+CH03	5nie8WoCB-MpEYT5uE6t4A	Toni Bulloni	156 Cumberland Street, Toronto, ON	946620	italian	True	
+CH03	6CZWoa243QGhfDW9jt6TkQ	"b""Clover Joe's"""	124 Brevard Ct, Charlotte, NC	755	italian	True	
+CH03	6yhhRjPaBMhUye8QWxslzA	Campo de Fiori Restaurant	3317 Bloor Street W, Toronto, ON	942521	italian		
+CH03	82hYL5WPQpvxg8ekDsB83A	"b""Carrabba's Italian Grill"""	1520 South Blvd, Charlotte, NC	2268	italian	True	
+CH03	HFSyU3JO8PAg34BCsPMo0g	Picante Mexican Grill	1500 W Morehead St, Ste A, Charlotte, NC	2317	mexican	True	
+CH03	HVFKw_1abKVGYscxYKlKYA	"b""Al's Beef"""	6840 W Sahara Ave, Las Vegas, NV	3092292	italian	True	
+CH03	I4sn_9Nx5KTrMTKaDADQ_Q	Cafe Via Crescent	1418 Rue Crescent, Montr\xc3\xa9al, QC	1295661	italian	True	
+CH03	I8DIq321Tkm-wi9z5gTv9A	"b""Duckworth's Grill & Taphouse"""	330 N Tryon St, Charlotte, NC	89	american (traditional)	False	
+CH03	JPmu9-2jd7nGIuTXEqT9zg	Cucina Rustica	8575 E Washington St, Chagrin Falls, OH	688579	italian	True	
+CH03	KFOUXAwq_Z5vp9zlLTZL2g	Therapy Marketplace and Cafe	401 N Tryon St, Charlotte, NC	64	american (new)	False	
+CH03	KK20vQwAATFwDDUPQ6A8uw	Kara Mia	3175 Rutherford Road, Unit 39, Vaughan, ON	962575	italian	True	
+CH03	L2VXZ7_Ohzp7pr1otj7WoQ	Coco Osteria	214 N Tryon St, Suite 3, Charlotte, NC	237	italian	False	
+CH03	MTCyh5VqkKp1LIvfeI-TTg	Wooden Vine Wine Bar & Bistro	231 N Tryon St, Charlotte, NC	200	american (new)	False	
+CH03	QReGruZEFxovIm9FJVa1kw	Zio Casual Italian	116 Middleton Dr, Charlotte, NC	3843	italian	True	
+CH03	SPWYMQHjSTffpQhI837SdQ	Curio City Kitchen	301 N Tryon St, Charlotte, NC	107	american (traditional)		
+CH03	T1J9PQXqfeG_skaaDV6O0Q	Ciccanti Ristorante	1206 Rte 51, Clairton, PA	570640	italian	True	
+CH03	UkCVJrOlW1CPJ6go3teoJA	"b""Frankie's Italian Grille"""	800 E Morehead St, Charlotte, NC	1802	italian	False	
+CH03	WPV0ucYjnb2HOrNxSopv6A	"b""Hawthorne's NY Pizza & Bar"""	1701 E 7th St, Charlotte, NC	2296	italian	True	
+CH03	WW_oh8NfnHH32L_H5Kn1Ig	Nova Ristorante	2272 Lawrence Avenue E, Scarborough, ON	956712	italian	True	
+CH03	dczaqb-9F-Rx17RZVGrg5w	"b""Dillinger's Tap Room"""	214 N Church St, Charlotte, NC	177	american (traditional)	True	
+CH03	fhx1yUZlC1QwovIjdYeGiw	Tavolo	300 N College St, Ste 101, Charlotte, NC	251	italian	False	
+CH03	kFEqEz7xdkCNHlJJzenssA	Zink American Kitchen	201 N Tryon St, Charlotte, NC	218	american (new)	False	
+CH03	laAnd3e8T_8WG-weL2zikA	"b""Ida's Place"""	1605 5th Ave, Arnold, PA	601878	italian	True	
+CH03	nDZWoEznY5-oSCc2HvoMtA	Villa Francesca	321 N Caldwell St, Charlotte, NC	559	italian	True	
+CH03	r8u48_iu_xyHHD2ZH9GmhQ	"b""Frankie's 710 Trattoria"""	710 W Trade St, Charlotte, NC	818	italian	False	
+CH03	t8V_P7ZzRrhDQoqeoGVahQ	"b""The Cellar at Duckworth's"""	330 N Tryon St, Charlotte, NC	89	american (new)	False	
+CH03	trAd97ig2agtkZl2cimOMQ	Something Classic Cafe	220 N Tryon St, Charlotte, NC	223	american (new)	True	
+CH03	yIBeZebnXb-hvexqknnDCg	McNinch House Restaurant	511 N Church St, Charlotte, NC	186	american (new)	False	
+CH04	0VQqe49KJYsBT0klrkCzhg	Sushi-Bar Miki	5032 16 Avenue NW, Calgary, AB	3185083	japanese		
+CH04	37XExTruLjOLqnTERYy8aw	Tin Tin Box & Noodles	101 N Tryon St, Charlotte, NC	356	japanese		
+CH04	GphWJgfK5nrLuBdOljrqKw	Fujo	301 S College St, Ste 100, Charlotte, NC	815	asian fusion		
+CH04	H3k_f3eDxUfLvTInwRpM0Q	"b""Yang's Izakaya & Japanese Cuisine"""	8432 Leslie Street, Unit 110, Markham, ON	965720	japanese		
+CH04	I8DIq321Tkm-wi9z5gTv9A	"b""Duckworth's Grill & Taphouse"""	330 N Tryon St, Charlotte, NC	89	american (traditional)		
+CH04	JWpKSSLuSHUemOES35Dl7w	Fujiyama	320 S Tryon St, Ste 117, Charlotte, NC	761	japanese		
+CH04	Jo6EcTFYMMFbbdmkSPG5ug	Fuji Hibachi & Teriyaki Grill	210 E Trade St, Ste C-248, Charlotte, NC	567	japanese		
+CH04	KFOUXAwq_Z5vp9zlLTZL2g	Therapy Marketplace and Cafe	401 N Tryon St, Charlotte, NC	64	american (new)		
+CH04	L2VXZ7_Ohzp7pr1otj7WoQ	Coco Osteria	214 N Tryon St, Suite 3, Charlotte, NC	237	italian		
+CH04	LxiwqfN59A1pDdYd7NyJQQ	Biir\xc5\xab	1433 City Councillors, Montr\xc3\xa9al, QC	1296689	japanese		
+CH04	MTCyh5VqkKp1LIvfeI-TTg	Wooden Vine Wine Bar & Bistro	231 N Tryon St, Charlotte, NC	200	american (new)		
+CH04	QjL_QaEJGRfyBS2-wuowGA	KO Sushi	230 S Tryon St, Charlotte, NC	667	japanese		
+CH04	SPWYMQHjSTffpQhI837SdQ	Curio City Kitchen	301 N Tryon St, Charlotte, NC	107	american (traditional)		
+CH04	SZmei3pS7PxeIiPCQ5n3HQ	Honmachi	1263 E. Silverado Ranch Blvd., # 106, Las Vegas, NV	3085087	japanese		
+CH04	Thx8WO-qqYJmEKssu4g9SA	Sushi On Rainbow	6870 Spring Mountain Rd, Ste 6, Las Vegas, NV	3092634	japanese		
+CH04	WWUKyGck3vJde6bPJmQ3wA	Yume	1508 S Mint St, Ste A, Charlotte, NC	2242	japanese		
+CH04	_Erx5QMUj8TdMT31tzAXSg	Tokyo Grill	5175 Yonge Street, 1F, Toronto, ON	957423	japanese		
+CH04	aDdRJfw76fLSWV2C09FLTw	Sandown Market West	826 Browns Line, Etobicoke, ON	938309	japanese		
+CH04	buacGSEw8yLGJo8g-i02wg	Pisces Sushi Bar & Lounge	1100 Metropolitan Ave, Ste 120, Charlotte, NC	2007	japanese		
+CH04	dczaqb-9F-Rx17RZVGrg5w	"b""Dillinger's Tap Room"""	214 N Church St, Charlotte, NC	177	american (traditional)		
+CH04	gCr_bfJG-c8Al3UADWBClg	Tora Sushi	3160 Steeles Avenue E, Unit 6, Markham, ON	963189	japanese		
+CH04	gZvwCOaMhxFXXNvy1q9_LA	Marusan Comptoir Japonais	401 Rue Notre-Dame O, Montr\xc3\xa9al, QC	1296747	japanese		
+CH04	gaNl3EDG7negmasL30Mg6A	"b""Yoshi's Grill"""	9000 Ken Hoffman Dr, Charlotte, NC	453	japanese		
+CH04	kFEqEz7xdkCNHlJJzenssA	Zink American Kitchen	201 N Tryon St, Charlotte, NC	218	american (new)		
+CH04	kNa3FvRAhM2oKYFoilVDzQ	Yamazaru	2173 Hawkins St, Ste A, Charlotte, NC	3212	japanese		
+CH04	mRxUCEoUUe-XsEYS1SlrTA	New Tokyo Food Market	3435 W Northern Ave, Phoenix, AZ	2865629	japanese		
+CH04	t8V_P7ZzRrhDQoqeoGVahQ	"b""The Cellar at Duckworth's"""	330 N Tryon St, Charlotte, NC	89	american (new)		
+CH04	trAd97ig2agtkZl2cimOMQ	Something Classic Cafe	220 N Tryon St, Charlotte, NC	223	american (new)		
+CH04	yIBeZebnXb-hvexqknnDCg	McNinch House Restaurant	511 N Church St, Charlotte, NC	186	american (new)		
+CH04	zHrvBbRMSV9SFqZC6qa20Q	Nikko Japanese Restaurant & Sushi Bar	1300 South Blvd, Charlotte, NC	1840	japanese		
+CH05	6CZWoa243QGhfDW9jt6TkQ	"b""Clover Joe's"""	124 Brevard Ct, Charlotte, NC	755	italian		
+CH05	6yhhRjPaBMhUye8QWxslzA	Campo de Fiori Restaurant	3317 Bloor Street W, Toronto, ON	942521	italian		
+CH05	AZlnpvILz5cEWJifjr2CSQ	Roma Deli II and Wine Shop	8524 W Sahara Ave, Las Vegas, NV	3095487	italian		
+CH05	B_78aIW4rO4kLN1SeSQPCw	Caffe Francesco	3413 26 Avenue SW, Calgary, AB	3181441	italian		
+CH05	HFSyU3JO8PAg34BCsPMo0g	Picante Mexican Grill	1500 W Morehead St, Ste A, Charlotte, NC	2317	mexican		
+CH05	I8DIq321Tkm-wi9z5gTv9A	"b""Duckworth's Grill & Taphouse"""	330 N Tryon St, Charlotte, NC	89	american (traditional)		
+CH05	ILkKShv37-S1xiM3KDswFg	Oggi Ristorante Italiano	1000 NC Music Factory Blvd, Charlotte, NC	1162	italian		
+CH05	KFOUXAwq_Z5vp9zlLTZL2g	Therapy Marketplace and Cafe	401 N Tryon St, Charlotte, NC	64	american (new)		
+CH05	KK20vQwAATFwDDUPQ6A8uw	Kara Mia	3175 Rutherford Road, Unit 39, Vaughan, ON	962575	italian		
+CH05	L2VXZ7_Ohzp7pr1otj7WoQ	Coco Osteria	214 N Tryon St, Suite 3, Charlotte, NC	237	italian		
+CH05	MTCyh5VqkKp1LIvfeI-TTg	Wooden Vine Wine Bar & Bistro	231 N Tryon St, Charlotte, NC	200	american (new)		
+CH05	QReGruZEFxovIm9FJVa1kw	Zio Casual Italian	116 Middleton Dr, Charlotte, NC	3843	italian		
+CH05	QrO_VmwDfdO5NzfmBeNhQw	"b""That's Italian Ristorante"""	2 Tall Grass Trail, Unit 4, Woodbridge, ON	957110	italian		
+CH05	SPWYMQHjSTffpQhI837SdQ	Curio City Kitchen	301 N Tryon St, Charlotte, NC	107	american (traditional)		
+CH05	UkCVJrOlW1CPJ6go3teoJA	"b""Frankie's Italian Grille"""	800 E Morehead St, Charlotte, NC	1802	italian		
+CH05	YDeN4OHayfKocEo7Tz4jMg	La Tagliatella EpiCentre	210 East Trade Ctr, Ste C-149, Charlotte, NC	557	italian		
+CH05	bX4gfj2Kj22Lwm-nSsnnfg	"b""Ferrucci's Old Tyme Italian Market"""	20910 Torrence Chapel Rd, Cornelius, NC	28819	italian		
+CH05	dczaqb-9F-Rx17RZVGrg5w	"b""Dillinger's Tap Room"""	214 N Church St, Charlotte, NC	177	american (traditional)		
+CH05	kFEqEz7xdkCNHlJJzenssA	Zink American Kitchen	201 N Tryon St, Charlotte, NC	218	american (new)		
+CH05	nDZWoEznY5-oSCc2HvoMtA	Villa Francesca	321 N Caldwell St, Charlotte, NC	559	italian		
+CH05	pnYsk9eW1FMxqWQWLdDZeA	Mardenelys Ristorante	223 E Brown Rd, Mesa, AZ	2840723	italian		
+CH05	qSiKisj5b7nhG_NzoGEzew	DeVitis Italian Market	560 E Tallmadge Ave, Akron, OH	655435	italian		
+CH05	r8u48_iu_xyHHD2ZH9GmhQ	"b""Frankie's 710 Trattoria"""	710 W Trade St, Charlotte, NC	818	italian		
+CH05	t8V_P7ZzRrhDQoqeoGVahQ	"b""The Cellar at Duckworth's"""	330 N Tryon St, Charlotte, NC	89	american (new)		
+CH05	tkQyffM9YCGBTnyl7Rxo5A	The Italian Pie	1608 E Blvd, Charlotte, NC	3435	italian		
+CH05	trAd97ig2agtkZl2cimOMQ	Something Classic Cafe	220 N Tryon St, Charlotte, NC	223	american (new)		
+CH05	w2b0ve7xpuCQkwYICFIUOg	Pasta Shop Ristorante	2525 W Horizon Ridge Pkwy, Las Vegas, NV	3081730	italian		
+CH05	y8Yake6yYKAzoi23l8Vezg	"b""Ristorante L'Antipasto"""	8001 Weston Road, Woodbridge, ON	958872	italian		
+CH05	yIBeZebnXb-hvexqknnDCg	McNinch House Restaurant	511 N Church St, Charlotte, NC	186	american (new)		
+PI01	3D6Uck9QSdxZKFstf5DGlg	Blue Sparrow Food Truck	3800 Butler St, Pittsburgh, PA	4256	american (new)		
+PI01	5fCrdm9cVd8AphdRQcZLeg	Tic Toc Restaurant	"b""Macy's, 400 Fifth Ave"", Pittsburgh, PA"	149	american (new)		
+PI01	6-gRHn1n11ATqWBrFTLnNA	Great American  Pub	9310 S Eastern Ave, Las Vegas, NV	3085775	american (traditional)		
+PI01	EIFW8Cz9S7-jWWdnZrH3pg	Grand View Buffet	777 Casino Dr, Pittsburgh, PA	2064	american (new)		
+PI01	H9OZXoyTd2X8u8hqPfi4ZA	Sunrise Restaurant	8923 Albemarle Rd, Charlotte, NC	584552	american (new)		
+PI01	KzLjbXEDH1e1WrfzrrzZKw	Mandarin Gourmet	305 Wood St, Pittsburgh, PA	175	chinese		
+PI01	MwjZPmEoWlHy1rp7qrmBsw	Casellula	40 W N Ave, Pittsburgh, PA	1818	american (new)		
+PI01	QQ4763IteaX73s6-1d68dw	Eliza Hot Metal Bistro	331 Technology Dr, Pittsburgh, PA	3551	american (new)		
+PI01	Quh8Fjutyw15B6ZGZEf2gA	Mexico City	409 Wood St, Pittsburgh, PA	124	mexican		
+PI01	RA_Q__KAdk9rJqtAByUFjA	Tavern 245	245 Fourth Ave, Pittsburgh, PA	135	american (new)		
+PI01	ZPAnqqAKLjg9uCN6Rk1lfg	Pizzuvio	268 Forbes Ave, Pittsburgh, PA	96	italian		
+PI01	bVnghr_J0iXtAowceuAdlg	Ruby Tuesday	4550 E Cactus Rd, Phoenix, AZ	2921939	american (traditional)		
+PI01	drquCq18pgKu1lv1UzJJAQ	Siempre Algo	414 E Ohio St, Pittsburgh, PA	1519	american (new)		
+PI01	f9R4pZ7BNWnYIAX3bK84pw	Crystal On Penn	1211 Penn Ave, Pittsburgh, PA	945	mediterranean		
+PI01	fHH836GXPlnwnJL14ZpGRw	Forbes Tavern	310 Forbes Ave, Pittsburgh, PA	43	american (traditional)		
+PI01	gXpGMGBAv1lfQEcPOzahag	"b""Madonna's Mediterranean Cuisine"""	408 Smithfield St, Pittsburgh, PA	129	mediterranean		
+PI01	i0fAxbw4h4hMQYcitrAijA	The Iron Gate Inn	119 1st Ave, Pittsburgh, PA	414	american (new)		
+PI01	jSfnItqaOnEp2nenVF7fCg	Amuse Bouche	17058 W Bell Rd, Ste 104, Surprise, AZ	2957498	american (new)		
+PI01	mUxeC_AEDuQvuJTDA8IT_w	Fisher\xe2\x80\x99s American Tavern	28020 Miles Rd, Solon, OH	165668	american (traditional)		
+PI01	oJsfjG1uh6jopK6Kc-3pdQ	Cavo Nightclub	1916 Smallman St, Pittsburgh, PA	1805	american (new)		
+PI01	pVOQoItV_JIOkhbVdQhEEQ	Sam-Pan Chinese Restaurant	14 W Pacific Ave, Henderson, NV	3074158	chinese		
+PI01	qjLlFfu2pnJ9lVYlj-4QVg	The Maple Tree	6000 Spring Mountain Rd, Las Vegas, NV	3090808	american (traditional)		
+PI01	siXCBrVFOXicbM2R-33-8w	The Grind	3961 E Camelback Rd, Phoenix, AZ	2927260	american (new)		
+PI01	ts4ZmG1Fde5UfQDDskR5eQ	"b""Arby's"""	808 Liberty Ave, Pittsburgh, PA	302	american (new)		
+PI01	v2LLg08clPWKyNQFBVlZXg	"b""Toss't"""	218 5th Ave, Pittsburgh, PA	165	american (new)		
+PI01	vA2aKRFspZWyxSlk0jNgbA	"b""Madonna's Restaurant"""	441 Smithfield St, Pittsburgh, PA	82	mexican		
+PI01	vXpB8lRDXaWwwbmT3CAQwQ	Rivers Club	301 Grant St, Ste 411, One Oxford Centre, Pittsburgh, PA	256	american (traditional)		
+PI01	zLcarNPsB3Z2olCEjwbLuQ	Shenanigans Bar & Grill	2244 W Bell Rd, Phoenix, AZ	2930659	american (traditional)		
+PI01	zLzRiXSCYrUEpA2MuvZihw	Roost	242 Forbes Ave, Second Floor, Pittsburgh, PA	107	american (new)		
+PI01	zdoiA0CuVX_90K3ccYCdIQ	Morazan	5601 South Blvd, Charlotte, NC	592055	american (new)		
+PI02	1qmDaCGJTam1--pEIuvkbg	"b""Lillen's Restaurant"""	535 E Ohio St, Pittsburgh, PA	1513	american (new)	True	
+PI02	5fCrdm9cVd8AphdRQcZLeg	Tic Toc Restaurant	"b""Macy's, 400 Fifth Ave"", Pittsburgh, PA"	149	american (new)	False	
+PI02	A5Xd85djipsW546Bq6qIYA	Sesame Garden	202 Shiloh St, Pittsburgh, PA	1231	chinese	True	
+PI02	KzLjbXEDH1e1WrfzrrzZKw	Mandarin Gourmet	305 Wood St, Pittsburgh, PA	175	chinese	False	
+PI02	MJXN25eWW0U4E5aVUlAFCw	Ming Moon	3786 W 117th St, Cleveland, OH	186277	chinese	True	
+PI02	MYyJ9orpiRq0prjVq4ku7w	Pizza Fiesta	14 Smithfield St, Pittsburgh, PA	331	italian	True	
+PI02	Quh8Fjutyw15B6ZGZEf2gA	Mexico City	409 Wood St, Pittsburgh, PA	124	mexican	False	
+PI02	QvKN1zh_BCFai6oDCx3d_g	Spring Garden Chinese	4737 W 130th St, Cleveland, OH	185336	chinese	True	
+PI02	RA_Q__KAdk9rJqtAByUFjA	Tavern 245	245 Fourth Ave, Pittsburgh, PA	135	american (new)	False	
+PI02	S-RaYhvlDg8rgEOxaFeLHw	Peking Express	217 Parliament Street, Toronto, ON	361510	chinese	True	
+PI02	TrCiLMGy_bxbeAQcuSSUeQ	Larry & Carols Pizza	410 Semple St, Pittsburgh, PA	3848	italian	True	
+PI02	WAb6ox5RrBtF7m5Cb6p56Q	House of Yang	13802 N Scottsdale Rd, Ste 138, Scottsdale, AZ	2916675	chinese	True	
+PI02	X2zVoSi1X-Hgz_95hzvF8w	Dragon Express	9815 Sam Furr Rd, Huntersville, NC	560787	chinese	True	
+PI02	ZPAnqqAKLjg9uCN6Rk1lfg	Pizzuvio	268 Forbes Ave, Pittsburgh, PA	96	italian	False	
+PI02	_HePiPCk9tmgezshWwZGOw	Regal Garden	643 Bloor Street W, Toronto, ON	361750	chinese	True	
+PI02	eNsM5ezjhPQWI6XlUGrUhw	"b""Lin's Asian Fusion"""	2018 E Carson St, Pittsburgh, PA	2350	asian fusion	True	
+PI02	fHH836GXPlnwnJL14ZpGRw	Forbes Tavern	310 Forbes Ave, Pittsburgh, PA	43	american (traditional)		
+PI02	gXpGMGBAv1lfQEcPOzahag	"b""Madonna's Mediterranean Cuisine"""	408 Smithfield St, Pittsburgh, PA	129	mediterranean	False	
+PI02	hlT80WkPUW5Vby5UlC0wmg	Westown Chinese	464 Sherbourne Street, Toronto, ON	362460	chinese	True	
+PI02	i17-RGooGWIad0y5YtaBtQ	China House	4506 Liberty Ave, Pittsburgh, PA	4812	chinese	True	
+PI02	i1t1vBPEWkjPVEW9OoDH2A	Pizza Hut	1219 Federal St, Pittsburgh, PA	1916	italian	True	
+PI02	jTlcLfsSDGnHcbjL1aD9Zw	Forbes Gyro	3715 Forbes Ave, Pittsburgh, PA	3606	american (new)	True	
+PI02	l-nL4BmhzpZjcavooO48PQ	The Wokker Restaurant	5555 Eglinton Avenue W, Etobicoke, ON	358304	chinese	True	
+PI02	lapNvwl_u-x_g9MlMjW1FQ	Hai Feng Chinese	1606 Eglinton Avenue W, Toronto, ON	365076	chinese	True	
+PI02	odfX0wO7fOyqa8oobxh96w	Fu Lai Chinese Restaurant	525 Penn Ave, Pittsburgh, PA	418	chinese	False	
+PI02	rBBAD_fHaYnqWC_APHO2SQ	Go Go China	13636 N Tatum Blvd, Ste 10, Phoenix, AZ	2921164	chinese	True	
+PI02	v2LLg08clPWKyNQFBVlZXg	"b""Toss't"""	218 5th Ave, Pittsburgh, PA	165	american (new)	False	
+PI02	vA2aKRFspZWyxSlk0jNgbA	"b""Madonna's Restaurant"""	441 Smithfield St, Pittsburgh, PA	82	mexican	False	
+PI02	zLzRiXSCYrUEpA2MuvZihw	Roost	242 Forbes Ave, Second Floor, Pittsburgh, PA	107	american (new)	False	
+PI03	0PCBt3JKD6IooicImKNBzA	"b""Nicky's Thai Kitchen"""	903 Penn Ave, Pittsburgh, PA	467	thai		
+PI03	3D6Uck9QSdxZKFstf5DGlg	Blue Sparrow Food Truck	3800 Butler St, Pittsburgh, PA	4256	american (new)		
+PI03	4MLQG9gKglkALP0EnsEMeA	Young Thailand	446 Parliament St, Toronto, ON	362261	thai		
+PI03	5fCrdm9cVd8AphdRQcZLeg	Tic Toc Restaurant	"b""Macy's, 400 Fifth Ave"", Pittsburgh, PA"	149	american (new)		
+PI03	7N3q70C_mwEYQ2QcGfjvgA	Thai Basil	1111 S Rural Rd, Tempe, AZ	2925675	thai		
+PI03	80zlpfsStM8emhxzHi2kXA	Indo: Asian Fusion	957 Liberty Ave, Pittsburgh, PA	500	asian fusion		
+PI03	8V3R_OM97T0Wjg_kRqW0PQ	Ruby Thai Kitchen	Great Northern Mall, North Olmsted, OH	194623	thai		
+PI03	A5Xd85djipsW546Bq6qIYA	Sesame Garden	202 Shiloh St, Pittsburgh, PA	1231	chinese		
+PI03	EfmP_Rn43N0XbqbiBShG9A	Cha Da Thai	8989 E Via Linda, Ste 101, Scottsdale, AZ	2915498	thai		
+PI03	KzLjbXEDH1e1WrfzrrzZKw	Mandarin Gourmet	305 Wood St, Pittsburgh, PA	175	chinese		
+PI03	MkoiuqUFOnX8riewi6d2sQ	La Palapa	Pittsburgh Public Market, 2100 Smallman St, Pittsburgh, PA	1593	mexican		
+PI03	Quh8Fjutyw15B6ZGZEf2gA	Mexico City	409 Wood St, Pittsburgh, PA	124	mexican		
+PI03	RA_Q__KAdk9rJqtAByUFjA	Tavern 245	245 Fourth Ave, Pittsburgh, PA	135	american (new)		
+PI03	ZPAnqqAKLjg9uCN6Rk1lfg	Pizzuvio	268 Forbes Ave, Pittsburgh, PA	96	italian		
+PI03	aHVhlCvmlNnnPf-LgclNNA	Sesame Inn Chinese Restaurant	Station Square, 125 W Station Square Dr, Pittsburgh, PA	980	chinese		
+PI03	fHH836GXPlnwnJL14ZpGRw	Forbes Tavern	310 Forbes Ave, Pittsburgh, PA	43	american (traditional)		
+PI03	g8pg0WUwkDqNoUxWJDIRYg	Thai Angels	80 Ellesmere Road, Toronto, ON	373425	thai		
+PI03	gXpGMGBAv1lfQEcPOzahag	"b""Madonna's Mediterranean Cuisine"""	408 Smithfield St, Pittsburgh, PA	129	mediterranean		
+PI03	iY35AnV-Rf4nY81qkiMLag	Little Bangkok In the Strip	1906 Penn Ave, Pittsburgh, PA	1802	thai		
+PI03	lKCAkgDPBE25wtz6iB-Lqw	Tuk Tuk Thai	268 10 Street NW, Calgary, AB	2863245	thai		
+PI03	nxY5uxfS-R8xP4n_4kLpuQ	Golden Lemon Thai Cuisine	282 Jane Street, Toronto, ON	360095	thai		
+PI03	rBnpbR-cfCD9CKy_ahCmsg	"b""Nicky's Thai Kitchen"""	856 Western Ave, Pittsburgh, PA	1925	thai		
+PI03	u9_cHsWEKds73ZT8PZaf6g	Bolan Thai Cuisine	709 Mount Pleasant Road, Toronto, ON	366694	thai		
+PI03	v2LLg08clPWKyNQFBVlZXg	"b""Toss't"""	218 5th Ave, Pittsburgh, PA	165	american (new)		
+PI03	vA2aKRFspZWyxSlk0jNgbA	"b""Madonna's Restaurant"""	441 Smithfield St, Pittsburgh, PA	82	mexican		
+PI03	vx5CbYuuIq_CHxjov5kj1w	Cambod-Ican Kitchen	1701 E Carson St, Pittsburgh, PA	1957	asian fusion		
+PI03	wQKMfDjt2IDgZVtIPc7F5g	Thai Noodle	147 Baldwin Street, Toronto, ON	360911	thai		
+PI03	z-5YXiSmZchuoANnqfp1vg	"b""Pi-Tom's Thai Cuisine"""	235 Jarvis Street, Toronto, ON	361403	thai		
+PI03	zLzRiXSCYrUEpA2MuvZihw	Roost	242 Forbes Ave, Second Floor, Pittsburgh, PA	107	american (new)		
+PI04	5fCrdm9cVd8AphdRQcZLeg	Tic Toc Restaurant	"b""Macy's, 400 Fifth Ave"", Pittsburgh, PA"	149	american (new)	False	
+PI04	6yhhRjPaBMhUye8QWxslzA	Campo de Fiori Restaurant	3317 Bloor Street W, Toronto, ON	358586	italian		
+PI04	AKQbrvRBZvU5kB9Ut4gVkg	Pizzaiolo Primo	8 Market Square, Pittsburgh, PA	182	italian	True	
+PI04	AZlnpvILz5cEWJifjr2CSQ	Roma Deli II and Wine Shop	8524 W Sahara Ave, Las Vegas, NV	3094673	italian	True	
+PI04	B_78aIW4rO4kLN1SeSQPCw	Caffe Francesco	3413 26 Avenue SW, Calgary, AB	2866205	italian	True	
+PI04	DHBDTikebcLpCzF2LF27uA	"b""Papa J's Centro"""	212 Blvd of the Allies, Pittsburgh, PA	300	italian	False	
+PI04	F9IJ3EddoyW89O0DFikPTQ	Sunseri Jimmy & Nino	1901 Penn Ave, Pittsburgh, PA	1784	italian	True	
+PI04	KK20vQwAATFwDDUPQ6A8uw	Kara Mia	3175 Rutherford Road, Unit 39, Vaughan, ON	378706	italian	False	
+PI04	KzLjbXEDH1e1WrfzrrzZKw	Mandarin Gourmet	305 Wood St, Pittsburgh, PA	175	chinese	False	
+PI04	No7l4LinY1tu-bCL97qi1A	Palazzo Ristorante	144 6th St, Pittsburgh, PA	383	italian	False	
+PI04	QbwJTaWoQjwABemmtGk9xg	La Cucina Flegrea	100 5th Ave, Pittsburgh, PA	282	italian	False	
+PI04	QrO_VmwDfdO5NzfmBeNhQw	"b""That's Italian Ristorante"""	2 Tall Grass Trail, Unit 4, Woodbridge, ON	373290	italian	True	
+PI04	Quh8Fjutyw15B6ZGZEf2gA	Mexico City	409 Wood St, Pittsburgh, PA	124	mexican	False	
+PI04	R5SvHm0lJf3hlI9R-TTyAQ	Bella Sera Urban Trattoria	22 Graeme St, Pittsburgh, PA	263	italian	True	
+PI04	RA_Q__KAdk9rJqtAByUFjA	Tavern 245	245 Fourth Ave, Pittsburgh, PA	135	american (new)	False	
+PI04	YLnrLMUGa6PJZFaOs8etEQ	F. Tambellini Ristorante	139 7th St, Pittsburgh, PA	398	italian	False	
+PI04	ZPAnqqAKLjg9uCN6Rk1lfg	Pizzuvio	268 Forbes Ave, Pittsburgh, PA	96	italian	False	
+PI04	bX4gfj2Kj22Lwm-nSsnnfg	"b""Ferrucci's Old Tyme Italian Market"""	20910 Torrence Chapel Rd, Cornelius, NC	555992	italian	False	
+PI04	dfVmClBit5Hd7u9_lFY1Lg	Penn Station East Coast Subs	808 Liberty Ave, Pittsburgh, PA	299	american (traditional)	False	
+PI04	eU_713ec6fTGNO4BegRaww	La Tavola Italiana	1 Boggs Ave, Pittsburgh, PA	1546	italian	False	
+PI04	fHH836GXPlnwnJL14ZpGRw	Forbes Tavern	310 Forbes Ave, Pittsburgh, PA	43	american (traditional)		
+PI04	gXpGMGBAv1lfQEcPOzahag	"b""Madonna's Mediterranean Cuisine"""	408 Smithfield St, Pittsburgh, PA	129	mediterranean	False	
+PI04	hHgSUnDB9yIrxUEMSmsdoQ	Piada Italian Street Food	3600 Forbes Ave, Pittsburgh, PA	3562	italian	False	
+PI04	pnYsk9eW1FMxqWQWLdDZeA	Mardenelys Ristorante	223 E Brown Rd, Mesa, AZ	2916396	italian	False	
+PI04	qSiKisj5b7nhG_NzoGEzew	DeVitis Italian Market	560 E Tallmadge Ave, Akron, OH	145807	italian	False	
+PI04	v2LLg08clPWKyNQFBVlZXg	"b""Toss't"""	218 5th Ave, Pittsburgh, PA	165	american (new)	False	
+PI04	vA2aKRFspZWyxSlk0jNgbA	"b""Madonna's Restaurant"""	441 Smithfield St, Pittsburgh, PA	82	mexican	False	
+PI04	w2b0ve7xpuCQkwYICFIUOg	Pasta Shop Ristorante	2525 W Horizon Ridge Pkwy, Las Vegas, NV	3084644	italian	True	
+PI04	y8Yake6yYKAzoi23l8Vezg	"b""Ristorante L'Antipasto"""	8001 Weston Road, Woodbridge, ON	375012	italian	False	
+PI04	zLzRiXSCYrUEpA2MuvZihw	Roost	242 Forbes Ave, Second Floor, Pittsburgh, PA	107	american (new)	True	
+PI05	1qmDaCGJTam1--pEIuvkbg	"b""Lillen's Restaurant"""	535 E Ohio St, Pittsburgh, PA	1513	american (new)	True	
+PI05	5fCrdm9cVd8AphdRQcZLeg	Tic Toc Restaurant	"b""Macy's, 400 Fifth Ave"", Pittsburgh, PA"	149	american (new)	True	
+PI05	GYHaejDRFdUgyRm8X_g8rg	"b""Shay's"""	4007 Saint Clair Ave, Cleveland, OH	183981	american (new)	True	
+PI05	K12EYif4vVDBno8S5RaWMQ	Mars Food	432 College Street, Toronto, ON	361014	american (traditional)	True	
+PI05	KzLjbXEDH1e1WrfzrrzZKw	Mandarin Gourmet	305 Wood St, Pittsburgh, PA	175	chinese	True	
+PI05	MjB1mTO0Thw0csSIe5xxLg	"b""Mustang Sally's Diner"""	280 N Gibson Rd, Henderson, NV	3077155	american (traditional)	True	
+PI05	PyrUtoxrsVDcIw6HbLQTMw	Grant Street Tavern	310 Grant St, Ste 100, Pittsburgh, PA	326	american (traditional)	True	
+PI05	Quh8Fjutyw15B6ZGZEf2gA	Mexico City	409 Wood St, Pittsburgh, PA	124	mexican	True	
+PI05	R0DxkEWJfJYBxkeEds9v6w	Clark Bar & Grill	503 Martindale St, Pittsburgh, PA	1250	american (traditional)	False	
+PI05	RA_Q__KAdk9rJqtAByUFjA	Tavern 245	245 Fourth Ave, Pittsburgh, PA	135	american (new)	False	
+PI05	ZPAnqqAKLjg9uCN6Rk1lfg	Pizzuvio	268 Forbes Ave, Pittsburgh, PA	96	italian	True	
+PI05	aY8xiGLpTjIkz6FAJbCy7A	Double Wide Grill	2339 E Carson St, Pittsburgh, PA	2739	american (traditional)	True	
+PI05	f9R4pZ7BNWnYIAX3bK84pw	Crystal On Penn	1211 Penn Ave, Pittsburgh, PA	945	mediterranean	False	
+PI05	fHH836GXPlnwnJL14ZpGRw	Forbes Tavern	310 Forbes Ave, Pittsburgh, PA	43	american (traditional)	False	
+PI05	g9FvjJMMrxtxBkLk8VrWlQ	"b""Jo Jo's Restaurant"""	100 24th St, Pittsburgh, PA	2213	american (traditional)	True	
+PI05	gHq85iAANw1eIOVzkzRrpg	Metro Diner	7305 S Rainbow Blvd, Ste 100, Las Vegas, NV	3095139	american (traditional)	True	
+PI05	gXpGMGBAv1lfQEcPOzahag	"b""Madonna's Mediterranean Cuisine"""	408 Smithfield St, Pittsburgh, PA	129	mediterranean	True	
+PI05	hOYHvwMm2Y-6iKvpaDZrJw	"b""Crouse's Family Diner"""	2709 Leechburg Rd, Lower Burrell, PA	27906	american (traditional)	True	
+PI05	kXxSkjIByGp4X6-FIO8_Qw	The Diner at LVM Resort	8175 Arville St, Las Vegas, NV	3091991	american (traditional)	True	
+PI05	nlVjdQq9FzdQ3bfy-8y80g	The Dor-Stop Restaurant	1430 Potomac Ave, Pittsburgh, PA	5718	american (traditional)	True	
+PI05	oiob4D6ukvLznGo47xSTCQ	The Village Diner	28149 Miles Rd, Orange, OH	165662	american (traditional)	True	
+PI05	u9tuI33E_9gU7guwbOdJVg	Primanti Bros	411 Cherry Way, Pittsburgh, PA	198	american (traditional)	True	
+PI05	v2LLg08clPWKyNQFBVlZXg	"b""Toss't"""	218 5th Ave, Pittsburgh, PA	165	american (new)	False	
+PI05	vA2aKRFspZWyxSlk0jNgbA	"b""Madonna's Restaurant"""	441 Smithfield St, Pittsburgh, PA	82	mexican	True	
+PI05	wsuzuLD3KV7L8oMinLCI0A	"b""Merry Ann's Diner"""	1510 S Neil St, Champaign, IL	700246	american (traditional)	True	
+PI05	xRRDXfZL4V2-I7i2JLnpIA	1889 Cafe	2017 E Carson St, Pittsburgh, PA	2321	american (traditional)	True	
+PI05	yOx4Epa3NDDxS-ExC5Ya3g	"b""Kristina's Restaurant"""	9912 Lorain Ave, Cleveland, OH	186286	american (traditional)	True	
+PI05	zLzRiXSCYrUEpA2MuvZihw	Roost	242 Forbes Ave, Second Floor, Pittsburgh, PA	107	american (new)		

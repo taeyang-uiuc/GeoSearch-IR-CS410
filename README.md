@@ -7,7 +7,7 @@ _Example: a pizza search near Las Vegas shows ranked restaurants, distance, and 
 **A Hybrid Spatio-Textual Search Engine for Point-of-Interest Retrieval**  
 CS 410 Term Project · Fall 2026
 
-GeoSearch-IR finds restaurants that match both a keyword query and a location. It uses restaurant descriptions and reviews for text retrieval, then considers distance from the query location when ranking the results. The planned evaluation compares hybrid search with text-only and distance-only baselines.
+GeoSearch-IR finds restaurants that match both a keyword query and a location. It uses restaurant descriptions and reviews for text retrieval, then considers distance from the query location when ranking the results. The evaluation compares hybrid search with text-only and distance-only baselines.
 
 ## Team
 
@@ -36,10 +36,10 @@ GeoSearch-IR finds restaurants that match both a keyword query and a location. I
 - Apply spatial filtering first, then BM25 retrieval over the filtered restaurant documents.
 - Rerank the filtered BM25 results with Swarvanu's spatial distance-decay function.
 
-### Isaac Simms (`isimms2`) — Evaluation data and evaluation
+### Evaluation — Taeyang Song (taking over from Isaac Simms)
 
-- Prepare the evaluation dataset.
-- Evaluate the retrieval results using the agreed measures.
+- Prepare geo-keyword topics, pool results, and benchmark the retrieval methods.
+- Coordinate independent relevance grading and report the final evaluation.
 
 All teammates will fine-tune the algorithm, fix integration issues, and prepare the final report.
 
@@ -104,25 +104,36 @@ flowchart TD
 
 The R-tree narrows the spatial search, then the pipeline applies a great-circle distance check. Lucene restricts BM25 results to the eligible IDs before returning the top text candidates. The hybrid ranker combines normalized BM25 with exponential distance decay.
 
-## Planned evaluation
+## Retrieval evaluation
 
-1. Write approximately 25 realistic queries. Each topic will specify keywords, a latitude and longitude, and a short description of the intended result.
-2. Run **BM25-only**, **distance-only**, and **hybrid** retrieval against a common venue corpus. Pool their top results for each query and deduplicate by venue ID.
-3. Grade each pooled query–venue pair using the topic description, available review and attribute evidence, and geographic proximity. Use a proposed scale of **0** (irrelevant), **1** (partially relevant), and **2** (highly relevant). Record the grades as relevance judgments (qrels).
-4. Evaluate all runs against the same qrels. Use **MAP** for binary relevance with grades 1 and 2 counted as relevant, and **NDCG@K** for graded relevance near the top of the ranking. Record the pool depth and evaluation cutoff with the results.
-5. Measure end-to-end query latency over repeated runs on the same hardware. Report median and 95th-percentile latency for each approach.
+The [25 evaluation topics](evaluation/topics.tsv) cover five cities and include cuisine and amenity requests. Each topic uses a three-mile radius for judging. The benchmark pools and deduplicates the top 10 results from three systems:
 
-```mermaid
-flowchart LR
-    Q["About 25 geo-keyword queries"] --> B["BM25 only"]
-    Q --> D["Distance only"]
-    Q --> H["Hybrid"]
-    B --> P["Pool and deduplicate top results per query"]
-    D --> P
-    H --> P
-    P --> J["Manually grade query–venue pairs"]
-    J --> G["Shared qrels"]
-    G --> M["Evaluate each run with MAP and NDCG at K"]
+- **BM25 only** searches the entire text index.
+- **Distance only** returns the nearest venues within the radius.
+- **Hybrid** reranks up to 50 radius-filtered BM25 candidates with the project's default weights and distance decay.
+
+Run from the repository root after building the Lucene index as described above:
+
+```bash
+python -m evaluation.run
+```
+
+The [results directory](evaluation/results) contains each ranking, pooled proxy grades, per-topic scores, and aggregate metrics. MAP@10 treats grades 1 and 2 as relevant and uses the full pool for the relevance denominator. NDCG@10 uses graded gains. Median and p95 latency summarize three warmed retrieval calls per topic per system, excluding index setup, HTTP, and rendering.
+
+The proxy benchmark judged 731 unique topic–venue pairs. Timings are from one macOS arm64 run with Java 21.
+
+- **BM25 only** scored 0.008 MAP@10 and 0.020 NDCG@10, with 0.65 ms median and 2.40 ms p95 latency.
+- **Distance only** scored 0.066 MAP@10 and 0.146 NDCG@10, with 0.76 ms median and 2.10 ms p95 latency.
+- **Hybrid** scored 0.783 MAP@10 and 0.848 NDCG@10, with 4.88 ms median and 11.87 ms p95 latency.
+
+### Relevance judgments
+
+Proxy grades use the dataset's cuisine label, distance, and requested amenity. An out-of-radius venue or cuisine mismatch scores 0. A matching venue within the radius scores 1 if the requested amenity is absent or unconfirmed, and 2 if all requested criteria are met. These grades measure agreement with the dataset fields. Cuisine labels can be coarse, missing amenities can be unknown, and indexing similar attributes can favor text retrieval. Independent human grading is still pending.
+
+For human grading, copy the [judging sheet](evaluation/results/judging_pool.tsv), which omits system names and ranks. Use the topic, distance, venue evidence, and applicable review evidence to assign 0 (irrelevant), 1 (partially relevant), or 2 (highly relevant). Fill every `human_grade` cell, then score the saved runs:
+
+```bash
+python -m evaluation.score_human path/to/completed-judgments.tsv
 ```
 
 ## Setup

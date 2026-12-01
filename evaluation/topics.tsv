@@ -1,0 +1,26 @@
+id	latitude	longitude	query	label	attribute
+LV01	36.12	-115.17	italian restaurant	italian	
+LV02	36.12	-115.17	japanese restaurant	japanese	
+LV03	36.12	-115.17	mexican food with outdoor seating	mexican	OutdoorSeating
+LV04	36.12	-115.17	kid friendly american diner	american (traditional)	GoodForKids
+LV05	36.12	-115.17	chinese takeout	chinese	RestaurantsTakeOut
+TO01	43.65	-79.38	japanese restaurant	japanese	
+TO02	43.65	-79.38	italian dinner with reservations	italian	RestaurantsReservations
+TO03	43.65	-79.38	mediterranean takeout	mediterranean	RestaurantsTakeOut
+TO04	43.65	-79.38	asian fusion restaurant	asian fusion	
+TO05	43.65	-79.38	modern canadian restaurant	canadian (new)	
+PH01	33.45	-112.07	mexican restaurant	mexican	
+PH02	33.45	-112.07	italian delivery	italian	RestaurantsDelivery
+PH03	33.45	-112.07	new american restaurant	american (new)	
+PH04	33.45	-112.07	thai takeout	thai	RestaurantsTakeOut
+PH05	33.45	-112.07	kid friendly american restaurant	american (traditional)	GoodForKids
+CH01	35.23	-80.84	american diner	american (traditional)	
+CH02	35.23	-80.84	mediterranean takeout	mediterranean	RestaurantsTakeOut
+CH03	35.23	-80.84	kid friendly italian restaurant	italian	GoodForKids
+CH04	35.23	-80.84	japanese restaurant	japanese	
+CH05	35.23	-80.84	italian restaurant	italian	
+PI01	40.44	-80.00	new american restaurant	american (new)	
+PI02	40.44	-80.00	chinese delivery	chinese	RestaurantsDelivery
+PI03	40.44	-80.00	thai restaurant	thai	
+PI04	40.44	-80.00	italian restaurant with outdoor seating	italian	OutdoorSeating
+PI05	40.44	-80.00	kid friendly american diner	american (traditional)	GoodForKids
