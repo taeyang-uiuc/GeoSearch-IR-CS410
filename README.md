@@ -35,8 +35,13 @@ GeoSearch-IR finds restaurants that match both a keyword query and a location. I
 - Implement the complete query mechanism.
 - Apply spatial filtering first, then BM25 retrieval over the filtered restaurant documents.
 - Rerank the filtered BM25 results with Swarvanu's spatial distance-decay function.
+- Contributed to the evaluation by preparing 25 geo-keyword topics, pooling results, and benchmarking BM25, distance-only, and hybrid retrieval using proxy relevance grades. Independent human grading is pending.
 
-- Took over part of the evaluation work from Isaac Simms. Prepared 25 geo-keyword topics, pooled results, and benchmarked BM25, distance-only, and hybrid retrieval using proxy relevance grades. Independent human grading is pending.
+### Isaac Simms (`isimms2`) — Evaluation data and results analysis
+
+- Clean and prepare data for retrieval evaluation.
+- Assess and analyze evaluation results to identify strengths and failure cases.
+- Propose improvements based on the evaluation findings.
 
 All teammates will fine-tune the algorithm, fix integration issues, and prepare the final report.
 
