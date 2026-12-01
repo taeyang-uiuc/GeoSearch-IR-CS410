@@ -108,7 +108,23 @@ The R-tree narrows the spatial search, then the pipeline applies a great-circle 
 
 ## Retrieval evaluation
 
-The [25 evaluation topics](evaluation/topics.tsv) cover five cities and include cuisine and amenity requests. Each topic uses a three-mile radius for judging. The benchmark pools and deduplicates the top 10 results from three systems:
+### Benchmark results
+
+The [25 evaluation topics](evaluation/topics.tsv) span five cities. The pool contains 731 unique query–restaurant pairs.
+
+| Retrieval method | MAP@10 ↑ | NDCG@10 ↑ | Median latency ↓ | p95 latency ↓ |
+| --- | ---: | ---: | ---: | ---: |
+| BM25 only | 0.008 | 0.020 | **0.65 ms** | 2.40 ms |
+| Distance only | 0.066 | 0.146 | 0.76 ms | **2.10 ms** |
+| Hybrid | **0.783** | **0.848** | 4.88 ms | 11.87 ms |
+
+**Hybrid ranked best on both relevance metrics.** Compared with distance-only retrieval, the stronger relevance baseline, hybrid gained **0.717 MAP@10** and **0.702 NDCG@10**. Median retrieval latency rose from **0.76 ms to 4.88 ms**.
+
+The proxy rubric gives venues outside three miles a grade of 0. This favors methods that enforce the radius over corpus-wide BM25. Independent human grading is pending.
+
+### Method and reproduction
+
+The [25 evaluation topics](evaluation/topics.tsv) include cuisine and amenity requests. Each topic uses a three-mile radius for judging. The benchmark pools and deduplicates the top 10 results from three systems:
 
 - **BM25 only** searches the entire text index.
 - **Distance only** returns the nearest venues within the radius.
@@ -120,13 +136,7 @@ Run from the repository root after building the Lucene index as described above:
 python -m evaluation.run
 ```
 
-The [results directory](evaluation/results) contains each ranking, pooled proxy grades, per-topic scores, and aggregate metrics. MAP@10 treats grades 1 and 2 as relevant and uses the full pool for the relevance denominator. NDCG@10 uses graded gains. Median and p95 latency summarize three warmed retrieval calls per topic per system, excluding index setup, HTTP, and rendering.
-
-The proxy benchmark judged 731 unique topic–venue pairs. Timings are from one macOS arm64 run with Java 21.
-
-- **BM25 only** scored 0.008 MAP@10 and 0.020 NDCG@10, with 0.65 ms median and 2.40 ms p95 latency.
-- **Distance only** scored 0.066 MAP@10 and 0.146 NDCG@10, with 0.76 ms median and 2.10 ms p95 latency.
-- **Hybrid** scored 0.783 MAP@10 and 0.848 NDCG@10, with 4.88 ms median and 11.87 ms p95 latency.
+The [results directory](evaluation/results) contains each ranking, pooled proxy grades, per-topic scores, and aggregate metrics. MAP@10 treats grades 1 and 2 as relevant and uses the full pool for the relevance denominator. NDCG@10 uses graded gains. Median and p95 latency summarize three warmed retrieval calls per topic per system, excluding index setup, HTTP, and rendering. Timings are from one macOS arm64 run with Java 21.
 
 ### Relevance judgments
 
