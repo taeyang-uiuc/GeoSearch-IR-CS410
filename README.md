@@ -154,6 +154,12 @@ For human grading, copy the [judging sheet](evaluation/results/judging_pool.tsv)
 python -m evaluation.score_human path/to/completed-judgments.tsv
 ```
 
+During judging, use `--check` to report overall and per-topic coverage. Blank grades are allowed for this check. The scorer requires a valid grade for every pair before computing metrics.
+
+```bash
+python -m evaluation.score_human path/to/in-progress-judgments.tsv --check
+```
+
 ## Setup
 
 ### Dependencies
