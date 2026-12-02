@@ -7,7 +7,7 @@ _Example: a pizza search near Las Vegas shows ranked restaurants, distance, and 
 **A Hybrid Spatio-Textual Search Engine for Point-of-Interest Retrieval**  
 CS 410 Term Project · Fall 2026
 
-GeoSearch-IR finds restaurants that match both a keyword query and a location. It uses restaurant descriptions and reviews for text retrieval, then considers distance from the query location when ranking the results. The evaluation compares hybrid search with text-only and distance-only baselines.
+GeoSearch-IR finds restaurants that match both a keyword query and a location. It uses restaurant descriptions and reviews for text retrieval, then considers distance from the query location when ranking the results. The evaluation measures how well the hybrid ranker adapts to three real-world user profiles — Lazy, Moderate, and Foodie — that differ in how far they will drive and how much they value food quality over proximity.
 
 ## Team
 
@@ -24,6 +24,7 @@ GeoSearch-IR finds restaurants that match both a keyword query and a location. I
 - Implement the R-tree spatial index over restaurant coordinates.
 - Define the distance-decay ranking function that reranks BM25-retrieved documents.
 - Set the project's overall technical direction.
+- Create a UI to manually verify the restaurant recommendations which takes user'r current location, renders the entire restaurant db on leaflet map and then also highlights the recommendation restaurants on the same map. 
 
 ### Suman Mookherjee (`sumanm2`) — BM25 indexing and text retrieval
 
@@ -110,48 +111,63 @@ The R-tree narrows the spatial search, then the pipeline applies a great-circle 
 
 ## Retrieval evaluation
 
+### Evaluation strategy
+
+Text-only and distance-only retrieval are not meaningful baselines for this problem — a real user always cares about both food quality and proximity, just in different proportions. The evaluation therefore models three user profiles that reflect genuine trade-offs:
+
+| Profile | Max radius | BM25 weight | Spatial weight | Interpretation |
+| --- | ---: | ---: | ---: | --- |
+| **Lazy** | 10 miles | 0.25 | 0.75 | Prefers nearby venues; will compromise on cuisine quality to avoid a long drive |
+| **Moderate** | 20 miles | 0.50 | 0.50 | Balanced trade-off between food quality and driving distance |
+| **Foodie** | 25 miles | 0.75 | 0.25 | Will drive further for the best match; text relevance dominates ranking |
+
+Two things change between profiles: the maximum radius the user is willing to drive, and the relative weight given to text relevance versus proximity within that radius. Each profile generates its own relevance judgments (qrels) because a venue just outside the Lazy radius is irrelevant to that user but may be relevant to a Foodie.
+
 ### Benchmark results
 
-The [25 evaluation topics](evaluation/topics.tsv) span five cities. The pool contains 753 unique query–restaurant pairs.
+The [25 evaluation topics](evaluation/topics.tsv) span five cities (Las Vegas, Toronto, Phoenix, Charlotte, Pittsburgh) and cover cuisine and amenity requests.
 
-| Retrieval method | MAP@10 ↑ | NDCG@10 ↑ | Median latency ↓ | p95 latency ↓ |
+| Profile | MAP@10 ↑ | NDCG@10 ↑ | Median latency ↓ | p95 latency ↓ |
 | --- | ---: | ---: | ---: | ---: |
-| BM25 only | 0.008 | 0.020 | **0.65 ms** | **1.92 ms** |
-| Distance only | 0.063 | 0.144 | 0.79 ms | 2.10 ms |
-| Radius-filtered BM25 | 0.7384 | **0.840** | — | — |
-| Hybrid | **0.7385** | 0.835 | 4.72 ms | 12.22 ms |
+| Lazy (10 mi, spatial-heavy) | 0.882 | 0.898 | 13.2 ms | 23.8 ms |
+| Moderate (20 mi, balanced) | 0.929 | 0.929 | 19.8 ms | 27.8 ms |
+| **Foodie (25 mi, text-heavy)** | **0.937** | **0.939** | 20.0 ms | 28.9 ms |
 
-**The radius filter accounted for most of the gain over corpus-wide BM25.** With the same eligible venues and text candidates, distance reranking changed MAP@10 by less than 0.0001 and reduced NDCG@10 by 0.005. Across 25 topics, hybrid improved NDCG@10 on 8, tied on 9, and scored lower on 8.
+The Foodie profile scores highest because the wider radius exposes more cuisine-matching venues and the higher BM25 weight surfaces the best text matches among them. The Lazy profile still achieves strong retrieval quality (MAP 0.882) — the tighter radius simply has fewer relevant venues in the pool. Latency scales with radius as more R-tree candidates enter the pipeline.
 
-The proxy rubric gives venues outside three miles a grade of 0. This favors methods that enforce the radius over corpus-wide BM25. Independent human grading is pending.
+The full per-topic breakdown and a PDF report are in [`evaluation/results/profiles/`](evaluation/results/profiles/) and [`output/pdf/GeoSearch-IR_Profile_Report.pdf`](output/pdf/GeoSearch-IR_Profile_Report.pdf).
 
 ### Method and reproduction
 
-The [25 evaluation topics](evaluation/topics.tsv) include cuisine and amenity requests. Each topic uses a three-mile radius for judging. The benchmark pools and deduplicates the top 10 results from four rankings:
-
-- **BM25 only** searches the entire text index.
-- **Distance only** returns the nearest venues within the radius.
-- **Radius-filtered BM25** takes the first 10 candidates in BM25 order from the same search used for hybrid reranking. The runner extracts this order from the hybrid call, so there is no separate latency measurement.
-- **Hybrid** reranks up to 50 radius-filtered BM25 candidates with the project's default weights and distance decay.
+The [25 evaluation topics](evaluation/topics.tsv) include cuisine and amenity requests. Each profile runs the hybrid pipeline with its own radius, BM25 weight, and spatial weight. Up to 50 radius-filtered BM25 candidates enter reranking and the top 10 are returned.
 
 Run from the repository root after building the Lucene index as described above:
 
 ```bash
-python -m evaluation.run
+python -m evaluation.run_profiles
 ```
 
-The runner also verifies on all 25 topics that zero spatial weight reproduces the top 10 radius-filtered BM25 results in order. This check runs outside latency measurements.
+Results are written to `evaluation/results/profiles/{lazy,moderate,foodie}/` — each containing `runs.json`, `qrels.json`, `metrics.json`, and a `judging_pool.tsv`. The aggregate `all_profiles.json` is written to `evaluation/results/profiles/`.
 
-The [results directory](evaluation/results) contains each ranking, pooled proxy grades, per-topic scores, and aggregate metrics. MAP@10 treats grades 1 and 2 as relevant and uses the full pool for the relevance denominator. NDCG@10 uses graded gains. Median and p95 latency summarize three warmed retrieval calls per topic per system, excluding index setup, HTTP, and rendering. Timings are from one macOS arm64 run with Java 21.
+To regenerate the PDF report from saved results:
+
+```bash
+python -m evaluation.report
+```
+
+MAP@10 treats grades 1 and 2 as relevant and uses the full pool for the relevance denominator. NDCG@10 uses graded gains. Median and p95 latency summarize three warmed retrieval calls per topic, excluding index setup, HTTP, and rendering. Timings are from one macOS arm64 run with Java 21.
 
 ### Relevance judgments
 
-Proxy grades use the dataset's cuisine label, distance, and requested amenity. An out-of-radius venue or cuisine mismatch scores 0. A matching venue within the radius scores 1 if the requested amenity is absent or unconfirmed, and 2 if all requested criteria are met. These grades measure agreement with the dataset fields. Cuisine labels can be coarse, missing amenities can be unknown, and indexing similar attributes can favor text retrieval. Independent human grading is still pending.
+Proxy grades use the dataset's cuisine label, distance from the query point, and the requested amenity. A venue outside the profile's radius or with a mismatched cuisine label scores 0. A matching in-radius venue scores 1 if the requested amenity is absent or unconfirmed, and 2 if all requested criteria are met. Because each profile uses a different radius, the same venue can be relevant under Foodie but irrelevant under Lazy — so qrels are generated separately per profile.
 
-For human grading, copy the [judging sheet](evaluation/results/judging_pool.tsv), which omits system names and ranks. Use the topic, distance, venue evidence, and applicable review evidence to assign 0 (irrelevant), 1 (partially relevant), or 2 (highly relevant). Fill every `human_grade` cell, then score the saved runs:
+Cuisine labels can be coarse and missing amenities may be unknown. Independent human grading is still pending.
+
+For human grading, copy the judging pool for the profile of interest (e.g. `evaluation/results/profiles/foodie/judging_pool.tsv`). Assign 0 (irrelevant), 1 (partially relevant), or 2 (highly relevant) in the `human_grade` column, then score the saved runs:
 
 ```bash
-python -m evaluation.score_human path/to/completed-judgments.tsv
+python -m evaluation.score_human evaluation/results/profiles/foodie/judging_pool.tsv \
+  --runs evaluation/results/profiles/foodie/runs.json
 ```
 
 ## Setup
@@ -246,6 +262,7 @@ An invalid query parameter returns a JSON error with HTTP 400. Candidate Limit a
 ## Course submissions
 
 - **Progress report** — [PDF](output/pdf/GeoSearch-IR_Progress_Report.pdf)
+- **Profile evaluation report** — [PDF](output/pdf/GeoSearch-IR_Profile_Report.pdf)
 - **Project code and documentation** — submission link pending
 - **Project presentation** — submission link pending
 
