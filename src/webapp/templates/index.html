@@ -21,7 +21,7 @@
     * { box-sizing: border-box; }
     body { margin: 0; }
     h1, h2, p { margin: 0; }
-    button, input { font: inherit; }
+    button, input, select { font: inherit; }
     button { cursor: pointer; }
     :focus-visible { outline: 3px solid #33846c; outline-offset: 3px; }
 
@@ -56,13 +56,13 @@
 
     #controls {
       display: grid;
-      grid-template-columns: minmax(200px, 2.4fr) repeat(5, minmax(80px, 1fr)) auto;
+      grid-template-columns: minmax(200px, 2.4fr) minmax(150px, 1.2fr) repeat(4, minmax(80px, 1fr)) auto;
       align-items: end;
       gap: 12px;
     }
 
     .field { display: grid; gap: 4px; min-width: 0; font-weight: 700; font-size: .81rem; }
-    input {
+    input, select {
       width: 100%;
       min-width: 0;
       min-height: 44px;
@@ -183,14 +183,18 @@
       <label class="field query-field">Search restaurants
         <input type="search" id="query" placeholder="e.g. quiet pizza with outdoor seating" />
       </label>
+     <label class="field">Profile
+         <select id="profile">
+           <option value="lazy">Lazy (10 mi)</option>
+           <option value="moderate" selected>Moderate (20 mi)</option>
+           <option value="foodie">Foodie (25 mi)</option>
+         </select>
+      </label>      
       <label class="field">Latitude
         <input type="number" id="lat" min="-90" max="90" step="any" />
       </label>
       <label class="field">Longitude
         <input type="number" id="lon" min="-180" max="180" step="any" />
-      </label>
-      <label class="field">Radius (mi)
-        <input type="number" id="radius" value="25" step="any" />
       </label>
       <label class="field">Top K
         <input type="number" id="topk" value="10" min="1" max="50" step="1" />
@@ -255,6 +259,7 @@
   let hybridMarkers = [], bm25Markers = [];
   let userMarker = null;
   let radiusCircle = null;
+  const PROFILE_RADIUS_MILES = { lazy: 10, moderate: 20, foodie: 25 };
   let searchVersion = 0;
   let lastSearchState = null;
   let activeTab = 'hybrid';
@@ -415,15 +420,16 @@
     const query = document.getElementById('query').value.trim();
     const lat   = parseFloat(document.getElementById('lat').value);
     const lon   = parseFloat(document.getElementById('lon').value);
-    const radius = Number(document.getElementById('radius').value || 25);
+    const profile = document.getElementById('profile').value;
+    const radius = PROFILE_RADIUS_MILES[profile];
     const topk   = Number(document.getElementById('topk').value || 10);
     const candLimit = Number(document.getElementById('candidate_limit').value || 20);
 
     if (!query || !Number.isFinite(lat) || lat < -90 || lat > 90 ||
         !Number.isFinite(lon) || lon < -180 || lon > 180 ||
-        !Number.isFinite(radius) || radius <= 0 ||
+        !radius ||
         !Number.isInteger(topk) || topk < 1 || topk > 50) {
-      document.getElementById('status').textContent = 'Enter a query, valid coordinates, a positive radius, and Top K between 1 and 50.';
+      document.getElementById('status').textContent = 'Enter a query, valid coordinates, and Top K between 1 and 50.';
       return;
     }
 
@@ -447,7 +453,7 @@
     }).addTo(map);
     map.fitBounds(radiusCircle.getBounds(), { padding: [20, 20] });
 
-    const url = `/api/search?query=${encodeURIComponent(query)}&lat=${lat}&lon=${lon}&radius_miles=${radius}&top_k=${topk}&candidate_limit=${candLimit}`;
+    const url = `/api/search?query=${encodeURIComponent(query)}&lat=${lat}&lon=${lon}&profile=${profile}&top_k=${topk}&candidate_limit=${candLimit}`;
     fetch(url)
       .then(async response => {
         const data = await response.json();
@@ -463,7 +469,7 @@
         const { hybrid_ranking, bm25_ranking } = results;
         document.getElementById('status').textContent =
           `Hybrid: ${hybrid_ranking.length} · BM25: ${bm25_ranking.length} result(s)`;
-        lastSearchState = { query, lat, lon, radius, topk, candLimit, hybrid_ranking, bm25_ranking };
+        lastSearchState = { query, lat, lon, profile, radius, topk, candLimit, hybrid_ranking, bm25_ranking };
 
         renderRanking(hybrid_ranking, 'hybrid-list', false, topk);
         renderRanking(bm25_ranking,   'bm25-list',   true,  topk);
@@ -545,7 +551,7 @@
     document.getElementById('query').value  = s.query;
     document.getElementById('lat').value    = s.lat;
     document.getElementById('lon').value    = s.lon;
-    document.getElementById('radius').value = s.radius;
+    document.getElementById('profile').value = s.profile || 'moderate';
     document.getElementById('topk').value   = s.topk;
     if (s.candLimit) document.getElementById('candidate_limit').value = s.candLimit;
     if (s.hybrid_ranking) {
