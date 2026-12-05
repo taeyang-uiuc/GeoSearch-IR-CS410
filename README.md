@@ -80,6 +80,8 @@ python -m unittest discover -s tests -v
 
 The current implementation uses the restaurant-review CSV at [`src/resources/restaurant_reviews.csv`](src/resources/restaurant_reviews.csv) and the prepared collection at [`data/restaurants.jsonl`](data/restaurants.jsonl). The prepared collection contains 13,144 restaurant IDs. It uses the CSV's `business_id` as the Lucene `id`, and combines reviews and restaurant attributes in `contents`.
 
+Preparation cleans the raw text with [`src/text_cleaning.py`](src/text_cleaning.py): it decodes byte-literal names and addresses, fixes escaped UTF-8 characters, drops `nan` address parts, and removes literal `\n` sequences from reviews. Each document's `contents` starts with the venue name and lists only the amenities a venue has (outdoor seating, groups, kids, takeout, reservations, delivery, valet). Amenities that are false or missing are left out. The same name and address cleaning applies to the GeoJSON and KML files built by the geo pipeline.
+
 To regenerate the prepared collection from the checked-in CSV, run:
 
 ```bash
@@ -129,13 +131,15 @@ The [25 evaluation topics](evaluation/topics.tsv) span five cities (Las Vegas, T
 
 | Profile | MAP@10 ↑ | NDCG@10 ↑ | Median latency ↓ | p95 latency ↓ |
 | --- | ---: | ---: | ---: | ---: |
-| Lazy (10 mi, spatial-heavy) | 0.882 | 0.898 | 13.2 ms | 23.8 ms |
-| Moderate (20 mi, balanced) | 0.929 | 0.929 | 19.8 ms | 27.8 ms |
-| **Foodie (25 mi, text-heavy)** | **0.937** | **0.939** | 20.0 ms | 28.9 ms |
+| Lazy (10 mi, spatial-heavy) | 0.889 | 0.913 | 7.7 ms | 12.9 ms |
+| Moderate (20 mi, balanced) | 0.935 | 0.961 | 11.1 ms | 16.3 ms |
+| **Foodie (25 mi, text-heavy)** | **0.944** | **0.964** | 11.2 ms | 16.6 ms |
 
-The Foodie profile scores highest because the wider radius exposes more cuisine-matching venues and the higher BM25 weight surfaces the best text matches among them. The Lazy profile still achieves strong retrieval quality (MAP 0.882) — the tighter radius simply has fewer relevant venues in the pool. Latency scales with radius as more R-tree candidates enter the pipeline.
+The Foodie profile scores highest because the wider radius exposes more cuisine-matching venues and the higher BM25 weight surfaces the best text matches among them. The Lazy profile still achieves strong retrieval quality (MAP 0.889) — the tighter radius simply has fewer relevant venues in the pool. Latency scales with radius as more R-tree candidates enter the pipeline.
 
 The full per-topic breakdown and a PDF report are in [`evaluation/results/profiles/`](evaluation/results/profiles/) and [`output/pdf/GeoSearch-IR_Profile_Report.pdf`](output/pdf/GeoSearch-IR_Profile_Report.pdf).
+
+[`docs/evaluation_analysis.md`](docs/evaluation_analysis.md) analyzes these results in depth. It covers strong and failing queries, a live walkthrough of the web app, limits of the proxy grading and pooling, and a benchmarked change to BM25 normalization.
 
 ### Method and reproduction
 
@@ -161,7 +165,7 @@ MAP@10 treats grades 1 and 2 as relevant and uses the full pool for the relevanc
 
 Proxy grades use the dataset's cuisine label, distance from the query point, and the requested amenity. A venue outside the profile's radius or with a mismatched cuisine label scores 0. A matching in-radius venue scores 1 if the requested amenity is absent or unconfirmed, and 2 if all requested criteria are met. Because each profile uses a different radius, the same venue can be relevant under Foodie but irrelevant under Lazy — so qrels are generated separately per profile.
 
-Cuisine labels can be coarse and missing amenities may be unknown. Independent human grading is still pending.
+Cuisine labels can be coarse and missing amenities may be unknown. A human-graded sample of 5 topics is in [`evaluation/results/human_sample/judging_pool.tsv`](evaluation/results/human_sample/judging_pool.tsv); human and proxy grades agree on 65% of venues, and [`docs/evaluation_analysis.md`](docs/evaluation_analysis.md#human-grading-sample) compares the scores. Score it against the 3-mile runs with `python -m evaluation.score_human evaluation/results/human_sample/judging_pool.tsv`. Grading all 25 topics is still pending.
 
 For human grading, copy the judging pool for the profile of interest (e.g. `evaluation/results/profiles/foodie/judging_pool.tsv`). Assign 0 (irrelevant), 1 (partially relevant), or 2 (highly relevant) in the `human_grade` column, then score the saved runs:
 
