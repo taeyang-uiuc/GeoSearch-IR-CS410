@@ -17,6 +17,13 @@ CSV_PATH = BASE_DIR / "src/resources/restaurant_reviews.csv"
 JSONL_PATH = BASE_DIR / "data/restaurants.jsonl"
 INDEX_PATH = BASE_DIR / "geosearch_work/index"
 
+PROFILES = {
+    "lazy":     {"radius_miles": 10, "bm25_weight": 0.25, "spatial_weight": 0.75},
+    "moderate": {"radius_miles": 20, "bm25_weight": 0.50, "spatial_weight": 0.50},
+    "foodie":   {"radius_miles": 25, "bm25_weight": 0.75, "spatial_weight": 0.25},
+}
+DEFAULT_PROFILE = "moderate"
+
 app = Flask(__name__)
 _search_lock = Lock()
 
@@ -34,6 +41,11 @@ def index():
     return render_template("index.html")
 
 
+@app.route("/api/profiles")
+def profiles():
+    return jsonify(PROFILES)
+
+
 @app.route("/api/restaurants")
 def restaurants():
     return jsonify(_all_restaurants)
@@ -42,14 +54,20 @@ def restaurants():
 @app.route("/api/search")
 def search():
     query = request.args.get("query", "").strip()
+    profile_name = request.args.get("profile", DEFAULT_PROFILE).strip().lower()
+    profile = PROFILES.get(profile_name)
+    if profile is None:
+        return jsonify({"error": f"profile must be one of: {', '.join(PROFILES)}"}), 400
+
     try:
         lat = float(request.args.get("lat"))
         lon = float(request.args.get("lon"))
-        radius_miles = float(request.args.get("radius_miles", 25))
         top_k = int(request.args.get("top_k", 10))
         candidate_limit = int(request.args.get("candidate_limit", 50))
     except (TypeError, ValueError):
-        return jsonify({"error": "lat, lon, and radius must be numbers; top_k and candidate_limit must be integers"}), 400
+        return jsonify({"error": "lat and lon must be numbers; top_k and candidate_limit must be integers"}), 400
+
+    radius_miles = profile["radius_miles"]
 
     if not query:
         return jsonify({"error": "query is required"}), 400
@@ -84,9 +102,11 @@ def search():
                     radius_meters=radius_meters,
                     spatial_candidates=spatial_candidates,
                     bm25_search=pyserini_filtered_bm25_search(lucene_searcher),
-                    distance_decay=exponential_distance_decay(5 * 1609.344),
+                    distance_decay=exponential_distance_decay(radius_meters),
                     candidate_limit=candidate_limit,
                     top_k=candidate_limit,
+                    bm25_weight=profile["bm25_weight"],
+                    spatial_weight=profile["spatial_weight"],
                 )
             finally:
                 lucene_searcher.close()
@@ -95,6 +115,8 @@ def search():
         return jsonify({"error": "Search failed. Check the server log and the Python/Java environment, then verify the Lucene index."}), 500
 
     return jsonify({
+        "profile": profile_name,
+        "radius_miles": radius_miles,
         "bm25_ranking": [asdict(r) for r in result.bm25_ranking],
         "hybrid_ranking": [asdict(r) for r in result.hybrid_ranking],
     })

@@ -26,23 +26,42 @@ from src.text.bm25_search import INPUT_FILE, WORK_DIR, open_searcher
 
 METERS_PER_MILE = 1_609.344
 
+PROFILES = {
+    "lazy":     {"radius_miles": 10, "bm25_weight": 0.25, "spatial_weight": 0.75},
+    "moderate": {"radius_miles": 20, "bm25_weight": 0.50, "spatial_weight": 0.50},
+    "foodie":   {"radius_miles": 25, "bm25_weight": 0.75, "spatial_weight": 0.25},
+}
+
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Run a hybrid restaurant query")
     parser.add_argument("--query", required=True, help="Natural-language restaurant preference")
     parser.add_argument("--latitude", required=True, type=float, help="User latitude")
     parser.add_argument("--longitude", required=True, type=float, help="User longitude")
+    parser.add_argument("--profile", choices=PROFILES, default=None,
+                        help="User profile (lazy/moderate/foodie). Sets radius, bm25-weight, and spatial-weight. Manual flags override profile values.")
     parser.add_argument("--lucene-index", type=Path, default=WORK_DIR / "index")
     parser.add_argument("--csv", default="src/resources/restaurant_reviews.csv")
     parser.add_argument("--jsonl", type=Path, default=INPUT_FILE)
-    parser.add_argument("--radius-miles", type=float, default=25.0)
+    parser.add_argument("--radius-miles", type=float, default=None)
     parser.add_argument("--decay-scale-miles", type=float, default=5.0)
     parser.add_argument("--candidate-limit", type=int, default=20)
     parser.add_argument("--top-k", type=int, default=2)
-    parser.add_argument("--bm25-weight", type=float, default=0.75)
-    parser.add_argument("--spatial-weight", type=float, default=0.25)
+    parser.add_argument("--bm25-weight", type=float, default=None)
+    parser.add_argument("--spatial-weight", type=float, default=None)
     parser.add_argument("--json", action="store_true", help="Write both rankings as JSON only")
-    return parser.parse_args()
+    args = parser.parse_args()
+
+    # Apply profile defaults, then let explicit flags override
+    base = PROFILES[args.profile] if args.profile else {"radius_miles": 25.0, "bm25_weight": 0.75, "spatial_weight": 0.25}
+    if args.radius_miles is None:
+        args.radius_miles = base["radius_miles"]
+    if args.bm25_weight is None:
+        args.bm25_weight = base["bm25_weight"]
+    if args.spatial_weight is None:
+        args.spatial_weight = base["spatial_weight"]
+
+    return args
 
 
 def main() -> None:
