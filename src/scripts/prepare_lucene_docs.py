@@ -12,7 +12,15 @@ import argparse
 import ast
 import json
 import os
+from pathlib import Path
+import sys
 import pandas as pd
+
+_REPO_ROOT = str(Path(__file__).resolve().parents[2])
+if _REPO_ROOT not in sys.path:
+    sys.path.insert(0, _REPO_ROOT)
+
+from src.text_cleaning import clean_review_text, decode_byte_literal, format_address
 
 
 PRICE_MAP = {"1": "low", "2": "medium", "3": "high", "4": "very high"}
@@ -69,8 +77,11 @@ def build_contents(row, attrs):
             parking_raw = {}
     valet = bool_to_str(parking_raw.get("valet", False) if isinstance(parking_raw, dict) else False)
 
+    city = decode_byte_literal(row["city"])
+    review = clean_review_text(row["review"])
+
     parts = [
-        f"{row['label']} restaurant in {row['city']}.",
+        f"{row['label']} restaurant in {city}.",
         f"price: {price}.",
         f"noise: {noise}.",
         f"outdoor seating: {outdoor}.",
@@ -81,7 +92,7 @@ def build_contents(row, attrs):
         f"valet parking: {valet}.",
         f"ambience: {ambience_str}.",
         f"stars: {row['stars']}.",
-        f"reviews: {row['review']}",
+        f"reviews: {review}",
     ]
     return " ".join(parts)
 
@@ -104,8 +115,8 @@ def prepare(input_dir, output_dir):
             doc = {
                 "id": row["business_id"],
                 "contents": build_contents(row, attrs),
-                "name": row["name"],
-                "address": f"{row['address']}, {row['city']}, {row['state']}",
+                "name": decode_byte_literal(row["name"]),
+                "address": format_address(row["address"], row["city"], row["state"]),
                 "lat": row["latitude"],
                 "lon": row["longitude"],
             }
