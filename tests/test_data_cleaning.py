@@ -160,5 +160,107 @@ class PreprocessingScriptCleaningTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, msg=result.stderr)
 
 
+class BuildContentsTier2Tests(unittest.TestCase):
+    def _base_row(self, **overrides):
+        row = {
+            "name": 'b"Ming\'s Diner"',
+            "label": "american (traditional)",
+            "city": "Montr\\xc3\\xa9al",
+            "stars": 4.5,
+            "review": "Great pancakes.\\nFriendly staff.",
+        }
+        row.update(overrides)
+        return row
+
+    def test_build_contents_includes_cleaned_venue_name(self):
+        from src.scripts.prepare_lucene_docs import build_contents
+
+        contents = build_contents(self._base_row(), {})
+        self.assertIn("Ming's Diner", contents)
+        self.assertNotIn('b"', contents)
+
+    def test_build_contents_emits_delivery_only_when_true(self):
+        from src.scripts.prepare_lucene_docs import build_contents
+
+        true_contents = build_contents(self._base_row(), {"RestaurantsDelivery": "True"})
+        false_contents = build_contents(self._base_row(), {"RestaurantsDelivery": "False"})
+        missing_contents = build_contents(self._base_row(), {})
+
+        self.assertIn("delivery", true_contents.lower())
+        self.assertNotIn("delivery", false_contents.lower())
+        self.assertNotIn("delivery", missing_contents.lower())
+
+    def test_build_contents_emits_positive_only_amenities_without_no_boilerplate(self):
+        from src.scripts.prepare_lucene_docs import build_contents
+
+        all_true = {
+            "OutdoorSeating": "True",
+            "GoodForKids": True,
+            "RestaurantsTakeOut": "'True'",
+            "RestaurantsReservations": "True",
+            "RestaurantsGoodForGroups": "True",
+            "RestaurantsDelivery": "True",
+            "BusinessParking": "{'valet': True, 'street': False}",
+        }
+        true_contents = build_contents(self._base_row(), all_true).lower()
+        for phrase in (
+            "outdoor seating",
+            "good for kids",
+            "takeout",
+            "reservations",
+            "good for groups",
+            "delivery",
+            "valet parking",
+        ):
+            self.assertIn(phrase, true_contents)
+        self.assertNotIn(": no.", true_contents)
+
+        all_false = {
+            "OutdoorSeating": "False",
+            "GoodForKids": False,
+            "RestaurantsTakeOut": "False",
+            "RestaurantsReservations": "False",
+            "RestaurantsGoodForGroups": "False",
+            "RestaurantsDelivery": "False",
+            "BusinessParking": "{'valet': False}",
+        }
+        false_contents = build_contents(self._base_row(), all_false).lower()
+        for phrase in (
+            "outdoor seating",
+            "good for kids",
+            "takeout",
+            "reservations",
+            "good for groups",
+            "delivery",
+            "valet parking",
+            ": no.",
+        ):
+            self.assertNotIn(phrase, false_contents)
+
+    def test_build_contents_handles_missing_and_unparseable_attributes_cleanly(self):
+        from src.scripts.prepare_lucene_docs import build_contents, parse_attributes, parse_bool_attr
+
+        self.assertIsNone(parse_bool_attr(None))
+        self.assertIsNone(parse_bool_attr("None"))
+        self.assertIs(parse_bool_attr("True"), True)
+        self.assertIs(parse_bool_attr("False"), False)
+
+        for raw in ("", float("nan"), None, "not-a-dict", "None"):
+            attrs = parse_attributes(raw)
+            self.assertEqual(attrs, {})
+            contents = build_contents(self._base_row(), attrs).lower()
+            for phrase in (
+                "outdoor seating",
+                "good for kids",
+                "takeout",
+                "reservations",
+                "good for groups",
+                "delivery",
+                "valet parking",
+                ": no.",
+            ):
+                self.assertNotIn(phrase, contents)
+
+
 if __name__ == "__main__":
     unittest.main()

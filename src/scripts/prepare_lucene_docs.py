@@ -24,11 +24,20 @@ from src.text_cleaning import clean_review_text, decode_byte_literal, format_add
 
 
 PRICE_MAP = {"1": "low", "2": "medium", "3": "high", "4": "very high"}
+POSITIVE_AMENITY_PHRASES = (
+    ("OutdoorSeating", "outdoor seating."),
+    ("RestaurantsGoodForGroups", "good for groups."),
+    ("GoodForKids", "good for kids."),
+    ("RestaurantsTakeOut", "takeout."),
+    ("RestaurantsReservations", "reservations."),
+    ("RestaurantsDelivery", "delivery."),
+)
 
 
 def parse_attributes(raw):
     try:
-        return ast.literal_eval(raw)
+        parsed = ast.literal_eval(raw)
+        return parsed if isinstance(parsed, dict) else {}
     except Exception:
         return {}
 
@@ -37,28 +46,26 @@ def extract_attr(attrs, key, default=None):
     val = attrs.get(key, default)
     if val is None:
         return default
-    # strip surrounding quotes from string values like "'loud'"
     if isinstance(val, str):
         val = val.strip().strip("'\"")
     return val
 
 
-def bool_to_str(val):
+def parse_bool_attr(val):
     if isinstance(val, bool):
-        return "yes" if val else "no"
+        return val
     if isinstance(val, str):
-        return "yes" if val.strip().lower() == "true" else "no"
-    return "no"
+        lowered = val.strip().lower()
+        if lowered == "true":
+            return True
+        if lowered == "false":
+            return False
+    return None
 
 
 def build_contents(row, attrs):
     price = PRICE_MAP.get(str(extract_attr(attrs, "RestaurantsPriceRange2", "")).strip(), "unknown")
     noise = extract_attr(attrs, "NoiseLevel", "unknown")
-    outdoor = bool_to_str(extract_attr(attrs, "OutdoorSeating", False))
-    groups = bool_to_str(extract_attr(attrs, "RestaurantsGoodForGroups", False))
-    kids = bool_to_str(extract_attr(attrs, "GoodForKids", False))
-    takeout = bool_to_str(extract_attr(attrs, "RestaurantsTakeOut", False))
-    reservations = bool_to_str(extract_attr(attrs, "RestaurantsReservations", False))
 
     ambience_raw = extract_attr(attrs, "Ambience", {})
     if isinstance(ambience_raw, str):
@@ -75,25 +82,30 @@ def build_contents(row, attrs):
             parking_raw = ast.literal_eval(parking_raw)
         except Exception:
             parking_raw = {}
-    valet = bool_to_str(parking_raw.get("valet", False) if isinstance(parking_raw, dict) else False)
+    has_valet = parse_bool_attr(parking_raw.get("valet") if isinstance(parking_raw, dict) else None) is True
 
+    name = decode_byte_literal(row.get("name", "")).strip()
     city = decode_byte_literal(row["city"])
     review = clean_review_text(row["review"])
 
-    parts = [
+    parts = []
+    if name:
+        parts.append(f"{name}.")
+    parts.extend([
         f"{row['label']} restaurant in {city}.",
         f"price: {price}.",
         f"noise: {noise}.",
-        f"outdoor seating: {outdoor}.",
-        f"good for groups: {groups}.",
-        f"good for kids: {kids}.",
-        f"takeout: {takeout}.",
-        f"reservations: {reservations}.",
-        f"valet parking: {valet}.",
+    ])
+    for key, phrase in POSITIVE_AMENITY_PHRASES:
+        if parse_bool_attr(extract_attr(attrs, key)) is True:
+            parts.append(phrase)
+    if has_valet:
+        parts.append("valet parking.")
+    parts.extend([
         f"ambience: {ambience_str}.",
         f"stars: {row['stars']}.",
         f"reviews: {review}",
-    ]
+    ])
     return " ".join(parts)
 
 
