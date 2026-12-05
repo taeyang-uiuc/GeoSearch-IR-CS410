@@ -22,13 +22,13 @@ The second harness (`evaluation/run_profiles.py`) evaluates the `hybrid` ranker 
 
 | Harness and Method | MAP@10 | NDCG@10 | Median Latency (ms) | p95 Latency (ms) |
 | --- | ---: | ---: | ---: | ---: |
-| 3 mi `bm25` (unfiltered) | 0.0069 | 0.0240 | 0.34 | 1.28 |
-| 3 mi `distance` | 0.0588 | 0.1333 | 0.47 | 1.38 |
+| 3 mi `bm25` (unfiltered) | 0.0069 | 0.0240 | 0.31 | 1.65 |
+| 3 mi `distance` | 0.0588 | 0.1333 | 0.53 | 1.61 |
 | 3 mi `radius_bm25` | 0.7689 | 0.8899 | - | - |
-| 3 mi `hybrid` | 0.7660 | 0.8865 | 2.60 | 7.63 |
-| Profile `lazy` (10 mi) | 0.8820 | 0.8978 | 13.19 | 23.84 |
-| Profile `moderate` (20 mi) | 0.9293 | 0.9290 | 19.84 | 27.79 |
-| Profile `foodie` (25 mi) | 0.9371 | 0.9392 | 20.01 | 28.91 |
+| 3 mi `hybrid` | 0.7660 | 0.8865 | 2.79 | 8.05 |
+| Profile `lazy` (10 mi) | 0.8887 | 0.9130 | 7.67 | 12.86 |
+| Profile `moderate` (20 mi) | 0.9350 | 0.9614 | 11.09 | 16.26 |
+| Profile `foodie` (25 mi) | 0.9435 | 0.9637 | 11.21 | 16.56 |
 
 ### All-25 Topic Coverage and Metrics
 
@@ -38,29 +38,29 @@ The table below lists total corpus-eligible venues matching each topic's target 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LV01 | italian restaurant | 70 | 218 / 235 / 237 | 0.714 / 1.000 | 0.714 / 1.000 | 1.000 / 1.000 | 1.000 / 1.000 | 1.000 / 1.000 |
 | LV02 | japanese restaurant | 57 | 157 / 163 / 164 | 1.000 / 1.000 | 1.000 / 1.000 | 1.000 / 1.000 | 1.000 / 1.000 | 1.000 / 1.000 |
-| LV03 | mexican food with outdoor seating | 98 / 34 | 421 / 464 / 466 | 0.769 / 1.000 | 0.769 / 1.000 | 1.000 / 0.850 | 1.000 / 0.868 | 1.000 / 0.934 |
-| LV04 | kid friendly american diner | 121 / 71 | 374 / 411 / 416 | 0.660 / 0.720 | 0.625 / 0.708 | 0.881 / 0.927 | 0.878 / 0.948 | 0.906 / 0.967 |
-| LV05 | chinese takeout | 75 / 64 | 197 / 221 / 221 | 0.833 / 1.000 | 0.833 / 1.000 | 1.000 / 0.991 | 1.000 / 1.000 | 1.000 / 1.000 |
+| LV03 | mexican food with outdoor seating | 98 / 34 | 421 / 464 / 466 | 0.769 / 1.000 | 0.769 / 1.000 | 1.000 / 1.000 | 1.000 / 1.000 | 1.000 / 1.000 |
+| LV04 | kid friendly american diner | 121 / 71 | 374 / 411 / 416 | 0.660 / 0.720 | 0.625 / 0.708 | 0.881 / 0.940 | 0.878 / 0.950 | 0.906 / 0.967 |
+| LV05 | chinese takeout | 75 / 64 | 197 / 221 / 221 | 0.833 / 1.000 | 0.833 / 1.000 | 1.000 / 1.000 | 1.000 / 1.000 | 1.000 / 1.000 |
 | TO01 | japanese restaurant | 141 | 249 / 402 / 416 | 0.909 / 1.000 | 0.909 / 1.000 | 1.000 / 1.000 | 1.000 / 1.000 | 1.000 / 1.000 |
-| TO02 | italian dinner with reservations | 197 / 125 | 322 / 484 / 504 | 0.769 / 1.000 | 0.769 / 1.000 | 1.000 / 0.991 | 1.000 / 0.978 | 1.000 / 0.993 |
+| TO02 | italian dinner with reservations | 197 / 125 | 322 / 484 / 504 | 0.769 / 1.000 | 0.769 / 1.000 | 1.000 / 1.000 | 1.000 / 1.000 | 1.000 / 1.000 |
 | TO03 | mediterranean takeout | 71 / 64 | 130 / 230 / 246 | 0.909 / 0.853 | 0.909 / 0.853 | 1.000 / 0.891 | 1.000 / 0.891 | 1.000 / 0.891 |
-| TO04 | asian fusion restaurant | 47 | 69 / 119 / 124 | 0.737 / 0.849 | 0.716 / 0.841 | 0.907 / 0.967 | 0.977 / 0.994 | 0.977 / 0.994 |
-| TO05 | modern canadian restaurant | 106 | 173 / 241 / 255 | 0.799 / 0.931 | 0.809 / 0.934 | 0.975 / 0.993 | 1.000 / 1.000 | 0.823 / 0.914 |
+| TO04 | asian fusion restaurant | 47 | 69 / 119 / 124 | 0.737 / 0.849 | 0.716 / 0.841 | 0.907 / 0.967 | 0.977 / 0.994 | 1.000 / 1.000 |
+| TO05 | modern canadian restaurant | 106 | 173 / 241 / 255 | 0.799 / 0.931 | 0.809 / 0.934 | 0.982 / 0.995 | 1.000 / 1.000 | 0.876 / 0.950 |
 | PH01 | mexican restaurant | 79 | 412 / 796 / 856 | 0.667 / 1.000 | 0.667 / 1.000 | 1.000 / 1.000 | 1.000 / 1.000 | 1.000 / 1.000 |
-| PH02 | italian delivery | 17 / 3 | 132 / 361 / 420 | 0.906 / 0.957 | 0.878 / 0.902 | 0.898 / 0.871 | 0.786 / 0.819 | 0.878 / 0.939 |
-| PH03 | new american restaurant | 46 | 184 / 363 / 409 | 0.714 / 1.000 | 0.714 / 1.000 | 1.000 / 1.000 | 0.769 / 0.911 | 0.604 / 0.807 |
+| PH02 | italian delivery | 17 / 3 | 132 / 361 / 420 | 0.906 / 0.957 | 0.878 / 0.902 | 0.878 / 0.876 | 0.928 / 0.978 | 0.947 / 0.985 |
+| PH03 | new american restaurant | 46 | 184 / 363 / 409 | 0.714 / 1.000 | 0.714 / 1.000 | 0.989 / 0.997 | 0.788 / 0.924 | 0.725 / 0.889 |
 | PH04 | thai takeout | 4 / 4 | 22 / 57 / 65 | 1.000 / 1.000 | 1.000 / 1.000 | 0.877 / 0.958 | 1.000 / 1.000 | 1.000 / 1.000 |
-| PH05 | kid friendly american restaurant | 30 / 22 | 219 / 543 / 626 | 0.025 / 0.127 | 0.086 / 0.274 | 0.100 / 0.289 | 0.587 / 0.570 | 0.541 / 0.588 |
-| CH01 | american diner | 50 | 153 / 308 / 334 | 0.292 / 0.441 | 0.250 / 0.414 | 0.592 / 0.799 | 0.780 / 0.898 | 0.884 / 0.961 |
-| CH02 | mediterranean takeout | 9 / 8 | 23 / 34 / 34 | 0.989 / 0.995 | 0.963 / 0.980 | 0.947 / 0.951 | 0.977 / 0.972 | 1.000 / 0.990 |
-| CH03 | kid friendly italian restaurant | 19 / 10 | 53 / 137 / 148 | 0.963 / 0.947 | 0.977 / 0.939 | 0.977 / 0.821 | 1.000 / 0.812 | 1.000 / 0.817 |
-| CH04 | japanese restaurant | 10 | 29 / 55 / 57 | 0.852 / 0.922 | 0.879 / 0.931 | 0.916 / 0.975 | 1.000 / 1.000 | 1.000 / 1.000 |
+| PH05 | kid friendly american restaurant | 30 / 22 | 219 / 543 / 626 | 0.025 / 0.127 | 0.086 / 0.274 | 0.000 / 0.000 | 0.375 / 0.608 | 0.365 / 0.530 |
+| CH01 | american diner | 50 | 153 / 308 / 334 | 0.292 / 0.441 | 0.250 / 0.414 | 0.567 / 0.786 | 0.757 / 0.891 | 0.895 / 0.967 |
+| CH02 | mediterranean takeout | 9 / 8 | 23 / 34 / 34 | 0.989 / 0.995 | 0.963 / 0.980 | 0.963 / 0.968 | 1.000 / 0.998 | 1.000 / 0.978 |
+| CH03 | kid friendly italian restaurant | 19 / 10 | 53 / 137 / 148 | 0.963 / 0.947 | 0.977 / 0.939 | 0.989 / 0.926 | 1.000 / 0.947 | 1.000 / 0.985 |
+| CH04 | japanese restaurant | 10 | 29 / 55 / 57 | 0.852 / 0.922 | 0.879 / 0.931 | 0.959 / 0.989 | 1.000 / 1.000 | 1.000 / 1.000 |
 | CH05 | italian restaurant | 19 | 53 / 137 / 148 | 0.809 / 0.934 | 0.909 / 1.000 | 1.000 / 1.000 | 1.000 / 1.000 | 1.000 / 1.000 |
-| PI01 | new american restaurant | 58 | 130 / 163 / 163 | 0.491 / 0.788 | 0.433 / 0.695 | 0.705 / 0.854 | 0.766 / 0.892 | 0.909 / 0.968 |
-| PI02 | chinese delivery | 16 / 6 | 68 / 91 / 91 | 0.970 / 0.962 | 0.970 / 0.959 | 0.958 / 0.847 | 1.000 / 0.985 | 1.000 / 1.000 |
+| PI01 | new american restaurant | 58 | 130 / 163 / 163 | 0.491 / 0.788 | 0.433 / 0.695 | 0.705 / 0.854 | 0.766 / 0.892 | 0.874 / 0.949 |
+| PI02 | chinese delivery | 16 / 6 | 68 / 91 / 91 | 0.970 / 0.962 | 0.970 / 0.959 | 1.000 / 0.886 | 1.000 / 0.996 | 1.000 / 1.000 |
 | PI03 | thai restaurant | 3 | 21 / 24 / 24 | 1.000 / 1.000 | 1.000 / 1.000 | 0.867 / 0.947 | 1.000 / 1.000 | 1.000 / 1.000 |
-| PI04 | italian restaurant with outdoor seating | 45 / 15 | 137 / 186 / 186 | 0.890 / 0.975 | 0.800 / 0.909 | 0.786 / 0.670 | 0.786 / 0.709 | 0.906 / 0.719 |
-| PI05 | kid friendly american diner | 61 / 27 | 197 / 271 / 271 | 0.554 / 0.848 | 0.571 / 0.824 | 0.666 / 0.853 | 0.928 / 0.977 | 1.000 / 1.000 |
+| PI04 | italian restaurant with outdoor seating | 45 / 15 | 137 / 186 / 186 | 0.890 / 0.975 | 0.800 / 0.909 | 1.000 / 1.000 | 1.000 / 1.000 | 1.000 / 1.000 |
+| PI05 | kid friendly american diner | 61 / 27 | 197 / 271 / 271 | 0.554 / 0.848 | 0.571 / 0.824 | 0.654 / 0.845 | 0.906 / 0.967 | 1.000 / 1.000 |
 
 Notice the wide spread in candidate density across cities. Within 3 miles, `PI03` has only 3 eligible Thai venues and `PH04` has only 4 eligible Thai takeout venues, whereas `TO02` has 197 Italian venues (125 with reservations) and `TO01` has 141 Japanese venues. That density gap directly affects how AP@10 behaves under Cranfield pooling and how sensitive each query is to noise from unrelated reviews.
 
@@ -164,6 +164,10 @@ TO02 has 197 Italian venues within 3 miles, 125 of which take reservations. Both
 | 10 | 9 | Enoteca Sociale | 3,672 | italian | True | 2 | 2.642 | 0.634 | 0.629 | Yes |
 
 Because the top 50 BM25 scores on TO02 sit in a narrow 22.0% band (`2.245` to `2.878`), `min-max` scaling still leaves `Terroni` (359 m away) at rank 6 behind four venues that are 2.5 to 3.8 km away. Under `score / max_score` (detailed under Proposed Improvements), `Terroni` rises to rank 2 and mean top-10 distance drops from 2,721 m to 1,771 m while keeping `NDCG@10 = 1.000`.
+
+### Why These Queries Performed Well
+
+These five queries succeed because they rely on lexically distinct cuisine terms (`japanese`, `thai`, `italian`) that map one-to-one onto Yelp labels, giving BM25 clean IDF separation from unrelated venues in both dense and sparse 3-mile candidate pools. Where an amenity is requested (`takeout`, `reservations`), the query aligns directly with the positive-only amenity phrases indexed in `contents`, keeping full cuisine-and-amenity matches well above review-only or single-term hits. With radius filtering removing out-of-area candidates and BM25 establishing a clean topical ranking, hybrid reranking can promote closer venues without displacing relevant results.
 
 ---
 
@@ -278,6 +282,10 @@ TO03 has 71 Mediterranean venues (64 with `RestaurantsTakeOut = True`) within 3 
 
 `Byblos` is an upscale sit-down restaurant with `RestaurantsTakeOut = False` and zero occurrences of `takeout` in its indexed text. It still holds rank 1 because Lucene evaluates multi-term queries disjunctively (`OR`), and `mediterranean` has much higher IDF than `takeout` (which appears in most restaurants). A short document matching `mediterranean` can outscore longer documents that match both `mediterranean` and `takeout`. Without structured amenity filtering or a conjunction boost, the top slot goes to a venue that does not offer takeout.
 
+### Why These Queries Underperformed
+
+These five queries break down because GeoSearch-IR flattens venue names, cuisine labels, boolean amenities, and raw reviews into a single unstructured BM25 field evaluated with disjunctive (`OR`) matching. As a result, incidental review mentions, high-IDF stems (`diners` matching `diner`), or a single high-IDF cuisine term without the requested amenity (`mediterranean` without `takeout`) can outscore venues that satisfy every constraint—especially once proximity reranking boosts a nearby false positive to the top. The errors are compounded by dataset and taxonomy noise, including Yelp's split between `american (new)` and `american (traditional)`, non-restaurant venues carrying cuisine labels, and missing amenity attributes (`None`) that penalize otherwise relevant matches.
+
 ---
 
 ## Live End-User Walkthrough
@@ -359,14 +367,14 @@ When the judging pool contains only the 10 documents a system returned, the `AP@
 
 | Profile (Radius) | Pool Size / Topic | Reported MAP@10 | Full-Corpus In-Radius MAP@10 | MAP Inflation | Reported NDCG@10 | Full-Corpus In-Radius NDCG@10 | NDCG Inflation | Topics Reported `AP = 1.0` |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| `lazy` (10 mi) | 10 | 0.8820 | 0.0857 | +0.7963 | 0.8978 | 0.7291 | +0.1687 | 10 / 25 |
-| `moderate` (20 mi) | 10 | 0.9293 | 0.0739 | +0.8554 | 0.9290 | 0.8449 | +0.0841 | 15 / 25 |
-| `foodie` (25 mi) | 10 | 0.9371 | 0.0736 | +0.8635 | 0.9392 | 0.8643 | +0.0749 | 16 / 25 |
+| `lazy` (10 mi) | 10 | 0.8887 | 0.0902 | +0.7984 | 0.9130 | 0.7884 | +0.1246 | 11 / 25 |
+| `moderate` (20 mi) | 10 | 0.9350 | 0.0759 | +0.8590 | 0.9614 | 0.8950 | +0.0664 | 17 / 25 |
+| `foodie` (25 mi) | 10 | 0.9435 | 0.0744 | +0.8691 | 0.9637 | 0.9093 | +0.0544 | 18 / 25 |
 
 Concrete examples show how large this effect is:
 
 - On `PH01` (`mexican restaurant`) under `foodie` (25 mi), 856 eligible Mexican restaurants exist inside the radius, yet single-system pooling caps the relevance denominator at 10 and reports `AP@10 = 1.000`.
-- On `PH05` (`kid friendly american restaurant`) under `moderate` (20 mi), only 3 of the 10 returned restaurants are relevant out of 543 eligible venues in the corpus, yet single-system pooling reports `AP@10 = 0.587` and `NDCG@10 = 0.570` (compared to full-corpus `NDCG@10 = 0.173`).
+- On `PH05` (`kid friendly american restaurant`) under `moderate` (20 mi), only 2 of the 10 returned restaurants are relevant out of 543 eligible venues in the corpus, yet single-system pooling reports `AP@10 = 0.375` and `NDCG@10 = 0.608` (compared to full-corpus `NDCG@10 = 0.162`).
 - On `PI03` (`thai restaurant`) under `lazy` (10 mi), only 3 of the 10 returned venues are Thai out of 21 eligible Thai restaurants within 10 miles, yet single-system pooling reports `AP@10 = 0.867` and `NDCG@10 = 0.947` (compared to full-corpus `NDCG@10 = 0.444`).
 
 Because `lazy`, `moderate`, and `foodie` each use different radii and separate 10-doc self-pools, their reported `MAP@10` and `NDCG@10` scores measure precision and internal ordering within each system's own top 10 rather than recall across a shared Cranfield pool. Extending `run_profiles.py` to pool all three profiles plus a `radius_bm25` baseline per radius (or scoring against the full in-radius proxy qrels) would make cross-profile comparisons much more reliable.
@@ -439,11 +447,54 @@ Beyond switching `_normalize_bm25_scores()` to `score / max_score`, four focused
 
 ---
 
+## Human Grading Sample
+
+To check the proxy grades against human judgment, one team member graded a sample of the 3-mile judging pool by hand. The sample covers 5 of the 25 topics, one per city, mixing strong and failing queries: `LV02` (`japanese restaurant`), `TO03` (`mediterranean takeout`), `PH05` (`kid friendly american restaurant`), `CH01` (`american diner`), and `PI03` (`thai restaurant`).
+
+Grading rules:
+
+- The pool for each topic is the union of all four methods' top-10 lists (148 venue-topic pairs).
+- The 100 venues inside the 3-mile radius were graded by hand on a 0 / 1 / 2 scale. The grader saw the venue name, address, cuisine label, stars, distance, amenities, open/closed status, and a short review excerpt. The proxy grade and the system rank were hidden, and venues were shown in shuffled order.
+- The 48 venues outside the radius, all from unfiltered `bm25`, were graded `0` by rule, because the task defines relevance within 3 miles.
+- Closed venues were graded on cuisine and amenity fit only, so open/closed status does not affect these grades. Closed status is analyzed separately in the walkthrough section.
+- After a consistency review, the grader revised 7 grades: two non-restaurants (`Phoenix Art Museum`, `Renaissance Phoenix Downtown Hotel`) from `2` to `0`, four wrong-cuisine venues from `2` to `1`, and `Byblos` (no takeout) from `2` to `1`.
+
+The grades are in `evaluation/results/human_sample/judging_pool.tsv`, with a `grade_source` column (`human` or `rule:outside_3mi_radius`) and the matching `proxy_grade` beside each human grade.
+
+### Human vs. Proxy Scores on the 5 Sampled Topics
+
+| Method | Proxy MAP@10 | Human MAP@10 | Proxy NDCG@10 | Human NDCG@10 |
+| --- | ---: | ---: | ---: | ---: |
+| `bm25` (unfiltered) | 0.0055 | 0.0045 | 0.0191 | 0.0191 |
+| `distance` | 0.0983 | 0.2521 | 0.1529 | 0.2531 |
+| `radius_bm25` | 0.6452 | 0.6481 | 0.6844 | 0.8354 |
+| `hybrid` | 0.6490 | 0.6495 | 0.7083 | 0.8500 |
+
+| Topic | Exact Agreement | `radius_bm25` NDCG@10 (Proxy → Human) | `hybrid` NDCG@10 (Proxy → Human) |
+| --- | ---: | --- | --- |
+| LV02 | 85% | 1.000 → 1.000 | 1.000 → 1.000 |
+| TO03 | 90% | 0.853 → 0.853 | 0.853 → 0.853 |
+| PH05 | 43% | 0.127 → 0.679 | 0.274 → 0.704 |
+| CH01 | 32% | 0.441 → 0.712 | 0.414 → 0.765 |
+| PI03 | 74% | 1.000 → 0.933 | 1.000 → 0.927 |
+
+Across the 100 hand-graded venues, human and proxy grades agree exactly on 65% (Cohen's kappa `0.454`, moderate agreement), and on 66% when reduced to relevant vs. not relevant.
+
+Three findings stand out:
+
+- Agreement is high where the cuisine label is unambiguous (`LV02`, `TO03`) and low on the two `american` queries. On `PH05` and `CH01` the proxy rubric gives `0` to every `american (new)` venue, but the grader judged venues such as `Arts All American Cafe` and `Detroit Coney Grill` in Phoenix and `Bardo` and `Zada Jane's Corner Cafe` in Charlotte highly relevant. Much of the weakness reported for `PH05` and `CH01` in the failure cases therefore comes from the proxy label taxonomy rather than from the retrieval itself.
+- The two failure topics remain the weakest under human grades (`hybrid` NDCG@10 `0.704` on `PH05` and `0.765` on `CH01`), so the cross-cuisine review noise described in the failure cases is still real.
+- `hybrid` scores slightly above `radius_bm25` under human grades (NDCG@10 `0.8500` vs. `0.8354`), consistent with the proxy result. With only 5 topics and one grader, this sample supports the direction of the comparison but cannot establish a significant difference.
+
+---
+
 ## Limitations and Future Work
 
 Automated proxy grading cannot replace independent human relevance judgments. As shown in the failure-case breakdowns, Yelp's category taxonomy splits `american (new)` and `american (traditional)` arbitrarily and leaves 6.2% to 9.9% of evaluated amenity attributes missing (`None`). It also assigns restaurant cuisine labels to hotels (`Renaissance Phoenix Downtown Hotel`), museums (`Phoenix Art Museum`), nightclubs (`Cavo Nightclub`), and fast-food chains (`Arby's`). A real diner searching for `kid friendly american restaurant` in Phoenix might judge `Arts All American Cafe` (`american (new)`, `GoodForKids = True`) as relevant, whereas proxy grading scores it `0`. Conversely, proxy grading awards `2` to permanently closed venues (`is_open == 0`) that a real user cannot visit.
 
-The repository already includes `evaluation/score_human.py` and judging pool files (`evaluation/results/judging_pool.tsv` and `evaluation/results/profiles/*/judging_pool.tsv`). Completing independent human grading over a shared multi-system judging pool (with explicit guidelines for cuisine match, amenity match, distance utility, and open/closed status) is the main next step for validating whether `score / max_score` and structured field boosting improve perceived search quality.
+The human grading sample above covers only 5 of 25 topics with a single grader, so it cannot measure agreement between graders. Extending human grading to all 25 topics, with a second grader and explicit guidelines for cuisine match, amenity match, distance utility, and open/closed status, is the main next step for validating whether `score / max_score` and structured field boosting improve perceived search quality.
+
+About 5,300 indexed documents still contain backslash-escaped apostrophes (`\'`) in review text. Fixing them would slightly change tokenization, so it was deferred to avoid regenerating every reported result.
 
 Finally, this corpus is a static historical Yelp snapshot covering selected North American metro areas (such as Las Vegas, Toronto, Phoenix, Charlotte, Pittsburgh, Montreal, and Urbana-Champaign). Latency figures also reflect single-machine macOS arm64 runs with Java 21 and a warm JVM, so they measure relative overhead across methods rather than production server throughput.
 
@@ -465,6 +516,9 @@ python -m unittest discover -s tests -v
 
 # 3. Run the 25-topic 3-mile benchmark into a temporary output directory
 python -m evaluation.run --output /tmp/geosearch_eval
+
+# 3b. Score the saved 3-mile runs against the human grading sample
+python -m evaluation.score_human evaluation/results/human_sample/judging_pool.tsv
 
 # 4. Run the 3-profile benchmark (10 / 20 / 25 miles)
 python -m evaluation.run_profiles --output /tmp/geosearch_profile_eval
