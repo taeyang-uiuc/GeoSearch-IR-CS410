@@ -1,8 +1,8 @@
 # GeoSearch-IR
 
-![GeoSearch-IR pizza search showing a restaurant map, ranked results, and venue amenities](docs/images/pizza-search.png)
+![GeoSearch-IR pizza search showing the Moderate profile, map radius, and Hybrid Ranking and BM25 Only tabs](docs/images/pizza-search.png)
 
-_Example: a pizza search near Las Vegas shows ranked restaurants, distance, and venue details such as kid friendliness and outdoor seating._
+_A pizza search near Las Vegas using the Moderate (20 mi) profile. The map shows the search radius, and the results include distance, ranking scores, and venue amenities._
 
 **A Hybrid Spatio-Textual Search Engine for Point-of-Interest Retrieval**  
 CS 410 Term Project · Fall 2026
