@@ -1,7 +1,15 @@
 import ast
 import json
 import math
+from pathlib import Path
+import sys
 import pandas as pd
+
+_REPO_ROOT = str(Path(__file__).resolve().parents[2])
+if _REPO_ROOT not in sys.path:
+    sys.path.insert(0, _REPO_ROOT)
+
+from src.text_cleaning import decode_byte_literal
 
 # Scalar keys to extract from the attributes dict (nested dicts skipped)
 SCALAR_ATTRS = [
@@ -68,9 +76,9 @@ def csv_to_geojson(csv_path: str, geojson_path: str) -> None:
         attrs = _parse_attrs(row.attributes)
         props = {
             "business_id":  row.business_id,
-            "name":         row.name,
-            "address":      row.address,
-            "city":         row.city,
+            "name":         decode_byte_literal(row.name),
+            "address":      decode_byte_literal(row.address),
+            "city":         decode_byte_literal(row.city),
             "state":        row.state,
             "postal_code":  _clean(row.postal_code),
             "stars":        _clean(row.stars),

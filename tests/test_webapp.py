@@ -15,8 +15,8 @@ class WebAppTests(unittest.TestCase):
     def test_invalid_search_parameters_return_json_before_loading_search(self):
         cases = [
             {"lat": "91"}, {"lon": "181"}, {"lat": "nan"},
-            {"lon": "inf"}, {"radius_miles": "-1"},
-            {"radius_miles": "nan"}, {"top_k": "0"}, {"top_k": "51"},
+            {"lon": "inf"}, {"profile": "speedy"},
+            {"profile": ""}, {"top_k": "0"}, {"top_k": "51"},
             {"candidate_limit": "0"}, {"candidate_limit": "501"},
             {"candidate_limit": "2.5"}, {"top_k": "1.5"}, {"query": " "}, {"lat": ""},
         ]
