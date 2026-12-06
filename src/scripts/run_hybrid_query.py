@@ -44,7 +44,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--csv", default="src/resources/restaurant_reviews.csv")
     parser.add_argument("--jsonl", type=Path, default=INPUT_FILE)
     parser.add_argument("--radius-miles", type=float, default=None)
-    parser.add_argument("--decay-scale-miles", type=float, default=5.0)
+    parser.add_argument("--decay-scale-miles", type=float,
+                        help="Distance decay scale (defaults to the search radius with a profile, otherwise 5 miles)")
     parser.add_argument("--candidate-limit", type=int, default=20)
     parser.add_argument("--top-k", type=int, default=2)
     parser.add_argument("--bm25-weight", type=float, default=None)
@@ -56,6 +57,8 @@ def parse_args() -> argparse.Namespace:
     base = PROFILES[args.profile] if args.profile else {"radius_miles": 25.0, "bm25_weight": 0.75, "spatial_weight": 0.25}
     if args.radius_miles is None:
         args.radius_miles = base["radius_miles"]
+    if args.decay_scale_miles is None:
+        args.decay_scale_miles = args.radius_miles if args.profile else 5.0
     if args.bm25_weight is None:
         args.bm25_weight = base["bm25_weight"]
     if args.spatial_weight is None:

@@ -1,8 +1,8 @@
 # GeoSearch-IR
 
-![GeoSearch-IR pizza search showing a restaurant map, ranked results, and venue amenities](docs/images/pizza-search.png)
+![GeoSearch-IR pizza search showing the Moderate profile, map radius, and Hybrid Ranking and BM25 Only tabs](docs/images/pizza-search.png)
 
-_Example: a pizza search near Las Vegas shows ranked restaurants, distance, and venue details such as kid friendliness and outdoor seating._
+_A pizza search near Las Vegas using the Moderate (20 mi) profile. The map shows the search radius, and the results include distance, ranking scores, and venue amenities._
 
 **A Hybrid Spatio-Textual Search Engine for Point-of-Interest Retrieval**  
 CS 410 Term Project · Fall 2026
@@ -63,6 +63,8 @@ python -m src.text.bm25_search --build-only
 python -m src.scripts.run_hybrid_query \
   --query 'pizza' --latitude 36.12 --longitude -115.17
 ```
+
+When you pass `--profile lazy`, `--profile moderate`, or `--profile foodie`, the hybrid CLI uses the effective search radius as the default distance decay scale, matching the web app and profile benchmark. A manual `--radius-miles` changes that default. Use `--decay-scale-miles` to override the scale independently. Without a profile, the default scale is 5 miles.
 
 The build writes `geosearch_work/index`. Use `--rebuild` on the build command after changing the corpus. For a custom index, pass `--lucene-index` to the query command and provide the matching `--jsonl` and `--csv` files. Run `python -m src.text.bm25_search` for interactive text-only search using the same index.
 
