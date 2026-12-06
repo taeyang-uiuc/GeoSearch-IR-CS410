@@ -64,6 +64,8 @@ python -m src.scripts.run_hybrid_query \
   --query 'pizza' --latitude 36.12 --longitude -115.17
 ```
 
+When you pass `--profile lazy`, `--profile moderate`, or `--profile foodie`, the hybrid CLI uses the effective search radius as the default distance decay scale, matching the web app and profile benchmark. A manual `--radius-miles` changes that default. Use `--decay-scale-miles` to override the scale independently. Without a profile, the default scale is 5 miles.
+
 The build writes `geosearch_work/index`. Use `--rebuild` on the build command after changing the corpus. For a custom index, pass `--lucene-index` to the query command and provide the matching `--jsonl` and `--csv` files. Run `python -m src.text.bm25_search` for interactive text-only search using the same index.
 
 The hybrid CLI prints both rankings and a hybrid JSON array by default. Add `--json` to emit one JSON object with `bm25_ranking` and `hybrid_ranking` for scripts. Each result includes the restaurant ID, name, address, distance in meters, raw BM25 score, spatial score, and final score. The array order gives the rank. For evaluation runs, set `--top-k` and `--candidate-limit` to the desired return and candidate depths, with the candidate depth at least as large as the return depth. In JSON mode, a query with no eligible results returns two empty arrays.
