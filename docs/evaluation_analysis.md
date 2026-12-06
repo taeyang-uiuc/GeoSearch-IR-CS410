@@ -334,14 +334,18 @@ The updates covered two areas:
 - Text and format cleanup across `data/restaurants.jsonl`, `src/resources/restaurant_reviews.geojson`, and `src/resources/restaurant_reviews.kml` removed 2,534 byte-literal `b"..."` names, 27 byte-literal street addresses, 43 `"nan, ..."` addresses, all raw `\x..` UTF-8 hex escapes (such as `Montr\xc3\xa9al` and `caf\xc3\xa9`), and 11,785 literal `\n` sequences in indexed review contents.
 - Document representation cleanup in `build_contents()` (`src/scripts/prepare_lucene_docs.py`) added cleaned venue names, included `RestaurantsDelivery` when true, emitted positive-only amenity phrases instead of `"<amenity>: no."` boilerplate, and preserved missing attributes as `None` rather than coercing them to `"no"`.
 
-| Method (3-mile 25-topic eval) | Before Cleaning MAP@10 | After Cleaning MAP@10 | Delta MAP@10 | Before Cleaning NDCG@10 | After Cleaning NDCG@10 | Delta NDCG@10 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| `hybrid` | 0.7385 | 0.7660 | +0.0275 | 0.8347 | 0.8865 | +0.0518 |
-| `radius_bm25` | 0.7384 | 0.7689 | +0.0304 | 0.8399 | 0.8899 | +0.0501 |
-| `bm25` (unfiltered) | 0.0078 | 0.0069 | -0.0009 | 0.0196 | 0.0240 | +0.0044 |
-| `distance` | 0.0631 | 0.0588 | -0.0042 | 0.1443 | 0.1333 | -0.0110 |
+Each version's own pooled scores are not directly comparable, because the two versions produce different judging pools. The `distance` rankings are identical across all 25 topics, yet their scores changed between the separately pooled runs. The table below therefore scores both versions against a shared pool: the union of the before and after pools (860 venue-topic pairs, with no proxy-grade conflicts). On this shared pool, the unchanged `distance` ranking scores identically.
 
-On `hybrid`, these cleaning updates produced 13 wins, 10 ties, and 2 losses on NDCG@10, with the largest gains on amenity queries (`PI04` `+0.274`, `PH05` `+0.274`, `LV03` `+0.266`, `CH03` `+0.209`, `TO02` `+0.093`). This confirms that cleaning index representation resolved amenity-term IDF collapse, while the failure modes documented above stem from deeper taxonomy, lexical-matching, and ranking design issues.
+| Method (3-mile 25-topic eval, shared pool) | Before Cleaning MAP@10 | After Cleaning MAP@10 | Delta MAP@10 | Before Cleaning NDCG@10 | After Cleaning NDCG@10 | Delta NDCG@10 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| `hybrid` | 0.6666 | 0.7120 | +0.0454 | 0.7930 | 0.8848 | +0.0918 |
+| `radius_bm25` | 0.6696 | 0.7131 | +0.0435 | 0.7997 | 0.8882 | +0.0885 |
+| `bm25` (unfiltered) | 0.0075 | 0.0067 | -0.0008 | 0.0194 | 0.0240 | +0.0046 |
+| `distance` | 0.0552 | 0.0552 | +0.0000 | 0.1332 | 0.1332 | +0.0000 |
+
+These shared-pool scores are lower than the after-cleaning scores reported elsewhere in this analysis (for example, `hybrid` `NDCG@10 = 0.8865`), because the larger pool adds relevant venues to the relevance denominator for `MAP@10` and, where a topic had fewer than 10 top-grade venues, raises the ideal DCG for `NDCG@10`.
+
+On `hybrid`, these cleaning updates produced 13 wins, 11 ties, and 1 loss on shared-pool NDCG@10 (`PI01` `-0.007`), with the largest gains on amenity queries (`PI04` `+0.481`, `PI02` `+0.445`, `LV03` `+0.438`, `PH05` `+0.274`, `CH03` `+0.227`). This confirms that cleaning index representation resolved amenity-term IDF collapse, while the failure modes documented above stem from deeper taxonomy, lexical-matching, and ranking design issues.
 
 ---
 
@@ -511,14 +515,14 @@ python src/geo/create_geojson_from_pose.py
 python src/geo/create_kml_from_geojson.py
 python -m src.text.bm25_search --rebuild --build-only
 
-# 2. Run the unit test suite (22 tests)
+# 2. Run the unit test suite (34 tests)
 python -m unittest discover -s tests -v
 
 # 3. Run the 25-topic 3-mile benchmark into a temporary output directory
 python -m evaluation.run --output /tmp/geosearch_eval
 
 # 3b. Score the saved 3-mile runs against the human grading sample
-python -m evaluation.score_human evaluation/results/human_sample/judging_pool.tsv
+python -m evaluation.score_human evaluation/results/human_sample/judging_pool.tsv --allow-subset
 
 # 4. Run the 3-profile benchmark (10 / 20 / 25 miles)
 python -m evaluation.run_profiles --output /tmp/geosearch_profile_eval
