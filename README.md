@@ -80,7 +80,9 @@ python -m unittest discover -s tests -v
 
 ## Dataset
 
-The current implementation uses the restaurant-review CSV at [`src/resources/restaurant_reviews.csv`](src/resources/restaurant_reviews.csv) and the prepared collection at [`data/restaurants.jsonl`](data/restaurants.jsonl). The prepared collection contains 13,144 restaurant IDs. It uses the CSV's `business_id` as the Lucene `id`, and combines reviews and restaurant attributes in `contents`.
+The source is the [Hugging Face `yav1327/restaurant_reviews` dataset](https://huggingface.co/datasets/yav1327/restaurant_reviews). The [data preparation notebook](src/notebooks/restaurant_data_analysis.ipynb) reads `hf://datasets/yav1327/restaurant_reviews/data/train-00000-of-00001.parquet` and exports the restaurant-review CSV.
+
+The checked-in [CSV](src/resources/restaurant_reviews.csv), [Lucene JSONL collection](data/restaurants.jsonl), and [map GeoJSON](src/resources/restaurant_reviews.geojson) contain the same **13,144 unique restaurant IDs**. The CSV’s `business_id` is used as the Lucene `id` and joins the map features to ranked results. The JSONL `contents` field combines reviews and venue attributes. The checked-in files let you run the project without downloading the source dataset again.
 
 Preparation cleans the raw text with [`src/text_cleaning.py`](src/text_cleaning.py): it decodes byte-literal names and addresses, fixes escaped UTF-8 characters, drops `nan` address parts, and removes literal `\n` sequences from reviews. Each document's `contents` starts with the venue name and lists only the amenities a venue has (outdoor seating, groups, kids, takeout, reservations, delivery, valet). Amenities that are false or missing are left out. The same name and address cleaning applies to the GeoJSON and KML files built by the geo pipeline.
 
@@ -97,10 +99,10 @@ flowchart TD
     subgraph Offline["Offline indexing"]
         A["Restaurant review CSV"] --> B["Prepare Lucene JSONL"]
         B --> T["Lucene BM25 text index"]
-        A --> S["R-tree spatial index"]
     end
 
     subgraph Online["Query-time retrieval"]
+        A --> S["In-memory R-tree built from coordinates"]
         Q["Keywords and query coordinates"] --> C["Find R-tree candidates and check radius"]
         S --> C
         C --> R["Run BM25 with eligible restaurant IDs"]
@@ -224,13 +226,13 @@ Output: `src/resources/restaurant_reviews.kml`
 
 The validation webapp plots all 13,144 restaurants on an interactive Leaflet map and lets you run hybrid searches visually.
 
-**1. Install Flask**
+**1. Set up the environment**
 
-```bash
-python -m pip install flask
-```
+Use the Python 3.12 and Java 21 environment and install all dependencies listed in [Hybrid query integration](#hybrid-query-integration).
 
-**2. Build the BM25 index** (skip if `geosearch_work/index` already exists)
+**2. Build the BM25 index**
+
+On a fresh checkout, run the command below. If you already have an index built from an earlier corpus, add `--rebuild`.
 
 ```bash
 python -m src.text.bm25_search --build-only
@@ -239,7 +241,6 @@ python -m src.text.bm25_search --build-only
 **3. Start the server**
 
 ```bash
-conda activate pyserini
 python -m src.webapp.app
 ```
 
@@ -269,7 +270,7 @@ An invalid query parameter returns a JSON error with HTTP 400. Candidate Limit a
 
 - **Progress report** — [PDF](output/pdf/GeoSearch-IR_Progress_Report.pdf)
 - **Profile evaluation report** — [PDF](output/pdf/GeoSearch-IR_Profile_Report.pdf)
-- **Project code and documentation** — submission link pending
-- **Project presentation** — submission link pending
+- **Project proposal and submission page** — [TextData](https://textdata.org/submissions/6ac71f5ca8567d79c2f6f107)
+- **Software tutorial and presentation** — [Illinois Media Space](https://mediaspace.illinois.edu/media/t/1_p8fi1taj)
 
 `#SpatioTextualSearch` `#GeoAwareRanking` `#SpatialIndexing` `#POIRetrieval` `#HybridSearch`
