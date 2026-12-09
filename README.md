@@ -22,27 +22,28 @@ GeoSearch-IR finds restaurants that match both a keyword query and a location. I
 
 - Prepare the initial restaurant data for indexing.
 - Implement the R-tree spatial index over restaurant coordinates.
-- Define the distance-decay ranking function that reranks BM25-retrieved documents.
-- Set the project's overall technical direction.
 - Create a UI to manually verify the restaurant recommendations which takes user'r current location, renders the entire restaurant db on leaflet map and then also highlights the recommendation restaurants on the same map. 
+- Set the project's overall technical direction.
 
 ### Suman Mookherjee (`sumanm2`) — BM25 indexing and text retrieval
 
 - Prepare the BM25 index over restaurant documents.
 - Implement the method that queries documents through the BM25 index.
+- Enhance restaurant finder webapp for supporting profile based restaurant search
 
 ### Taeyang Song (`taeyang4`) — End-to-end hybrid query pipeline and evaluation contribution
 
 - Implement the complete query mechanism.
 - Apply spatial filtering first, then BM25 retrieval over the filtered restaurant documents.
 - Rerank the filtered BM25 results with Swarvanu's spatial distance-decay function.
-- Contributed to the evaluation by preparing 25 geo-keyword topics, pooling results, and benchmarking BM25, distance-only, and hybrid retrieval using proxy relevance grades. Independent human grading is pending.
+- Contributed to the evaluation by preparing 25 geo-keyword topics, pooling results, and benchmarking BM25, distance-only, and hybrid retrieval using proxy relevance grades. 
 
 ### Isaac Simms (`isimms2`) — Evaluation data and results analysis
 
 - Clean and prepare data for retrieval evaluation.
 - Assess and analyze evaluation results to identify strengths and failure cases.
 - Propose improvements based on the evaluation findings.
+- Performed independent human grading.
 
 All teammates will fine-tune the algorithm, fix integration issues, and prepare the final report.
 
