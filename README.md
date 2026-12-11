@@ -267,6 +267,10 @@ An invalid query parameter returns a JSON error with HTTP 400. Candidate Limit a
 
 ---
 
+## AI assistance disclosure
+
+The project team originated the idea and developed the project design. During implementation, the team used AI coding assistants, including Claude Sonnet, Claude Opus, and OpenAI Codex (GPT), to help write and refine the code.
+
 ## Course submissions
 
 - **Progress report** — [PDF](output/pdf/GeoSearch-IR_Progress_Report.pdf)
